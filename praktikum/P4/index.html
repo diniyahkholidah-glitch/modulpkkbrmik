@@ -134,6 +134,22 @@ figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 .sh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:28px 0 4px}
 td p{margin:0 0 6px}td p:last-child{margin:0}
 .lk table td{height:2.2em}
+.dlbar{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 14px}
+.dlb{display:inline-flex;gap:10px;align-items:center;min-height:52px;padding:8px 16px 8px 10px;border-radius:14px;background:var(--card);border:2px solid var(--o2);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;line-height:1.25;cursor:pointer;font-family:inherit;text-align:left}
+.dlb:hover{background:var(--tint)}
+.dlb:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.dlb .ic{flex:none;width:34px;height:34px;border-radius:10px;background:var(--grad);display:grid;place-items:center}
+.dlb small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.dlb[disabled]{opacity:.5;cursor:not-allowed}
+.logf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:10px 0 14px}
+.logf label{font-size:14px;font-weight:700;color:var(--acc);display:flex;flex-direction:column;gap:4px}
+.logf input,.logt input[type=date],.logt input[type=text]{font:inherit;font-size:15px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:42px;width:100%}
+table.logt{min-width:860px}
+table.logt td{vertical-align:top;font-size:14.5px}
+table.logt td.v{text-align:center}
+table.logt td.v input{width:22px;height:22px;accent-color:#0d9488}
+table.logt tr.ok td{background:light-dark(#f0fdf4,#10251a)}
+.lognote{font-size:14.5px;color:var(--mute)}
 </style></head><body>
 <header class="hero prak"><div class="wrap"><div class="top"><a class="back" href="../../index.html#praktikum">← Daftar Modul</a><span class="lbox"><img class="logo" src="../../logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
 <div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Praktikum MK Penanggulangan Krisis Kesehatan pada Bencana (PKKB) RMIK (Kode MK RM541124)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
@@ -151,7 +167,7 @@ td p{margin:0 0 6px}td p:last-child{margin:0}
 <circle cx="352" cy="130" r="22" fill="#fff"/><rect x="330" y="156" width="44" height="60" rx="18" fill="#fff"/>
 <path d="M96 170 Q120 160 128 170" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/><path d="M292 170 Q312 160 326 176" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/>
 </svg></div></div></div></header>
-<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#teori" data-h="teori">Landasan Teori</a><a href="#metode" data-h="metode">Metode</a><a href="#kegiatan" data-h="kegiatan">Kegiatan</a><a href="#penilaian" data-h="penilaian">Penilaian</a><a href="#lk" data-h="lk">Lembar Kerja</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
+<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#teori" data-h="teori">Landasan Teori</a><a href="#metode" data-h="metode">Metode</a><a href="#kegiatan" data-h="kegiatan">Kegiatan</a><a href="#penilaian" data-h="penilaian">Penilaian</a><a href="#lk" data-h="lk">Lembar Kerja</a><a href="#logbook" data-h="logbook">Logbook</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
 <main><section id="tentang"><div class="wrap"><h2>Tentang E-Modul Praktikum Ini</h2><p>E-modul praktikum ini memandu kegiatan praktikum Sub-CPMK 5.1.5 (TM 14–16). Isinya sama dengan Modul Praktikum PKKB D3 RMIK 2027 untuk Sub-CPMK ini, tanpa lampiran kunci dosen.</p><p class="cap"><strong>Tabel 1.5 Capaian Praktikum Sub-CPMK 5.1.5</strong></p><div class="scroll"><table class="stack">
 
 <thead>
@@ -1455,7 +1471,7 @@ institusi bila berbeda.</p><div class="scroll"><table class="stack">
 <td></td>
 </tr>
 </tbody>
-</table></div></details></div></section><hr class="kbsep"><section id="lk"><div class="wrap lk"><h2>Lembar Kerja dan Logbook</h2><h3 id="tes-tugas-lembar-kerja-3">9. Tes (Tugas) / Lembar Kerja</h3><p><strong>Tugas 1: Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK
+</table></div></details></div></section><hr class="kbsep"><section id="lk"><div class="wrap lk"><h2>Lembar Kerja, Laporan, dan Logbook</h2><p>Unduh lembar kerja dan template laporan setiap kegiatan. Kedua berkas sudah memuat identitas kegiatan, tujuan, langkah kerja, dan tabel isian, sehingga Anda tinggal melengkapinya. Simpan sebagai PDF lalu unggah ke Google Classroom.</p><h3 id="tes-tugas-lembar-kerja-3">9. Tes (Tugas) / Lembar Kerja</h3><p><strong>Tugas 1: Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK
 dalam Kolaborasi Interprofesional</strong></p><p><strong>Petunjuk:</strong> Tugas ini dikerjakan secara individu.
 Tuliskan nama, NIM, dan kelas pada halaman pertama. Gunakan bahasa
 sendiri dan cantumkan sumber yang dipakai. Isian dikerjakan pada Lembar
@@ -1480,8 +1496,7 @@ ini)</p></li>
 penulisan: bahasa baku, huruf Calibri atau Times New Roman 11–12, spasi
 1,15–1,5, daftar pustaka gaya APA; satu laporan per kelompok dan logbook
 diisi individu; kumpulkan sesuai tenggat di Google Classroom (pastikan
-tahun pada tenggat benar).</p><h3>Lembar Kerja Praktikum (Lampiran 3)</h3><h3 id="lembar-kerja-praktikum-5.1.5---1">LEMBAR KERJA PRAKTIKUM 5.1.5 -
-1</h3><div class="scroll"><table class="stack">
+tahun pada tenggat benar).</p><h3>Kegiatan 1 · Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi Interprofesional</h3><p class="mute" style="font-size:14.5px">TM 14 · 170 menit · unggah sebagai <strong>Nama_NIM_P515_Kegiatan1.pdf</strong></p><div class="dlbar"><a class="dlb" download="" href="../unduh/Lembar_Kerja_Praktikum_5.1.5-1.docx"><span class="ic"><svg aria-hidden="true" fill="none" height="20" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="20"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg></span><span>Unduh Lembar Kerja<small>Kegiatan 5.1.5-1 · Word (.docx)</small></span></a><a class="dlb" download="" href="../unduh/Laporan_Praktikum_5.1.5-1.docx"><span class="ic"><svg aria-hidden="true" fill="none" height="20" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="20"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg></span><span>Unduh Template Laporan Praktikum<small>Kegiatan 5.1.5-1 · Word (.docx)</small></span></a></div><details class="acc"><summary>Lihat isi lembar kerja 5.1.5-1</summary><div class="scroll"><table class="stack">
 
 <tbody>
 <tr>
@@ -1687,8 +1702,7 @@ mungkin dihadapi.</p><div class="scroll"><table class="stack">
 <td></td>
 </tr>
 </tbody>
-</table></div><h3 id="lembar-kerja-praktikum-5.1.5---2">LEMBAR KERJA PRAKTIKUM 5.1.5 -
-2</h3><div class="scroll"><table class="stack">
+</table></div></details><h3>Kegiatan 2 · Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis Collab) dan Final Practice</h3><p class="mute" style="font-size:14.5px">TM 15–16 · 340 menit · unggah sebagai <strong>Kelas_Kelompok_P515_Kegiatan2.pdf</strong></p><div class="dlbar"><a class="dlb" download="" href="../unduh/Lembar_Kerja_Praktikum_5.1.5-2.docx"><span class="ic"><svg aria-hidden="true" fill="none" height="20" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="20"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg></span><span>Unduh Lembar Kerja<small>Kegiatan 5.1.5-2 · Word (.docx)</small></span></a><a class="dlb" download="" href="../unduh/Laporan_Praktikum_5.1.5-2.docx"><span class="ic"><svg aria-hidden="true" fill="none" height="20" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="20"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg></span><span>Unduh Template Laporan Praktikum<small>Kegiatan 5.1.5-2 · Word (.docx)</small></span></a></div><details class="acc"><summary>Lihat isi lembar kerja 5.1.5-2</summary><div class="scroll"><table class="stack">
 
 <tbody>
 <tr>
@@ -1797,245 +1811,7 @@ dampaknya pada indikator.</p><div class="scroll"><table class="stack">
 <td></td>
 </tr>
 </tbody>
-</table></div><details class="acc"><summary>Logbook (Lampiran 2)</summary><p>BUKU CATATAN PRAKTIKUM (LOGBOOK). Logbook diisi individu pada setiap
-tahap sintaks. Waktu mulai dan selesai ditulis sesuai kenyataan, dan
-paraf dosen atau PLP diminta pada akhir sesi. Isinya menjadi dasar
-bagian prosedur dan kronologi pada laporan.</p><h3 id="logbook-kegiatan-1-5.1.5">Logbook Kegiatan 1 (5.1.5)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
-Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
-Interprofesional. <strong>Sifat kegiatan:</strong> mandiri / kelompok.
-<strong>Lembar No:</strong> ........</p><div class="scroll"><table class="stack">
-
-<tbody>
-<tr>
-<td><strong>Anggota</strong></td>
-<td>1. .......... 2. .......... 3. ..........</td>
-</tr>
-<tr>
-<td><strong>Nama / NIM</strong></td>
-<td></td>
-</tr>
-<tr>
-<td><strong>Kelompok / tanggal</strong></td>
-<td></td>
-</tr>
-</tbody>
-</table></div><div class="scroll"><table>
-
-<thead>
-<tr>
-<th>No.</th>
-<th>Tahap sintaks</th>
-<th>Waktu rencana</th>
-<th>Tanggal, jam, dan durasi nyata</th>
-<th>Kegiatan</th>
-<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
-<th>Paraf</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Orientasi</td>
-<td>15 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>2</td>
-<td>Eksplorasi mandiri</td>
-<td>50 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>3</td>
-<td>Analisis individual</td>
-<td>50 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>4</td>
-<td>Sintesis dan visualisasi</td>
-<td>35 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>5</td>
-<td>Refleksi</td>
-<td>20 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>6</td>
-<td>Tindak lanjut: pengumpulan (R4)</td>
-<td>di luar jam tatap muka</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table></div><h3 id="logbook-kegiatan-2-5.1.5">Logbook Kegiatan 2 (5.1.5)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
-Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis Collab)
-dan Final Practice. <strong>Sifat kegiatan:</strong> mandiri / kelompok.
-<strong>Lembar No:</strong> ........</p><div class="scroll"><table class="stack">
-
-<tbody>
-<tr>
-<td><strong>Anggota</strong></td>
-<td>1. .......... 2. .......... 3. ..........</td>
-</tr>
-<tr>
-<td><strong>Nama / NIM</strong></td>
-<td></td>
-</tr>
-<tr>
-<td><strong>Kelompok / tanggal</strong></td>
-<td></td>
-</tr>
-</tbody>
-</table></div><div class="scroll"><table>
-
-<thead>
-<tr>
-<th>No.</th>
-<th>Tahap sintaks</th>
-<th>Waktu rencana</th>
-<th>Tanggal, jam, dan durasi nyata</th>
-<th>Kegiatan</th>
-<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
-<th>Paraf</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Prebriefing dan pembentukan tim (Sesi 1, TM15)</td>
-<td>20 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>2</td>
-<td>Babak 1: RHA dan tugas performa (Sesi 1)</td>
-<td>60 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>3</td>
-<td>Babak 2: SITREP dan kolaborasi (Sesi 1)</td>
-<td>60 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>4</td>
-<td>Debriefing latihan (Sesi 1)</td>
-<td>30 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>5</td>
-<td>Final Practice: simulasi komprehensif (Sesi 2, TM16)</td>
-<td>110 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>6</td>
-<td>Evaluasi: kuis profesi, survei, dan debriefing akhir (Sesi 2)</td>
-<td>60 menit</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>7</td>
-<td>Tindak lanjut: laporan dan logbook (R4)</td>
-<td>di luar jam tatap muka</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table></div><p>Malang, ................... 20....</p><div class="scroll"><table class="stack">
-
-<thead>
-<tr>
-<th>Diketahui oleh</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><p>Dosen Pengasuh Mata Kuliah</p>
-<p>&lt;&lt;Nama Dosen&gt;&gt;</p></td>
-<td><p>Mahasiswa / Ketua Kelompok</p>
-<p>&lt;&lt;Nama Mahasiswa&gt;&gt;</p></td>
-</tr>
-</tbody>
-</table></div><p><strong>PEMBAGIAN TUGAS</strong></p><div class="scroll"><table class="stack">
-
-<thead>
-<tr>
-<th>No.</th>
-<th>Nama mahasiswa</th>
-<th>Tugas yang telah diselesaikan</th>
-<th>Alokasi waktu</th>
-<th>Lokasi kegiatan</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>2</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td>3</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table></div></details></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><details class="acc"><summary>Daftar referensi praktikum PKKB</summary><ul class="ref"><li><strong>UTAMA:</strong></li><li>1. American Heart Association. (2020). BLS Provider Manual. Dallas:
+</table></div></details><div class="box" id="logbook"><h3>Logbook mahasiswa</h3><p>Rincian kegiatan setiap sesi sudah terisi sesuai sintaks pada e-modul. Anda cukup mengisi identitas, tanggal, dan kendala bila ada, lalu mencentang kolom <strong>Validasi</strong> untuk sesi yang sudah dilaksanakan. Setelah itu klik <strong>Unduh Logbook</strong>, cetak, dan mintakan paraf dosen.</p><div class="logf"><label>Nama mahasiswa<input autocomplete="name" id="lg-nama"/></label><label>NIM<input id="lg-nim"/></label><label>Kelas / semester<input id="lg-kelas"/></label><label>Nama kelompok<input id="lg-kel"/></label><label>Dosen pengampu<input id="lg-dosen"/></label></div><div class="scroll"><table class="logt"><thead><tr><th>Praktikum</th><th>Tanggal</th><th>Kegiatan yang dikerjakan</th><th>Hasil (bukti unjuk kerja)</th><th>Kendala</th><th>Validasi</th></tr></thead><tbody><tr data-i="0"><td><strong>Tugas 2</strong><br/>TM 14 · Sesi 1<br/><small>Kegiatan 5.1.5-1</small></td><td><input aria-label="Tanggal Tugas 2 sesi 1" type="date"/></td><td><ul><li>Orientasi: Menerima pengantar dan Lembar Kerja Tugas 2, memahami tujuan dan rubrik.</li><li>Eksplorasi mandiri: Mempelajari materi di Google Classroom dan mencari sumber terpercaya tentang peran profesi.</li><li>Analisis individual: Menganalisis peran setiap profesi dan kontribusi PMIK pada registrasi, DRM, dan pengolahan data.</li><li>Sintesis dan visualisasi: Menyusun bagan struktur tim dan tabel kolaborasi dengan contoh konkret.</li><li>Refleksi: Menulis refleksi tentang pentingnya kolaborasi, kontribusi PMIK, dan tantangannya.</li><li>Tindak lanjut: pengumpulan (R4): Melengkapi lembar kerja, mengubahnya menjadi PDF, dan mengunggahnya ke Google Classroom.</li></ul></td><td>Lembar Kerja Tugas 2, Catatan hasil penelusuran, Bagian 1 dan Bagian 2 lembar kerja, Bagian 3 lembar kerja, Refleksi (maksimal 200 kata), Berkas PDF di Google Classroom</td><td><input aria-label="Kendala Tugas 2 sesi 1" placeholder="Tidak ada" type="text"/></td><td class="v"><input aria-label="Validasi Tugas 2 sesi 1" type="checkbox"/></td></tr><tr data-i="1"><td><strong>Praktikum 9</strong><br/>TM 15 · Sesi 1<br/><small>Kegiatan 5.1.5-2</small></td><td><input aria-label="Tanggal Praktikum 9 sesi 1" type="date"/></td><td><ul><li>Prebriefing dan pembentukan tim: Menyimak briefing Koordinator HEOC, membaca Panduan Penggunaan HCC, membuka aplikasi, memilih peran profesi, dan membaca briefing skenario.</li><li>Babak 1: RHA dan tugas performa: Setiap profesi mengambil keputusan RHA, menyelesaikan tugas performa profesinya (RMIK: klasifikasi triase), dan memantau 9 indikator pada Ruang Situasi Bersama.</li><li>Babak 2: SITREP dan kolaborasi: Membuka keputusan Babak 2 yang terkunci setelah indikator profesi pemasok mencapai 55, berkomunikasi lintas profesi (SBAR, closed-loop), dan mengikuti rapat koordinasi HEOC bila simulasi macet.</li><li>Debriefing latihan: Membaca dasbor Debrief, mendiskusikan pertanyaan debriefing, dan menyalin catatan refleksi.</li></ul></td><td>Daftar hadir, peran profesi, catatan briefing, Tangkapan layar keputusan dan skor tugas performa, catatan log, Catatan data yang diminta dan diberikan ke profesi lain, Catatan refleksi (salin sebelum aplikasi ditutup)</td><td><input aria-label="Kendala Praktikum 9 sesi 1" placeholder="Tidak ada" type="text"/></td><td class="v"><input aria-label="Validasi Praktikum 9 sesi 1" type="checkbox"/></td></tr><tr data-i="2"><td><strong>Praktikum 9</strong><br/>TM 16 · Sesi 2<br/><small>Kegiatan 5.1.5-2</small></td><td><input aria-label="Tanggal Praktikum 9 sesi 2" type="date"/></td><td><ul><li>Final Practice: simulasi komprehensif: Menjalankan simulasi IPE komprehensif (Babak 1 dan 2) secara mandiri dalam tim, lalu mengisi Lembar Kerja tambahan tentang tugas profesi PMIK dan kolaborasinya.</li><li>Evaluasi: kuis profesi, survei, dan debriefing akhir: Mengerjakan kuis profesi dan survei SUS, mengunduh berkas CSV, lalu mengikuti debriefing akhir.</li><li>Tindak lanjut: laporan dan logbook (R4): Menyusun laporan praktikum IPE dan refleksi individu, melengkapi logbook, dan mengunggah ke Google Classroom.</li></ul></td><td>Log HCC dan Lembar Kerja tambahan, Berkas CSV kuis dan survei, skor kuis, Laporan, refleksi, dan logbook di Google Classroom</td><td><input aria-label="Kendala Praktikum 9 sesi 2" placeholder="Tidak ada" type="text"/></td><td class="v"><input aria-label="Validasi Praktikum 9 sesi 2" type="checkbox"/></td></tr></tbody></table></div><p><label style="display:flex;gap:10px;align-items:flex-start;font-size:15px"><input id="lg-all" style="width:20px;height:20px;accent-color:#0d9488;margin-top:3px" type="checkbox"/> Validasi semua sesi sekaligus</label></p><div class="dlbar"><button class="dlb" disabled="" id="lg-dl" type="button"><span class="ic"><svg aria-hidden="true" fill="none" height="20" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" viewBox="0 0 24 24" width="20"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 20h14"></path></svg></span><span>Unduh Logbook<small>Word (.docx). Isi nama dan NIM, lalu validasi minimal satu sesi.</small></span></button></div><p aria-live="polite" class="lognote" id="lg-msg"></p></div></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><details class="acc"><summary>Daftar referensi praktikum PKKB</summary><ul class="ref"><li><strong>UTAMA:</strong></li><li>1. American Heart Association. (2020). BLS Provider Manual. Dallas:
 AHA. <a href="https://cpr.heart.org/" target="_blank" rel="noopener">https://cpr.heart.org/</a></li><li>2. Anggraini, M., dkk. (2017). Bahan Ajar Rekam Medis dan Informasi
 Kesehatan: Klasifikasi, Kodefikasi Penyakit dan Masalah Terkait.
 Jakarta: Kemenkes RI.</li><li>3. Badan Nasional Penanggulangan Bencana. (2008). Peraturan Kepala
@@ -2082,4 +1858,88 @@ for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.pre
 const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
 if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
 for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script><script>const LOG={"mk": "PKKB RMIK", "kode": "RM541124", "no": 4, "sub": "5.1.5", "title": "IPE dan Simulasi Bencana", "rows": [{"lab": "Tugas 2", "tm": "14", "u": "5.1.5-1", "judul": "Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi Interprofesional", "sesi": 1, "keg": ["Orientasi: Menerima pengantar dan Lembar Kerja Tugas 2, memahami tujuan dan rubrik.", "Eksplorasi mandiri: Mempelajari materi di Google Classroom dan mencari sumber terpercaya tentang peran profesi.", "Analisis individual: Menganalisis peran setiap profesi dan kontribusi PMIK pada registrasi, DRM, dan pengolahan data.", "Sintesis dan visualisasi: Menyusun bagan struktur tim dan tabel kolaborasi dengan contoh konkret.", "Refleksi: Menulis refleksi tentang pentingnya kolaborasi, kontribusi PMIK, dan tantangannya.", "Tindak lanjut: pengumpulan (R4): Melengkapi lembar kerja, mengubahnya menjadi PDF, dan mengunggahnya ke Google Classroom."], "has": ["Lembar Kerja Tugas 2", "Catatan hasil penelusuran", "Bagian 1 dan Bagian 2 lembar kerja", "Bagian 3 lembar kerja", "Refleksi (maksimal 200 kata)", "Berkas PDF di Google Classroom"]}, {"lab": "Praktikum 9", "tm": "15", "u": "5.1.5-2", "judul": "Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis Collab) dan Final Practice", "sesi": 1, "keg": ["Prebriefing dan pembentukan tim: Menyimak briefing Koordinator HEOC, membaca Panduan Penggunaan HCC, membuka aplikasi, memilih peran profesi, dan membaca briefing skenario.", "Babak 1: RHA dan tugas performa: Setiap profesi mengambil keputusan RHA, menyelesaikan tugas performa profesinya (RMIK: klasifikasi triase), dan memantau 9 indikator pada Ruang Situasi Bersama.", "Babak 2: SITREP dan kolaborasi: Membuka keputusan Babak 2 yang terkunci setelah indikator profesi pemasok mencapai 55, berkomunikasi lintas profesi (SBAR, closed-loop), dan mengikuti rapat koordinasi HEOC bila simulasi macet.", "Debriefing latihan: Membaca dasbor Debrief, mendiskusikan pertanyaan debriefing, dan menyalin catatan refleksi."], "has": ["Daftar hadir, peran profesi, catatan briefing", "Tangkapan layar keputusan dan skor tugas performa, catatan log", "Catatan data yang diminta dan diberikan ke profesi lain", "Catatan refleksi (salin sebelum aplikasi ditutup)"]}, {"lab": "Praktikum 9", "tm": "16", "u": "5.1.5-2", "judul": "Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis Collab) dan Final Practice", "sesi": 2, "keg": ["Final Practice: simulasi komprehensif: Menjalankan simulasi IPE komprehensif (Babak 1 dan 2) secara mandiri dalam tim, lalu mengisi Lembar Kerja tambahan tentang tugas profesi PMIK dan kolaborasinya.", "Evaluasi: kuis profesi, survei, dan debriefing akhir: Mengerjakan kuis profesi dan survei SUS, mengunduh berkas CSV, lalu mengikuti debriefing akhir.", "Tindak lanjut: laporan dan logbook (R4): Menyusun laporan praktikum IPE dan refleksi individu, melengkapi logbook, dan mengunggah ke Google Classroom."], "has": ["Log HCC dan Lembar Kerja tambahan", "Berkas CSV kuis dan survei, skor kuis", "Laporan, refleksi, dan logbook di Google Classroom"]}]}</script><script>(()=>{
+const $=id=>document.getElementById(id);
+const KEY='logbook-'+LOG.kode+'-P'+LOG.no;
+const rowsEl=[...document.querySelectorAll('table.logt tbody tr')];
+const ids=['lg-nama','lg-nim','lg-kelas','lg-kel','lg-dosen'];
+// ---- penyimpanan ringan di peramban (bila tersedia) ----
+function save(){try{localStorage.setItem(KEY,JSON.stringify({f:ids.map(i=>$(i).value),r:rowsEl.map(tr=>{const q=tr.querySelectorAll('input');return[q[0].value,q[1].value,q[2].checked]})}))}catch(e){}}
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(!d)return;ids.forEach((i,k)=>$(i).value=d.f[k]||'');rowsEl.forEach((tr,k)=>{const q=tr.querySelectorAll('input'),v=d.r[k];if(v){q[0].value=v[0];q[1].value=v[1];q[2].checked=v[2]}})}catch(e){}}
+function state(){
+  rowsEl.forEach(tr=>tr.classList.toggle('ok',tr.querySelector('td.v input').checked));
+  const n=rowsEl.filter(tr=>tr.querySelector('td.v input').checked).length;
+  const ok=$('lg-nama').value.trim()&&$('lg-nim').value.trim()&&n>0;
+  $('lg-dl').disabled=!ok;
+  $('lg-all').checked=n===rowsEl.length;
+  $('lg-msg').textContent=ok?`${n} dari ${rowsEl.length} sesi tervalidasi. Logbook siap diunduh.`:'Isi nama dan NIM, lalu validasi minimal satu sesi.';
+}
+// ---- penulis ZIP (tanpa kompresi) ----
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(b){let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CRC[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+function zip(files){
+  const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+  const d=new Date(),dt=((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate(),tm=(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1);
+  for(const[name,txt]of files){
+    const nb=enc.encode(name),db=enc.encode(txt),crc=crc32(db);
+    const h=new DataView(new ArrayBuffer(30));
+    h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0x0800,true);h.setUint16(8,0,true);h.setUint16(10,tm,true);h.setUint16(12,dt,true);
+    h.setUint32(14,crc,true);h.setUint32(18,db.length,true);h.setUint32(22,db.length,true);h.setUint16(26,nb.length,true);h.setUint16(28,0,true);
+    parts.push(h,nb,db);
+    const c=new DataView(new ArrayBuffer(46));
+    c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x0800,true);c.setUint16(10,0,true);c.setUint16(12,tm,true);c.setUint16(14,dt,true);
+    c.setUint32(16,crc,true);c.setUint32(20,db.length,true);c.setUint32(24,db.length,true);c.setUint16(28,nb.length,true);c.setUint32(42,off,true);
+    cen.push(c,nb);off+=30+nb.length+db.length;
+  }
+  const cs=cen.reduce((a,x)=>a+(x.byteLength??x.length),0);
+  const e=new DataView(new ArrayBuffer(22));
+  e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,cs,true);e.setUint32(16,off,true);
+  return new Blob([...parts,...cen,e],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+// ---- WordprocessingML sederhana ----
+const X=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const F='<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>';
+function P(t,o={}){return`<w:p><w:pPr>${o.c?'<w:jc w:val="center"/>':''}<w:spacing w:before="0" w:after="${o.a??60}"/></w:pPr><w:r><w:rPr>${F}${o.b?'<w:b/>':''}${o.i?'<w:i/>':''}<w:sz w:val="${o.s||22}"/></w:rPr><w:t xml:space="preserve">${X(t)}</w:t></w:r></w:p>`}
+function cell(v,w,o={}){const lines=(Array.isArray(v)?v:String(v).split('\n'));return`<w:tc><w:tcPr><w:tcW w:w="${w}" w:type="dxa"/>${o.h?'<w:shd w:val="clear" w:color="auto" w:fill="CCEFEA"/>':''}</w:tcPr>${lines.map(l=>P(l,{b:o.h||o.b,s:19,a:0,c:o.c})).join('')}</w:tc>`}
+function T(head,rows,ws,o={}){
+  const b='<w:tblBorders>'+['top','left','bottom','right','insideH','insideV'].map(k=>`<w:${k} w:val="${o.nob?'nil':'single'}" w:sz="4" w:space="0" w:color="${o.nob?'auto':'0F766E'}"/>`).join('')+'</w:tblBorders>';
+  const tw=ws.reduce((a,x)=>a+x,0);
+  let x=`<w:tbl><w:tblPr><w:tblW w:w="${tw}" w:type="dxa"/>${b}<w:tblLayout w:type="fixed"/><w:tblCellMar><w:left w:w="80" w:type="dxa"/><w:right w:w="80" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid>${ws.map(w=>`<w:gridCol w:w="${w}"/>`).join('')}</w:tblGrid>`;
+  if(head)x+=`<w:tr><w:trPr><w:tblHeader/></w:trPr>${head.map((h,i)=>cell(h,ws[i],{h:1})).join('')}</w:tr>`;
+  for(const r of rows)x+=`<w:tr><w:trPr><w:cantSplit/>${o.minh?`<w:trHeight w:val="${o.minh}"/>`:''}</w:trPr>${r.map((v,i)=>cell(v,ws[i],{b:o.bf&&i===0,c:o.cc&&o.cc.includes(i)})).join('')}</w:tr>`;
+  return x+'</w:tbl>';
+}
+function fmtDate(v){if(!v)return'';const[y,m,d]=v.split('-');const bl=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];return`${+d} ${bl[+m-1]} ${y}`}
+function build(){
+  const f=Object.fromEntries(ids.map(i=>[i,$(i).value.trim()]));
+  const today=new Date().toISOString().slice(0,10);
+  let body=P('LOGBOOK PRAKTIKUM MAHASISWA',{b:1,c:1,s:28,a:40})
+    +P(`Mata Kuliah ${LOG.mk} (${LOG.kode})`,{c:1,b:1,a:20})
+    +P(`E-Modul Praktikum ${LOG.no} · Sub-CPMK ${LOG.sub} · ${LOG.title}`,{c:1,a:20})
+    +P('Program Studi D3 Rekam Medis dan Informasi Kesehatan · Poltekkes Kemenkes Malang',{c:1,a:200});
+  body+=T(null,[['Nama mahasiswa',f['lg-nama']],['NIM',f['lg-nim']],['Kelas / semester',f['lg-kelas']||'-'],['Nama kelompok',f['lg-kel']||'-'],['Dosen pengampu',f['lg-dosen']||'-']],[3200,11300],{bf:1});
+  body+=P('',{a:120});
+  const rows=rowsEl.map((tr,k)=>{const q=tr.querySelectorAll('input'),r=LOG.rows[k],v=q[2].checked;
+    return[String(k+1),[r.lab,`TM ${r.tm} · Sesi ${r.sesi}`,`Kegiatan ${r.u}`],v?fmtDate(q[0].value)||'-':'',v?r.keg.map(x=>'• '+x):['Belum dilaksanakan'],v?r.has.join(', '):'',v?(q[1].value.trim()||'Tidak ada'):'',v?['✔ Tervalidasi',f['lg-nama']]:'',''];});
+  body+=T(['No.','Praktikum','Tanggal','Kegiatan yang dikerjakan','Hasil (bukti unjuk kerja)','Kendala','Validasi mahasiswa','Paraf dosen'],rows,[500,1700,1400,4900,2300,1400,1500,1100],{cc:[0,6]});
+  body+=P('',{a:160})+P('Saya menyatakan bahwa kegiatan yang saya validasi pada logbook ini benar-benar telah saya laksanakan.',{i:1,a:200});
+  body+=T(null,[[['Mengetahui,','Dosen pengampu,','','','',`(${f['lg-dosen']||'..................................'})`,'NIP.'],[`Malang, ${fmtDate(today)}`,'Mahasiswa,','','','',`(${f['lg-nama']})`,`NIM. ${f['lg-nim']}`]]],[7250,7250],{nob:1,cc:[0,1]});
+  const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="16838" w:h="11906" w:orient="landscape"/><w:pgMar w:top="1000" w:right="1000" w:bottom="1000" w:left="1000" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  const ct='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>';
+  const rels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>';
+  return zip([['[Content_Types].xml',ct],['_rels/.rels',rels],['word/document.xml',doc]]);
+}
+window.__buildLogbook=build;
+function download(){
+  const blob=build(),nim=$('lg-nim').value.trim().replace(/[^\w-]+/g,'');
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`Logbook_Praktikum_${LOG.kode}_EMP${LOG.no}_${nim||'mahasiswa'}.docx`;
+  document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);
+  $('lg-msg').textContent='Logbook diunduh. Cetak, lalu mintakan paraf dosen pada kolom yang tersedia.';
+}
+load();
+document.querySelector('#logbook').addEventListener('input',e=>{if(e.target.type==='checkbox')return;state();save()});
+document.querySelector('#logbook').addEventListener('change',e=>{if(e.target.id==='lg-all'){rowsEl.forEach(tr=>tr.querySelector('td.v input').checked=e.target.checked)}state();save()});
+$('lg-dl').addEventListener('click',download);
+state();
+})();
 </script></body></html>
