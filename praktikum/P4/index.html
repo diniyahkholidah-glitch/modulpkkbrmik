@@ -1,0 +1,2085 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>E-Modul Praktikum 4 PKKB · Sub-CPMK 5.1.5</title><meta content="E-modul ajar berbasis web untuk mata kuliah Metodologi Penelitian Kesehatan program studi D3 Rekam Medis dan Informasi Kesehatan. Mahasiswa membaca materi per kegiatan belajar, menonton video, mengerjakan latihan pilihan ganda interaktif dengan umpan balik, serta melihat tes formatif dan tugas. Tampilan bergradasi tosca dengan kartu modul, tabel, dan diagram alur berpikir ilmiah. Mirip modul pembelajaran daring atau e-learning kampus." name="claude:search"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><style>
+:root{color-scheme:light dark;--bg:light-dark(#f3fbfa,#081716);--card:light-dark(#ffffff,#0f2422);--ink:light-dark(#0b2422,#e2f5f2);--mute:light-dark(#46625f,#a3c4bf);--line:light-dark(#c9ebe6,#1f3d3a);--o1:#115e59;--o2:#0d9488;--o3:#2dd4bf;--tint:light-dark(#e3f6f3,#132e2b);--acc:light-dark(#0f766e,#5eead4);--grad:linear-gradient(120deg,#115e59 0%,#0d9488 50%,#2dd4bf 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 14px}
+h3{font-size:19px;margin:26px 0 8px;color:var(--acc)}
+h4{font-size:16.5px;margin:18px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 8px;background:var(--card)}
+th{background:var(--grad);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:600}
+.mute{color:var(--mute)}
+details.acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--card)}
+details.acc>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal);list-style:none}
+details.acc>summary::before{content:"▸ ";}
+details.acc[open]>summary::before{content:"▾ ";}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>*:not(summary){margin-left:16px;margin-right:16px}
+td.grp{font-weight:700;background:light-dark(#e6f7f4,#12302d)}
+p.cap{font-weight:700;font-size:14px;margin:16px 0 6px}
+.hero.prak{background:linear-gradient(120deg,#134e4a 0%,#0f766e 45%,#14b8a6 100%)}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--acc)}.stack td:empty{display:none}}
+.hero{background:var(--grad);color:#fff;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.2),rgba(255,255,255,0) 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.back{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{background:rgba(255,255,255,.28)}
+.lbox{background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-left:auto}.logo{height:38px;width:auto;display:block}@media(max-width:480px){.logo{height:28px}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 40px;position:relative;z-index:1}
+.idn{margin:0 0 18px;font-size:15.5px;line-height:1.5}.idn p{margin:0;opacity:.95}.idn .mk{font-weight:800;font-size:17px;opacity:1}.idn .ps{white-space:nowrap;font-size:clamp(12.5px,1.9vw,15.5px)}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.by{margin:0 0 18px;font-size:16.5px}.by strong{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.start{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:#fff;color:#115e59;font-weight:800;text-decoration:none}
+.start:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:980px;margin:0 auto;scrollbar-width:thin}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--tint)}
+.nav a.on{background:var(--grad);color:#fff;border-color:transparent}
+@media(max-width:900px){.nav{position:static}}
+main section{padding:44px 0 8px}
+.box{border-radius:16px;padding:18px 20px;margin:14px 0 20px;background:var(--tint);border-left:5px solid var(--o2)}
+.box b.t{display:block;margin-bottom:6px;color:var(--acc)}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.ex{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--o3)}
+.case{background:var(--grad);color:#fff;border:0;border-radius:18px;padding:22px 24px}
+.case b.t{color:#fff;font-size:19px}
+.case ol{margin:8px 0 0;padding-left:22px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:6px}
+figure{margin:18px 0 24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:#46625f;margin-top:8px}
+.vid{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0 14px}
+.vid:hover{border-color:var(--o2)}
+.play{flex:none;width:112px;aspect-ratio:16/10;border-radius:12px;background:var(--grad);display:grid;place-items:center}
+.vid small{color:var(--mute);display:block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:10px 0 20px}
+.grid2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.grid2 b{display:block;color:var(--acc);margin-bottom:2px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0 8px}
+.flow div{flex:1 1 130px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.flow small{display:block;font-weight:500;font-size:13px;margin-top:4px;color:var(--mute)}
+.flow .hi{background:var(--grad)!important;color:#fff;border:0}.flow .hi small{color:#fff}
+.flow span{align-self:center;color:var(--acc);font-weight:800;font-size:20px;flex:none}
+.kbh{background:var(--grad);color:#fff;border-radius:20px;padding:20px 22px;margin:8px 0 18px}
+.kbh small{display:block;font-weight:700;opacity:.92;font-size:14px}
+.kbh h2{margin:4px 0 0;color:#fff}
+.kbh p{margin:8px 0 0;opacity:.95;font-size:15px}
+.task{background:var(--card);border:2px solid var(--o2);border-radius:18px;padding:20px 22px;margin:18px 0}
+.task .tag{display:inline-block;background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.task h3{margin:4px 0 6px}
+.task .meta{font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.lat{margin-top:26px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.q p{font-weight:600;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--tint)}
+.q input{margin-top:5px;accent-color:#0d9488;width:18px;height:18px;flex:none}
+.q label.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#0f2a1a)}
+.q label.no{border-color:#dc2626;background:light-dark(#fef2f2,#2c1111)}
+.fb{font-size:14.5px;border-radius:10px;padding:10px 12px;background:var(--tint);display:none}
+.fb.show{display:block}
+.score{font-weight:800;font-size:18px;color:var(--acc)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 6px 0 0}
+.btn:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.reveal{display:none;margin-top:10px;font-size:15px;background:var(--tint);border-radius:10px;padding:10px 12px}
+.reveal.show{display:block}
+.kbsep{border:0;border-top:2px dashed var(--line);margin:40px 0 0}
+.soon{background:var(--card);border:1px dashed var(--o2);border-radius:16px;padding:16px 18px;color:var(--mute)}
+.ref li{margin-bottom:10px;padding-left:2em;text-indent:-2em;list-style:none}
+.ref{padding:0}.ref a{overflow-wrap:anywhere}
+.rh{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:16px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ch{background:var(--grad);color:#fff;padding:14px 18px}
+.card .ch small{display:block;font-weight:700;font-size:13px;opacity:.92}
+.card .ch h3{color:#fff;margin:4px 0 0;font-size:18px;line-height:1.3}
+.card ul{list-style:none;padding:14px 18px 0;margin:0;font-size:14.5px}
+.card li{border-bottom:1px solid var(--line);padding:0 0 8px}
+.card .go{margin:auto 18px 18px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none}
+.card .go.off{background:var(--tint);color:var(--mute)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:0}
+.dl a.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.go.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.wbar{display:flex;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:6px 0 18px}
+.wbar span{padding:12px 10px;text-align:center}
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-left:3px solid var(--o2)}
+.tl li{position:relative;padding:0 0 14px 22px;margin:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{color:var(--acc);display:inline-block;min-width:96px}
+footer{background:var(--grad);color:#fff;margin-top:48px;padding:22px 0;font-size:14px}
+</style><style>
+figure{margin:18px 0}figure img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.lq{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;background:var(--card)}
+.lq p{margin:0}
+.dl{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:6px 8px 6px 0}
+.sh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:28px 0 4px}
+td p{margin:0 0 6px}td p:last-child{margin:0}
+.lk table td{height:2.2em}
+</style></head><body>
+<header class="hero prak"><div class="wrap"><div class="top"><a class="back" href="../../index.html#praktikum">← Daftar Modul</a><span class="lbox"><img class="logo" src="../../logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
+<div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Praktikum MK Penanggulangan Krisis Kesehatan pada Bencana (Kode MK RM541124)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
+<h1>IPE dan Simulasi Bencana</h1><p class="by">Oleh: <strong>Diniyah Kholidah, SST, SGz, MPH.</strong></p>
+<div class="chips"><span class="chip">E-Modul Praktikum 4</span><span class="chip">Sub-CPMK 5.1.5</span><span class="chip">Pertemuan 14–16</span><span class="chip">2 Kegiatan</span></div>
+<a class="start" href="#tentang">Mulai praktikum</a> </div><div><svg class="art" viewBox="0 0 420 340" role="img" aria-label="Ilustrasi praktikum: tim lintas profesi, papan klip lembar kerja, dan tanda triage">
+<circle cx="210" cy="170" r="150" fill="rgba(255,255,255,.12)"/>
+<rect x="130" y="60" width="160" height="220" rx="16" fill="#fff"/><rect x="180" y="48" width="60" height="26" rx="8" fill="#99f6e4"/>
+<rect x="152" y="98" width="20" height="20" rx="4" fill="#ef4444"/><rect x="182" y="102" width="86" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="132" width="20" height="20" rx="4" fill="#eab308"/><rect x="182" y="136" width="70" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="166" width="20" height="20" rx="4" fill="#22c55e"/><rect x="182" y="170" width="80" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="200" width="20" height="20" rx="4" fill="#111827"/><rect x="182" y="204" width="60" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="238" width="116" height="10" rx="5" fill="#5eead4"/>
+<circle cx="70" cy="120" r="22" fill="#fff"/><rect x="48" y="146" width="44" height="60" rx="18" fill="#fff"/>
+<circle cx="352" cy="130" r="22" fill="#fff"/><rect x="330" y="156" width="44" height="60" rx="18" fill="#fff"/>
+<path d="M96 170 Q120 160 128 170" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/><path d="M292 170 Q312 160 326 176" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/>
+</svg></div></div></div></header>
+<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#teori" data-h="teori">Landasan Teori</a><a href="#metode" data-h="metode">Metode</a><a href="#kegiatan" data-h="kegiatan">Kegiatan</a><a href="#penilaian" data-h="penilaian">Penilaian</a><a href="#lk" data-h="lk">Lembar Kerja</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
+<main><section id="tentang"><div class="wrap"><h2>Tentang E-Modul Praktikum Ini</h2><p>E-modul praktikum ini memandu kegiatan praktikum Sub-CPMK 5.1.5 (TM 14–16). Isinya sama dengan Modul Praktikum PKKB D3 RMIK 2027 untuk Sub-CPMK ini, tanpa lampiran kunci dosen.</p><p class="cap"><strong>Tabel 1.5 Capaian Praktikum Sub-CPMK 5.1.5</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Rumusan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sub-CPMK</strong></td>
+<td>Sub-CPMK 5.1.5: Mahasiswa mampu melatih peran dan tanggung jawab
+sebagai profesi kesehatan serta menerapkan kolaborasi interprofesional
+dalam pengelolaan data dan informasi kesehatan pada penanggulangan
+krisis bencana melalui simulasi IPE dengan efektif dan sesuai standar
+profesi RMIK (C4, A4, P3).</td>
+</tr>
+<tr>
+<td><strong>Bahan kajian</strong></td>
+<td>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional; Latihan Kolaborasi Interprofesional dengan HCC (Health
+Crisis Collab) dan Final Practice</td>
+</tr>
+<tr>
+<td><strong>Indikator penilaian</strong></td>
+<td><p>1. Mahasiswa menelaah (C4) peran profesi kesehatan dan peran PMIK
+dalam kolaborasi interprofesional, serta menyajikannya dalam bagan dan
+tabel kolaborasi yang konkret.</p>
+<p>2. Peran RMIK dijalankan dengan benar pada Babak 1 dan 2 dan
+kolaborasi lintas profesi tampak pada keputusan, komunikasi, dan skor
+tim.</p></td>
+</tr>
+<tr>
+<td><strong>Kode taksonomi</strong></td>
+<td>C4 = menganalisis (kognitif); A4 = mengorganisasi nilai (afektif);
+P3 = melakukan keterampilan dengan tepat (psikomotor)</td>
+</tr>
+</tbody>
+</table></div><h3>Peta kegiatan praktikum</h3><div class="scroll"><table class="stack"><thead><tr><th>Kegiatan</th><th>Pertemuan</th><th>Judul</th><th>Waktu</th></tr></thead><tbody><tr><td>Kegiatan 1</td><td>TM14</td><td>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi Interprofesional</td><td>170 menit</td></tr><tr><td>Kegiatan 2</td><td>TM15–16</td><td>Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis Collab) dan Final Practice</td><td>340 menit</td></tr></tbody></table></div><p class="sh">Tujuan</p><ol type="1">
+<li><p>Menelaah peran profesi kesehatan dan peran PMIK dalam kolaborasi
+tim.</p></li>
+<li><p>Mempraktikkan komunikasi interprofesional (SBAR, MIST,
+closed-loop).</p></li>
+<li><p>Menjalankan peran RMIK pada simulasi: registrasi, distribusi
+data, tracing, rekap, dan kerahasiaan.</p></li>
+<li><p>Merefleksikan kinerja tim dan menyusun perbaikan.</p></li>
+</ol><div class="box"><b class="t">Cara memakai e-modul praktikum</b><ol><li>Pelajari Landasan Teori dan Bab yang sesuai pada E-Modul Ajar sebelum praktikum.</li><li>Baca prosedur, sintaks, dan kasus pada bagian Kegiatan.</li><li>Isi lembar kerja dan logbook selama praktikum dengan waktu nyata.</li><li>Periksa hasil dengan daftar tilik, lalu unggah luaran ke Google Classroom.</li></ol></div><details class="acc"><summary>Tata tertib praktikum</summary><p><strong>1. Kehadiran dan Ketepatan Waktu</strong></p><ul>
+<li><p>Mahasiswa hadir tepat waktu sesuai jadwal dan mengisi daftar
+hadir setiap sesi.</p></li>
+<li><p>Mahasiswa yang terlambat lebih dari 10 menit tidak diperbolehkan
+mengikuti praktikum, kecuali dengan izin dosen atau pengawas
+praktikum.</p></li>
+</ul><p><strong>2. Pakaian dan Perlengkapan</strong></p><ul>
+<li><p>Mahasiswa mengenakan pakaian sopan dan rapi sesuai ketentuan
+institusi; pada praktik keterampilan (BLS, triage, evakuasi) memakai
+pakaian yang memudahkan gerak dan sepatu tertutup.</p></li>
+<li><p>Mahasiswa membawa perlengkapan yang dibutuhkan: laptop, buku
+catatan, alat tulis, dan modul praktikum ini.</p></li>
+</ul><p><strong>3. Penggunaan Perangkat dan Alat</strong></p><ul>
+<li><p>Perangkat komputer, manekin, AED latih, tandu, dan alat lain
+dipakai hanya untuk kegiatan praktikum.</p></li>
+<li><p>Mahasiswa menjaga kebersihan alat dan tidak memodifikasi atau
+menginstal program tanpa izin.</p></li>
+<li><p>Kerusakan akibat kelalaian menjadi tanggung jawab yang
+bersangkutan.</p></li>
+</ul><p><strong>4. Pelaksanaan Praktikum</strong></p><ul>
+<li><p>Mahasiswa mengikuti instruksi dosen atau PLP dengan tertib dan
+cermat, serta menyelesaikan tugas pada sesi praktikum.</p></li>
+<li><p>Dilarang menyalin pekerjaan orang lain tanpa izin
+(plagiarisme).</p></li>
+<li><p>Seluruh data kasus adalah fiktif; dilarang memotret atau menyalin
+data pasien nyata.</p></li>
+</ul><p><strong>5. Keselamatan, Keamanan, dan Kerapian</strong></p><ul>
+<li><p>Mahasiswa mengutamakan keselamatan diri, teman, dan manekin;
+hentikan latihan bila ada yang cedera atau tidak nyaman.</p></li>
+<li><p>Mahasiswa menjaga keamanan data hasil pekerjaan, lalu merapikan
+tempat kerja setelah praktikum.</p></li>
+</ul><p><strong>6. Kedisiplinan dan Etika</strong></p><ul>
+<li><p>Mahasiswa bersikap sopan, tidak mengganggu jalannya praktikum,
+dan menghormati dosen, PLP, serta teman.</p></li>
+</ul><p><strong>7. Sanksi</strong></p><ul>
+<li><p>Pelanggaran dapat dikenai peringatan, pengurangan nilai, hingga
+dilarang mengikuti praktikum berikutnya.</p></li>
+<li><p>Pelanggaran berat seperti perusakan alat atau plagiarisme
+diproses sesuai kebijakan institusi.</p></li>
+</ul></details><details class="acc"><summary>Format laporan praktikum</summary><p><strong>LAPORAN PELAKSANAAN PRAKTIKUM</strong></p><p><strong>MATA KULIAH PENANGGULANGAN KRISIS KESEHATAN PADA
+BENCANA</strong></p><p>Disusun oleh: Nama / Kelompok</p><p><strong>PROGRAM STUDI D3 RMIK, JURUSAN REKAM MEDIS DAN INFORMASI
+KESEHATAN, POLTEKKES KEMENKES MALANG</strong></p><p>&lt;&lt;Tahun&gt;&gt;</p><ol type="1">
+<li><p><strong>Sub Capaian Pembelajaran Mata Kuliah (Bahan
+Kajian):</strong> tuliskan sub-CPMK dari kegiatan yang dikerjakan (lihat
+Tabel 1.2).</p></li>
+<li><p><strong>Capaian Pembelajaran Praktikum (indikator pada
+RPS):</strong> tuliskan indikator kegiatan (lihat Bab I bagian
+C).</p></li>
+<li><p><strong>Tujuan Praktikum:</strong> tulis tujuan praktikum yang
+dikerjakan.</p></li>
+<li><p><strong>Alat dan Bahan:</strong> daftar alat dan bahan yang
+dipakai.</p></li>
+<li><p><strong>Dasar Teori:</strong> ringkasan teori dengan
+sitasi.</p></li>
+<li><p><strong>Prosedur:</strong> tahapan pada lembar kerja, dapat
+digambar sebagai bagan alir (flow chart); sertakan waktu nyata dari
+logbook.</p></li>
+<li><p><strong>Hasil (indikator capaian):</strong> capaian yang
+diharapkan.</p></li>
+<li><p><strong>Kegiatan Praktikum:</strong> tabel Nomor, Materi, Sifat
+Kegiatan, dan Tanggal.</p></li>
+<li><p><strong>Hasil Praktikum:</strong> hasil nyata, mengacu pada butir
+7.</p></li>
+<li><p><strong>Kesimpulan:</strong> tujuan praktikum tercapai atau tidak
+tercapai (capaian pembelajaran praktikum).</p></li>
+</ol><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Sub-CPMK</th>
+<th>Materi</th>
+<th>Sifat kegiatan</th>
+<th>Tanggal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5.1.2</td>
+<td>Pemetaan Sistem Komando Insiden (ICS)</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>5.1.2</td>
+<td>Menyusun Rencana Kontinjensi dan HERP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>5.1.2</td>
+<td>Sistem RHA dan SITREP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>5.1.2</td>
+<td>Integrasi Sistem Respons Bencana: Presentasi Portofolio</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>5.1.3</td>
+<td>Simulasi dan Evaluasi Prosedur Basic Life Support</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>5.1.3</td>
+<td>Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi Korban
+Bencana</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>5.1.4</td>
+<td>Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>5.1.4</td>
+<td>Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>5.1.5</td>
+<td>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>5.1.5</td>
+<td>Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis
+Collab) dan Final Practice</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="teori"><div class="wrap"><div class="kbh"><small>Landasan Teori · Sub-CPMK 5.1.5</small><h2>IPE dan Simulasi Bencana</h2></div><p>Bagian ini merangkum teori Sub-CPMK 5.1.5 menurut bahan kajian RPS:
+konsep dan peran kolaborasi interprofesional serta simulasi bencana
+terpadu. Praktik simulasi memakai aplikasi HCC (Health Crisis Collab)
+beserta Panduan Penggunaan HCC. Penjelasan lengkap tersedia pada Modul
+Ajar PKKB (Sub-CPMK 5.1.5).</p><h3 id="e.1-pendidikan-dan-kolaborasi-interprofesional">E.1 Pendidikan
+dan Kolaborasi Interprofesional</h3><p>Menurut WHO (2010), Interprofessional Education (IPE) terjadi ketika
+mahasiswa dari dua profesi atau lebih belajar bersama, tentang satu sama
+lain, dan dari satu sama lain untuk meningkatkan kolaborasi dan mutu
+pelayanan. Pada bencana, kegagalan komunikasi antarprofesi menjadi salah
+satu sumber kesalahan yang paling sering, sehingga kompetensi ini
+dilatih sebelum terjun ke lapangan.</p><p class="cap"><strong>Tabel 3.1 Domain Kompetensi Kolaborasi
+Interprofesional</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Domain (IPEC)</th>
+<th>Makna bagi mahasiswa RMIK</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nilai dan etika</td>
+<td>Menghormati peran profesi lain, menjaga kerahasiaan, mengutamakan
+keselamatan korban</td>
+</tr>
+<tr>
+<td>Peran dan tanggung jawab</td>
+<td>Memahami cakupan kerja sendiri dan batasannya serta menghargai
+cakupan profesi lain</td>
+</tr>
+<tr>
+<td>Komunikasi interprofesional</td>
+<td>Menyampaikan informasi singkat, jelas, dan lengkap serta memastikan
+pesan dipahami</td>
+</tr>
+<tr>
+<td>Tim dan kerja sama tim</td>
+<td>Berkontribusi sebagai anggota tim, menyelesaikan konflik, dan
+berbagi kepemimpinan</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari IPEC (2016) dan WHO (2010).</em></p><figure><img alt="Gambar 2.5 Empat domain kompetensi kolaborasi interprofesional" loading="lazy" src="img/3a091a311f1d7b1b2b0f60420eca3f3e26c0217e.png"/><figcaption>Gambar 2.5 Empat domain kompetensi kolaborasi interprofesional Sumber: diadaptasi oleh penulis dari IPEC (2016).</figcaption></figure><h3 id="e.2-peran-profesi-kesehatan-dalam-bencana">E.2 Peran Profesi
+Kesehatan dalam Bencana</h3><p class="cap"><strong>Tabel 3.2 Peran Profesi di Lokasi Bencana</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Profesi</th>
+<th>Peran</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dokter</td>
+<td>Pemeriksaan, keputusan klinis, tindakan, rujukan</td>
+</tr>
+<tr>
+<td>Perawat</td>
+<td>Asuhan keperawatan, triage, pemantauan korban</td>
+</tr>
+<tr>
+<td>Bidan</td>
+<td>Pelayanan kesehatan ibu dan anak, kesehatan reproduksi</td>
+</tr>
+<tr>
+<td>Kesehatan masyarakat dan K3</td>
+<td>Surveilans, sanitasi, keselamatan lokasi</td>
+</tr>
+<tr>
+<td>Gizi, farmasi, laboratorium</td>
+<td>Penanganan gizi, logistik obat, pemeriksaan penunjang</td>
+</tr>
+<tr>
+<td>Asuransi kesehatan</td>
+<td>Verifikasi kepesertaan, pembiayaan dan klaim korban</td>
+</tr>
+<tr>
+<td>PMIK</td>
+<td>Registrasi dan identifikasi korban, rekam medis darurat, tracing,
+rekap data untuk SITREP, kerahasiaan</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari Modul Ajar PKKB (Sub-CPMK 5.1.5).</em></p><p><strong>Contoh alur kolaborasi PMIK:</strong> perawat triage
+menyerahkan data korban kepada petugas RMIK → RMIK meregistrasi dan
+menempelkan nomor RM → salinan formulir diberikan kepada tim klinis dan
+pos tracing → rekap berkala dikirim ke koordinator untuk SITREP.</p><h3 id="e.3-komunikasi-efektif-antarprofesi">E.3 Komunikasi Efektif
+Antarprofesi</h3><p class="cap"><strong>Tabel 3.3 Alat Komunikasi Antarprofesi</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Alat</th>
+<th>Fungsi</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SBAR</td>
+<td>Melaporkan kondisi</td>
+<td>Situation, Background, Assessment, Recommendation (Haig et al.,
+2006)</td>
+</tr>
+<tr>
+<td>MIST</td>
+<td>Serah terima korban ke fasilitas rujukan</td>
+<td>Mechanism, Injuries, Signs, Treatment</td>
+</tr>
+<tr>
+<td>Closed-loop communication</td>
+<td>Memastikan pesan diterima</td>
+<td>Pengirim memberi instruksi → penerima mengulang → pengirim
+membenarkan</td>
+</tr>
+<tr>
+<td>Check-back dan call-out</td>
+<td>Mencegah salah dengar di lingkungan bising</td>
+<td>Mengulang angka dan nama kunci</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari Haig et al. (2006) dan Modul Ajar PKKB
+(Sub-CPMK 5.1.5).</em></p><figure><img alt="Gambar 2.6 Komunikasi terstruktur SBAR" loading="lazy" src="img/1137d0dcf5c30b4ae8f240a227bec059e0b8a195.png"/><figcaption>Gambar 2.6 Komunikasi terstruktur SBAR Sumber: diadaptasi oleh penulis dari Haig et al. (2006).</figcaption></figure><h3 id="e.4-resolusi-konflik-dalam-tim">E.4 Resolusi Konflik dalam
+Tim</h3><ul>
+<li><p>Pisahkan masalah dari orangnya dan fokus pada keselamatan
+korban.</p></li>
+<li><p>Dengarkan perspektif pihak lain dan ulangi untuk memastikan
+pemahaman.</p></li>
+<li><p>Gunakan fakta dan data (misalnya jumlah korban), bukan
+asumsi.</p></li>
+<li><p>Cari kesepakatan sementara dan eskalasi ke koordinator bila tidak
+selesai.</p></li>
+<li><p>Dokumentasikan keputusan dan lakukan refleksi
+sesudahnya.</p></li>
+</ul><h3 id="e.5-simulasi-bencana-terpadu-dengan-hcc">E.5 Simulasi Bencana
+Terpadu dengan HCC</h3><p>Simulasi bencana skala besar mengintegrasikan konsep, sistem
+informasi, BLS, triage, dan kolaborasi. Pelaksanaan IPE PKKB 2026
+memakai skenario banjir dan tanah longsor Waduk Selorejo; skenario dan
+penempatan tahun 2027 mengikuti Panduan IPE PKKB yang berlaku.</p><p><strong>HCC (Health Crisis Collab)</strong> adalah aplikasi simulasi
+berbasis web yang menempatkan sembilan program studi kesehatan dalam
+satu Posko Komando Darurat. Semua profesi melihat satu Ruang Situasi
+Bersama berisi sembilan indikator, dan kemajuan satu profesi bergantung
+pada kontribusi profesi lain. Alurnya: Koordinator HEOC (fasilitator)
+memimpin, Babak 1 berupa RHA, dan Babak 2 berupa SITREP. Keputusan Babak
+2 sebuah profesi terkunci sampai indikator profesi pemasoknya mencapai
+55.</p><p><strong>Learning outcome RMIK:</strong> registrasi korban darurat
+termasuk korban tidak dikenal; penyediaan dan distribusi informasi rekam
+medis kepada tim medis; penelusuran (tracing) korban; pengelolaan rekam
+medis pasien kronik di shelter; rekapitulasi data untuk SITREP; dan
+penerapan kerahasiaan pada kondisi darurat.</p><h3 id="e.6-debriefing-dan-refleksi">E.6 Debriefing dan Refleksi</h3><p>Debriefing dilakukan segera setelah simulasi dengan kerangka
+sederhana: apa yang terjadi → mengapa → apa yang akan dilakukan berbeda.
+Hasilnya dituangkan pada refleksi di laporan praktikum dan portofolio
+IPE.</p></div></section><hr class="kbsep"><section id="metode"><div class="wrap"><h2>Metode dan Luaran Pembelajaran</h2><p>Kegiatan 1 memakai Inquiry-Based Learning (penugasan individu);
+Kegiatan 2 memakai Interprofessional Education (IPE) dengan
+Simulation-Based Learning (SBL) menggunakan aplikasi HCC.
+Pengorganisasian kegiatan:</p><ul>
+<li><p>Kegiatan 1: kelompok 4–5 mahasiswa RMIK.</p></li>
+<li><p>Kegiatan 2: latihan kolaborasi dengan aplikasi HCC; mahasiswa D3
+RMIK memerankan profesi RMIK bersama mahasiswa profesi lain (satu peran
+diisi satu atau dua mahasiswa), dipandu fasilitator sebagai Koordinator
+HEOC. Simulasi lapangan mengikuti Panduan IPE yang berlaku.</p></li>
+<li><p>Fasilitator dan observer dari tim dosen; briefing sebelum dan
+debriefing sesudah simulasi.</p></li>
+</ul><p class="cap"><strong>Tabel 3.4 Sintaks Pembelajaran Sub-CPMK 5.1.5</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tahap</th>
+<th>Kegiatan 1</th>
+<th>Kegiatan 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Orientasi</td>
+<td>Prebriefing dan pembentukan tim (Sesi 1, TM15)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Eksplorasi mandiri</td>
+<td>Babak 1: RHA dan tugas performa (Sesi 1)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Analisis individual</td>
+<td>Babak 2: SITREP dan kolaborasi (Sesi 1)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Sintesis dan visualisasi</td>
+<td>Debriefing latihan (Sesi 1)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Refleksi</td>
+<td>Final Practice: simulasi komprehensif (Sesi 2, TM16)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Tindak lanjut: pengumpulan (R4)</td>
+<td>Evaluasi: kuis profesi, survei, dan debriefing akhir (Sesi 2)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>–</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+</tr>
+</tbody>
+</table></div><h3>Luaran praktikum</h3><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kegiatan</th>
+<th>Luaran</th>
+<th>Nama berkas PDF</th>
+</tr>
+</thead>
+<tbody>
+
+
+
+
+
+
+
+
+<tr>
+<td>9</td>
+<td>5.1.5-1: Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam
+Kolaborasi Interprofesional</td>
+<td>lembar kerja tugas 2 (pdf): peran profesi, peran PMIK, bagan
+struktur tim, tabel kolaborasi, dan refleksi</td>
+<td>Kelompok_P515_Kegiatan1.pdf</td>
+</tr>
+<tr>
+<td>10</td>
+<td>5.1.5-2: Latihan Kolaborasi Interprofesional dengan HCC (Health
+Crisis Collab) dan Final Practice</td>
+<td>lembar kerja log HCC; laporan praktikum IPE; refleksi individu;
+berkas CSV kuis dan survei</td>
+<td>Kelompok_P515_Kegiatan2.pdf</td>
+</tr>
+</tbody>
+</table></div></div></section><hr class="kbsep"><section id="kegiatan"><div class="wrap"><div class="kbh"><small>Kegiatan Praktikum · Sub-CPMK 5.1.5</small><h2>IPE dan Simulasi Bencana</h2><p>2 kegiatan · TM 14–16</p></div><h3 id="judul-praktikum-3">1. Judul Praktikum</h3><p>Kolaborasi Interprofesional dan Simulasi IPE Bencana.</p><p class="cap"><strong>Tabel 4.21 Identitas Kegiatan Sub-CPMK 5.1.5</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kegiatan</th>
+<th>Metode</th>
+<th>Waktu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kegiatan 1: Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam
+Kolaborasi Interprofesional</td>
+<td>Inquiry-Based Learning (penugasan individu)</td>
+<td>170 menit (R4, penugasan individu terbimbing)</td>
+</tr>
+<tr>
+<td>Kegiatan 2: Latihan Kolaborasi Interprofesional dengan HCC (Health
+Crisis Collab) dan Final Practice</td>
+<td>Interprofessional Education (IPE) dengan Simulation-Based Learning
+(SBL) menggunakan aplikasi HCC</td>
+<td>2 sesi × 170 menit: Sesi 1 latihan simulasi IPE tanpa bobot (TM15);
+Sesi 2 Final Practice sumatif (TM16) mengikuti Instrumen Ujian Praktik;
+laporan R4</td>
+</tr>
+</tbody>
+</table></div><h3 id="materi-3">2. Materi</h3><p><strong>Kegiatan 1: Tugas 2: Analisis Peran Profesi Kesehatan dan
+PMIK dalam Kolaborasi Interprofesional.</strong> Menelaah peran minimal
+lima profesi kesehatan dan peran PMIK dalam registrasi pasien,
+pengelolaan dokumen rekam medis, dan pengolahan data pada penanggulangan
+krisis kesehatan, lalu menyajikannya dalam bagan struktur tim dan tabel
+kolaborasi.</p><p><strong>Kegiatan 2: Latihan Kolaborasi Interprofesional dengan HCC
+(Health Crisis Collab) dan Final Practice.</strong> Berlatih kolaborasi
+interprofesional pada kasus bencana melalui aplikasi HCC. Sembilan
+profesi berbagi satu Ruang Situasi Bersama berisi sembilan indikator.
+Alurnya mengikuti struktur Panduan IPE PKKB: HEOC sebagai pusat
+koordinasi, RHA sebagai penilaian awal (Babak 1), dan SITREP sebagai
+laporan respons terpadu (Babak 2). Mahasiswa RMIK menjalankan perannya
+pada keterpaduan data pasien, termasuk registrasi korban, triase, dan
+pelacakan.</p><h3 id="alat-dan-bahan-3">3. Alat dan Bahan</h3><p><strong>Kegiatan 1: Tugas 2: Analisis Peran Profesi Kesehatan dan
+PMIK dalam Kolaborasi Interprofesional</strong></p><ul>
+<li><p>Skenario kasus</p></li>
+<li><p>Template bagan dan tabel kolaborasi</p></li>
+<li><p>Lembar Kerja Praktikum 1 (Lampiran 3)</p></li>
+</ul><p><strong>Kegiatan 2: Latihan Kolaborasi Interprofesional dengan HCC
+(Health Crisis Collab) dan Final Practice</strong></p><ul>
+<li><p>Berkas aplikasi HCC_Health_Crisis_Collab.html (dibuka di Chrome,
+Edge, atau Firefox; berjalan tanpa internet)</p></li>
+<li><p>Buku Panduan Penggunaan HCC (PDF atau Word; dapat diunduh dari
+tombol Panduan di aplikasi)</p></li>
+<li><p>Laptop atau komputer untuk tiap profesi, satu layar bersama untuk
+Koordinator HEOC</p></li>
+<li><p>Formulir acuan simulasi lapangan: RMK-REG-01 dan
+RMK-TRC-01</p></li>
+<li><p>Lembar Kerja Praktikum 2 (Lampiran 3) dan logbook</p></li>
+</ul><div class="box"><b class="t">Keselamatan</b>
+<p>Peringatan teknis: progres simulasi hilang bila halaman dimuat ulang,
+dan catatan refleksi serta hasil kuis dan survei tidak tersimpan
+otomatis. Jangan menutup atau memuat ulang halaman sebelum mengunduh CSV
+dan menyalin catatan.</p></div><h3 id="prosedur-3">4. Prosedur</h3><p>Setiap kegiatan dikerjakan mengikuti tahap sintaks. Kolom *Menit ke-*
+menunjukkan rentang waktu setiap tahap, sedangkan kolom *Durasi*
+menunjukkan lama unjuk kerja pada tahap itu. Waktu ini bukan total
+durasi praktikum. Mahasiswa memakainya untuk mengisi logbook (Lampiran
+2) dan menulis kronologi pada laporan. Tahap yang belum selesai
+diselesaikan di luar jam praktikum sebelum batas pengumpulan.</p><p><strong>Kegiatan 1: Tugas 2: Analisis Peran Profesi Kesehatan dan
+PMIK dalam Kolaborasi Interprofesional (170 menit)</strong></p><p class="cap"><strong>Tabel 4.22 Sintaks dan Prosedur Unjuk Kerja 5.1.5 Kegiatan
+1</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Orientasi</td>
+<td>1–15</td>
+<td>15</td>
+<td>Menerima pengantar dan Lembar Kerja Tugas 2, memahami tujuan dan
+rubrik</td>
+<td>Menjelaskan pentingnya kolaborasi interprofesional dan tugas yang
+dikerjakan</td>
+<td>Lembar Kerja Tugas 2</td>
+</tr>
+<tr>
+<td>2. Eksplorasi mandiri</td>
+<td>16–65</td>
+<td>50</td>
+<td>Mempelajari materi di Google Classroom dan mencari sumber terpercaya
+tentang peran profesi</td>
+<td>Menyediakan materi dan memantau</td>
+<td>Catatan hasil penelusuran</td>
+</tr>
+<tr>
+<td>3. Analisis individual</td>
+<td>66–115</td>
+<td>50</td>
+<td>Menganalisis peran setiap profesi dan kontribusi PMIK pada
+registrasi, DRM, dan pengolahan data</td>
+<td>Membimbing dengan pertanyaan pemantik</td>
+<td>Bagian 1 dan Bagian 2 lembar kerja</td>
+</tr>
+<tr>
+<td>4. Sintesis dan visualisasi</td>
+<td>116–150</td>
+<td>35</td>
+<td>Menyusun bagan struktur tim dan tabel kolaborasi dengan contoh
+konkret</td>
+<td>Memberi umpan balik</td>
+<td>Bagian 3 lembar kerja</td>
+</tr>
+<tr>
+<td>5. Refleksi</td>
+<td>151–170</td>
+<td>20</td>
+<td>Menulis refleksi tentang pentingnya kolaborasi, kontribusi PMIK, dan
+tantangannya</td>
+<td>Memandu refleksi</td>
+<td>Refleksi (maksimal 200 kata)</td>
+</tr>
+<tr>
+<td>6. Tindak lanjut: pengumpulan (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Melengkapi lembar kerja, mengubahnya menjadi PDF, dan mengunggahnya
+ke Google Classroom</td>
+<td>Menilai dengan rubrik</td>
+<td>Berkas PDF di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kegiatan 2: Latihan Kolaborasi Interprofesional dengan HCC
+(Health Crisis Collab) dan Final Practice (340 menit)</strong></p><p class="cap"><strong>Tabel 4.23 Sintaks dan Prosedur Unjuk Kerja 5.1.5 Kegiatan
+2</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Prebriefing dan pembentukan tim (Sesi 1, TM15)</td>
+<td>1–20</td>
+<td>20</td>
+<td>Menyimak briefing Koordinator HEOC, membaca Panduan Penggunaan HCC,
+membuka aplikasi, memilih peran profesi, dan membaca briefing
+skenario</td>
+<td>Fasilitator bertindak sebagai Koordinator HEOC: memilih skenario dan
+membagi 9 peran</td>
+<td>Daftar hadir, peran profesi, catatan briefing</td>
+</tr>
+<tr>
+<td>2. Babak 1: RHA dan tugas performa (Sesi 1)</td>
+<td>21–80</td>
+<td>60</td>
+<td>Setiap profesi mengambil keputusan RHA, menyelesaikan tugas performa
+profesinya (RMIK: klasifikasi triase), dan memantau 9 indikator pada
+Ruang Situasi Bersama</td>
+<td>Mengamati, memberi petunjuk bila macet, memastikan tiap profesi
+aktif</td>
+<td>Tangkapan layar keputusan dan skor tugas performa, catatan log</td>
+</tr>
+<tr>
+<td>3. Babak 2: SITREP dan kolaborasi (Sesi 1)</td>
+<td>81–140</td>
+<td>60</td>
+<td>Membuka keputusan Babak 2 yang terkunci setelah indikator profesi
+pemasok mencapai 55, berkomunikasi lintas profesi (SBAR, closed-loop),
+dan mengikuti rapat koordinasi HEOC bila simulasi macet</td>
+<td>Memimpin rapat koordinasi HEOC (jalur pemulihan) dan mencatat pola
+komunikasi</td>
+<td>Catatan data yang diminta dan diberikan ke profesi lain</td>
+</tr>
+<tr>
+<td>4. Debriefing latihan (Sesi 1)</td>
+<td>141–170</td>
+<td>30</td>
+<td>Membaca dasbor Debrief, mendiskusikan pertanyaan debriefing, dan
+menyalin catatan refleksi</td>
+<td>Memandu debriefing</td>
+<td>Catatan refleksi (salin sebelum aplikasi ditutup)</td>
+</tr>
+<tr>
+<td>5. Final Practice: simulasi komprehensif (Sesi 2, TM16)</td>
+<td>171–280</td>
+<td>110</td>
+<td>Menjalankan simulasi IPE komprehensif (Babak 1 dan 2) secara mandiri
+dalam tim, lalu mengisi Lembar Kerja tambahan tentang tugas profesi PMIK
+dan kolaborasinya</td>
+<td>Mengobservasi dan menilai dengan rubrik Final Practice (Instrumen
+Ujian Praktik)</td>
+<td>Log HCC dan Lembar Kerja tambahan</td>
+</tr>
+<tr>
+<td>6. Evaluasi: kuis profesi, survei, dan debriefing akhir (Sesi
+2)</td>
+<td>281–340</td>
+<td>60</td>
+<td>Mengerjakan kuis profesi dan survei SUS, mengunduh berkas CSV, lalu
+mengikuti debriefing akhir</td>
+<td>Mengumpulkan CSV dan menyimpulkan pembelajaran kolaborasi</td>
+<td>Berkas CSV kuis dan survei, skor kuis</td>
+</tr>
+<tr>
+<td>7. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan praktikum IPE dan refleksi individu, melengkapi
+logbook, dan mengunggah ke Google Classroom</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan, refleksi, dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>340</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="langkah-langkah-3">5. Langkah-langkah</h3><p><strong>Kegiatan 1: Tugas 2: Analisis Peran Profesi Kesehatan dan
+PMIK dalam Kolaborasi Interprofesional</strong></p><ol type="1">
+<li><p>Orientasi dan penerimaan lembar kerja (15 menit).</p></li>
+<li><p>Eksplorasi mandiri materi dan sumber terpercaya (50
+menit).</p></li>
+<li><p>Analisis individual peran profesi dan peran PMIK (50
+menit).</p></li>
+<li><p>Sintesis dan visualisasi: bagan struktur tim dan tabel kolaborasi
+(35 menit).</p></li>
+<li><p>Refleksi (20 menit) dan pengumpulan PDF melalui Google
+Classroom.</p></li>
+</ol><p><strong>Kegiatan 2: Latihan Kolaborasi Interprofesional dengan HCC
+(Health Crisis Collab) dan Final Practice</strong></p><ol type="1">
+<li><p>Baca Panduan Penggunaan HCC sebelum tatap muka (R3), terutama Bab
+3 sampai 5.</p></li>
+<li><p>Buka berkas HCC dengan klik ganda pada peramban; jangan buka dari
+panel pratinjau karena tombol unduh dapat diblokir.</p></li>
+<li><p>Koordinator HEOC memilih skenario, membagikan peran, dan
+membacakan briefing; klik Masuk Ruang Kolaborasi.</p></li>
+<li><p>Babak 1: setiap profesi membuka tabnya, memilih keputusan RHA,
+lalu menyelesaikan tugas performa. RMIK melakukan klasifikasi
+triase.</p></li>
+<li><p>Pantau sembilan indikator pada Ruang Situasi Bersama dan catat
+setiap profesi yang indikatornya rendah.</p></li>
+<li><p>Babak 2: keputusan terbuka bila indikator profesi pemasok
+mencapai 55; minta data dari profesi pemasok dengan SBAR dan konfirmasi
+dengan closed-loop.</p></li>
+<li><p>Jika simulasi macet, Koordinator HEOC memimpin rapat koordinasi
+(jalur pemulihan).</p></li>
+<li><p>Klik Lihat Ringkasan Akhir, lakukan debriefing, dan salin catatan
+refleksi karena tidak tersimpan otomatis.</p></li>
+<li><p>Kerjakan kuis profesi dan survei SUS, lalu unduh berkas CSV
+sebelum aplikasi ditutup atau dimuat ulang.</p></li>
+<li><p>Susun laporan dan logbook, lalu unggah ke Google
+Classroom.</p></li>
+</ol><h3 id="kasus-3">6. Kasus</h3><p>Kasus berikut ditugaskan kepada mahasiswa. Baca seluruh kasus dengan
+teliti, kerjakan semua tugas secara berurutan, dan kumpulkan luaran
+sesuai ketentuan. Nama, lembaga, dan data pada kasus bersifat
+<strong>fiktif</strong>.</p><p><strong>Kasus Kegiatan 1: Kasus Contoh (kunci dosen): Posko Kesehatan
+Setelah Longsor (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Satu posko kesehatan setelah longsor diisi oleh dokter, perawat,
+bidan, petugas gizi, petugas sanitasi, petugas asuransi kesehatan, dan
+petugas RMIK. Dalam satu jam datang 30 korban, tiga di antaranya tidak
+memiliki identitas. Setiap profesi bekerja menurut tugasnya, tetapi data
+yang dihasilkan tidak saling terhubung sehingga koordinator posko sulit
+mengetahui jumlah korban yang sebenarnya.</p><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Petakan peran utama setiap profesi di posko dan data yang
+dihasilkan atau dibutuhkan.</p></li>
+<li><p>Susun bagan kolaborasi yang menunjukkan alur data dan komunikasi
+antarprofesi dengan RMIK sebagai pusat pencatatan.</p></li>
+<li><p>Susun tabel peran dan interaksi dengan RMIK.</p></li>
+<li><p>Tulis satu SBAR dari petugas RMIK kepada koordinator posko
+tentang situasi 30 korban dan tiga korban tanpa identitas.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 1 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Bagan kolaborasi dan tabel peran.</p></li>
+<li><p>SBAR RMIK.</p></li>
+<li><p>Lembar Kerja Praktikum 1 yang terisi, logbook, dan Tugas 2
+(R4).</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Kasus Kegiatan 2: Skenario HCC "Gempa Bumi Purwasari"
+(fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Dalam skenario HCC "Gempa Bumi Purwasari", salah satu masalah kritis
+adalah data pasien yang terpecah antarposko sehingga korban sulit
+dilacak dan pelaporan tidak seragam. Sembilan profesi berbagi satu Ruang
+Situasi Bersama berisi sembilan indikator. Pada Babak 1 petugas RMIK
+memilih keputusan RHA dan menyelesaikan tugas performa klasifikasi
+triase. Pada Babak 2, keputusan lanjutan RMIK baru terbuka bila
+indikator profesi pemasok, misalnya Keperawatan, telah mencapai nilai
+55.</p><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Baca Panduan Penggunaan HCC sebelum praktikum dan pilih peran
+RMIK.</p></li>
+<li><p>Pada Babak 1, pilih keputusan yang menyatukan pencatatan korban
+(satu register dan satu nomor korban) dan selesaikan tugas performa
+klasifikasi triase.</p></li>
+<li><p>Pantau indikator pada Ruang Situasi Bersama dan minta data yang
+dibutuhkan dari profesi lain dengan SBAR dan closed-loop.</p></li>
+<li><p>Pada Babak 2, buka keputusan lanjutan setelah syarat indikator
+terpenuhi dan catat dampak keputusan pada indikator.</p></li>
+<li><p>Catat semua keputusan dalam log HCC dan ikuti debriefing serta
+kuis profesi.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 2 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Log tindakan RMIK (Lembar Kerja Praktikum 2).</p></li>
+<li><p>Laporan praktikum IPE dan refleksi individu.</p></li>
+<li><p>Berkas CSV kuis dan survei, serta logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><h3 id="pelaksanaan-3">7. Pelaksanaan</h3><p>Pelaksanaan dilakukan secara luring di ruang kelas atau laboratorium
+sesuai kegiatan (ruang keterampilan untuk BLS dan triage; laboratorium
+komputer dengan koneksi internet untuk kegiatan RMIK dan HCC), diisi
+dosen pengampu sesuai jadwal program studi; tahap laporan dan logbook
+(R4) dikerjakan melalui Google Classroom. Kasus yang dikerjakan setiap
+kelompok ditetapkan dosen pengampu. Gunakan data kasus sebagai bahan
+berpikir dan jangan menyalin pekerjaan kelompok lain.</p><h3 id="rangkuman-3">8. Rangkuman</h3><ol type="1">
+<li><p><strong>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam
+Kolaborasi Interprofesional:</strong> Kolaborasi efektif bila peran
+jelas dan komunikasi terstruktur.</p></li>
+<li><p><strong>Latihan Kolaborasi Interprofesional dengan HCC (Health
+Crisis Collab) dan Final Practice:</strong> HCC melatih kolaborasi
+karena kemajuan satu profesi bergantung pada kontribusi profesi lain.
+Skor tim adalah skor bersama, sehingga keberhasilan ditentukan oleh
+kerja sama, bukan kinerja individu semata.</p></li>
+</ol></div></section><hr class="kbsep"><section id="penilaian"><div class="wrap"><h2>Evaluasi dan Penilaian</h2><p>Setiap kegiatan dinilai dengan rubrik analitik berskala 1–4 (1 =
+kurang, 2 = cukup, 3 = baik, 4 = sangat baik). <strong>Nilai kegiatan =
+Σ [(skor ÷ 4) × bobot]</strong> pada skala 100. Bobot praktikum terhadap
+nilai akhir mengikuti RPS MK PKKB. Mahasiswa dinyatakan
+<strong>kompeten</strong> bila nilai ≥ 70 dan <strong>tidak
+kompeten</strong> bila nilai &lt; 70.</p><p class="cap"><strong>Tabel 5.9 Rubrik 5.1.5 Kegiatan 1: Tugas 2: Analisis Peran
+Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kelengkapan dan ketepatan penjelasan peran profesi kesehatan</td>
+<td>15</td>
+<td>Minimal lima profesi dijelaskan dengan peran yang spesifik dan
+tepat</td>
+</tr>
+<tr>
+<td>Kedalaman analisis peran PMIK dalam registrasi pasien</td>
+<td>15</td>
+<td>Kontribusi PMIK pada registrasi cepat, akurat, dan
+terkoordinasi</td>
+</tr>
+<tr>
+<td>Kedalaman analisis peran PMIK dalam pengelolaan DRM</td>
+<td>15</td>
+<td>Penyimpanan, keamanan, akses, distribusi, dan cadangan dibahas</td>
+</tr>
+<tr>
+<td>Kedalaman analisis peran PMIK dalam pengolahan data</td>
+<td>15</td>
+<td>Agregasi, analisis, visualisasi, dan pelaporan dibahas</td>
+</tr>
+<tr>
+<td>Ketepatan dan kejelasan bagan struktur tim</td>
+<td>10</td>
+<td>Posisi PMIK dan alur koordinasi tepat dan jelas</td>
+</tr>
+<tr>
+<td>Kemandirian dan kesungguhan mengerjakan tugas</td>
+<td>10</td>
+<td>Dikerjakan sendiri dengan sungguh-sungguh dan bukan hasil
+salinan</td>
+</tr>
+<tr>
+<td>Ketepatan, kelengkapan, dan keterterapan tabel kolaborasi</td>
+<td>15</td>
+<td>Minimal empat contoh kolaborasi dengan bentuk, alur informasi, dan
+output</td>
+</tr>
+<tr>
+<td>Kerapian dan profesionalisme dokumen</td>
+<td>5</td>
+<td>Dokumen rapi, mudah dibaca, dan sesuai format</td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel 5.10 Rubrik 5.1.5 Kegiatan 2: Latihan Kolaborasi
+Interprofesional dengan HCC (Health Crisis Collab) dan Final
+Practice</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Peran RMIK pada Babak 1 dan 2</td>
+<td>2</td>
+<td>Keputusan tepat dan sesuai peran keterpaduan data pasien</td>
+</tr>
+<tr>
+<td>Tugas performa (klasifikasi triase)</td>
+<td>2</td>
+<td>Klasifikasi benar dan alasan RPM dapat dijelaskan</td>
+</tr>
+<tr>
+<td>Kolaborasi lintas profesi</td>
+<td>2</td>
+<td>Meminta dan memberi data dengan SBAR dan closed-loop; membuka Babak
+2 bersama</td>
+</tr>
+<tr>
+<td>Debriefing dan refleksi</td>
+<td>2</td>
+<td>Menjelaskan saling ketergantungan dan perbaikan secara analitis</td>
+</tr>
+<tr>
+<td>Kuis profesi dan survei</td>
+<td>1</td>
+<td>Terselesaikan dan CSV terkumpul</td>
+</tr>
+<tr>
+<td>Laporan dan logbook</td>
+<td>1</td>
+<td>Lengkap dan sesuai waktu tiap tahap</td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Umpan balik</summary><p>Umpan balik diberikan kepada mahasiswa terkait:</p><ol type="1">
+<li><p>Keterlibatan dan kolaborasi dalam kelompok</p></li>
+<li><p>Ketepatan prosedur unjuk kerja dan pengelolaan waktu</p></li>
+<li><p>Kualitas analisis dan solusi pada lembar kerja</p></li>
+<li><p>Presentasi, laporan, dan refleksi</p></li>
+</ol><p>Dosen memberi umpan balik tertulis pada Google Classroom dalam waktu
+yang disepakati dan debriefing singkat pada akhir setiap kegiatan.
+Mahasiswa yang belum kompeten memperbaiki aspek dengan skor 1 dan
+berkonsultasi kembali; perbaikan laporan dapat dilakukan satu kali
+setelah umpan balik (sesuai kebijakan dosen).</p></details><details class="acc"><summary>Daftar tilik (Lampiran 4)</summary><p>Gunakan daftar ini saat telaah antarkelompok dan sebelum mengunggah
+setiap kegiatan.</p><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 1 (5.1.5)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kelengkapan dan ketepatan penjelasan peran profesi kesehatan:
+Minimal lima profesi dijelaskan dengan peran yang spesifik dan
+tepat</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Kedalaman analisis peran PMIK dalam registrasi pasien: Kontribusi
+PMIK pada registrasi cepat, akurat, dan terkoordinasi</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kedalaman analisis peran PMIK dalam pengelolaan DRM: Penyimpanan,
+keamanan, akses, distribusi, dan cadangan dibahas</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kedalaman analisis peran PMIK dalam pengolahan data: Agregasi,
+analisis, visualisasi, dan pelaporan dibahas</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ketepatan dan kejelasan bagan struktur tim: Posisi PMIK dan alur
+koordinasi tepat dan jelas</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Kemandirian dan kesungguhan mengerjakan tugas: Dikerjakan sendiri
+dengan sungguh-sungguh dan bukan hasil salinan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Ketepatan, kelengkapan, dan keterterapan tabel kolaborasi: Minimal
+empat contoh kolaborasi dengan bentuk, alur informasi, dan output</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Kerapian dan profesionalisme dokumen: Dokumen rapi, mudah dibaca,
+dan sesuai format</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 2 (5.1.5)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Peran RMIK pada Babak 1 dan 2: Keputusan tepat dan sesuai peran
+keterpaduan data pasien</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Tugas performa (klasifikasi triase): Klasifikasi benar dan alasan
+RPM dapat dijelaskan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kolaborasi lintas profesi: Meminta dan memberi data dengan SBAR dan
+closed-loop; membuka Babak 2 bersama</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Debriefing dan refleksi: Menjelaskan saling ketergantungan dan
+perbaikan secara analitis</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Kuis profesi dan survei: Terselesaikan dan CSV terkumpul</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Laporan dan logbook: Lengkap dan sesuai waktu tiap tahap</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details><details class="acc"><summary>Lembar skor penilaian (Lampiran 5)</summary><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 1 (5.1.5)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kelengkapan dan ketepatan penjelasan peran profesi kesehatan</td>
+<td>15</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Kedalaman analisis peran PMIK dalam registrasi pasien</td>
+<td>15</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kedalaman analisis peran PMIK dalam pengelolaan DRM</td>
+<td>15</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kedalaman analisis peran PMIK dalam pengolahan data</td>
+<td>15</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ketepatan dan kejelasan bagan struktur tim</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Kemandirian dan kesungguhan mengerjakan tugas</td>
+<td>10</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Ketepatan, kelengkapan, dan keterterapan tabel kolaborasi</td>
+<td>15</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Kerapian dan profesionalisme dokumen</td>
+<td>5</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 2 (5.1.5)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Peran RMIK pada Babak 1 dan 2</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Tugas performa (klasifikasi triase)</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kolaborasi lintas profesi</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Debriefing dan refleksi</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Kuis profesi dan survei</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Laporan dan logbook</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p></details><details class="acc"><summary>Petunjuk penilaian dan refleksi (Lampiran 6)</summary><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Skor</th>
+<th>Makna</th>
+<th>Contoh pada praktikum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>Sangat baik</td>
+<td>Lengkap, tepat, sistematis, dan dapat dijelaskan alasannya</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Baik</td>
+<td>Tepat dengan sedikit kekurangan minor</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cukup</td>
+<td>Sebagian tepat, ada kekeliruan atau bagian terlewat</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Kurang</td>
+<td>Banyak kekeliruan atau tidak dikerjakan</td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Rentang nilai</th>
+<th>Predikat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>85–100</td>
+<td>A (sangat baik)</td>
+</tr>
+<tr>
+<td>75–84</td>
+<td>B (baik)</td>
+</tr>
+<tr>
+<td>65–74</td>
+<td>C (cukup)</td>
+</tr>
+<tr>
+<td>&lt; 65</td>
+<td>Perlu perbaikan</td>
+</tr>
+</tbody>
+</table></div><p>Catatan: konversi di atas contoh; gunakan skala penilaian resmi
+institusi bila berbeda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek yang diamati</th>
+<th>Catatan observer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kerja sama dan pembagian peran</td>
+<td></td>
+</tr>
+<tr>
+<td>Komunikasi dalam kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>Ketepatan prosedur</td>
+<td></td>
+</tr>
+<tr>
+<td>Pengelolaan waktu</td>
+<td></td>
+</tr>
+<tr>
+<td>Sikap profesional dan etika</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi mahasiswa (individu)</th>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apa yang paling saya pelajari?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa kesulitan utama saya dan bagaimana mengatasinya?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa yang akan saya lakukan berbeda?</td>
+<td></td>
+</tr>
+<tr>
+<td>Bagaimana peran PMIK pada kegiatan ini?</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="lk"><div class="wrap lk"><h2>Lembar Kerja dan Logbook</h2><h3 id="tes-tugas-lembar-kerja-3">9. Tes (Tugas) / Lembar Kerja</h3><p><strong>Tugas 1: Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK
+dalam Kolaborasi Interprofesional</strong></p><p><strong>Petunjuk:</strong> Tugas ini dikerjakan secara individu.
+Tuliskan nama, NIM, dan kelas pada halaman pertama. Gunakan bahasa
+sendiri dan cantumkan sumber yang dipakai. Isian dikerjakan pada Lembar
+Kerja Praktikum 5.1.5 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Bagian 1 Peran Profesi
+Kesehatan pada Penanggulangan Krisis Kesehatan; 2.1 Peran PMIK dalam
+Registrasi Pasien; 2.2 Peran PMIK dalam Pengelolaan Dokumen Rekam Medis
+(DRM); 2.3 Peran PMIK dalam Pengolahan Data; 3.1 Bagan Struktur Tim
+Tanggap Darurat Kesehatan; 3.2 Tabel Kolaborasi PMIK dengan Profesi
+Kesehatan Lain; Refleksi (maksimal 200 kata).</p><p><strong>Tugas 2: Latihan Kolaborasi Interprofesional dengan HCC
+(Health Crisis Collab) dan Final Practice</strong></p><p><strong>Petunjuk:</strong> Isi log HCC: babak, keputusan atau
+tindakan RMIK, data yang diminta atau diberikan ke profesi lain, dan
+dampaknya pada indikator. Isian dikerjakan pada Lembar Kerja Praktikum
+5.1.5 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Babak; Keputusan/tindakan RMIK;
+Data dari/ke profesi lain; Dampak pada indikator; Catatan.</p><p><strong>Kelengkapan</strong> (dikumpulkan dalam bentuk .docx dan
+.pdf):</p><ol type="1">
+<li><p>Logbook</p></li>
+<li><p>Laporan praktikum</p></li>
+<li><p>Lembar kerja (praktikum yang dikerjakan dimasukkan dalam dokumen
+ini)</p></li>
+<li><p>Lampiran (jika ada)</p></li>
+</ol><p><strong>Sistematika laporan:</strong> lihat Lampiran 1. Aturan
+penulisan: bahasa baku, huruf Calibri atau Times New Roman 11–12, spasi
+1,15–1,5, daftar pustaka gaya APA; satu laporan per kelompok dan logbook
+diisi individu; kumpulkan sesuai tenggat di Google Classroom (pastikan
+tahun pada tenggat benar).</p><h3>Lembar Kerja Praktikum (Lampiran 3)</h3><h3 id="lembar-kerja-praktikum-5.1.5---1">LEMBAR KERJA PRAKTIKUM 5.1.5 -
+1</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Mahasiswa menelaah (C4) peran profesi kesehatan dan peran PMIK dalam
+kolaborasi interprofesional, serta menyajikannya dalam bagan dan tabel
+kolaborasi yang konkret.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Tugas ini dikerjakan secara individu.
+Tuliskan nama, NIM, dan kelas pada halaman pertama. Gunakan bahasa
+sendiri dan cantumkan sumber yang dipakai.</p><p><strong>Bagian 1 Peran Profesi Kesehatan pada Penanggulangan Krisis
+Kesehatan</strong></p><p>Identifikasi minimal lima profesi kesehatan yang terlibat. Jelaskan
+peran dan tugas spesifik setiap profesi pada tanggap darurat.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Profesi kesehatan</th>
+<th>Peran dan tugas spesifik dalam tanggap darurat
+bencana</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>2.1 Peran PMIK dalam Registrasi Pasien</strong></p><p>Jelaskan peran PMIK dalam registrasi pasien massal saat bencana.
+Analisis bagaimana PMIK memastikan registrasi cepat, akurat, dan
+terkoordinasi dengan profesi lain.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>2.2 Peran PMIK dalam Pengelolaan Dokumen Rekam Medis
+(DRM)</strong></p><p>Jelaskan peran PMIK dalam pengelolaan DRM saat bencana. Analisis
+aspek penyimpanan, keamanan, akses, distribusi, dan cadangan.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>2.3 Peran PMIK dalam Pengolahan Data</strong></p><p>Jelaskan peran PMIK dalam pengolahan data kesehatan untuk pelaporan
+dan pengambilan keputusan saat bencana. Analisis agregasi data,
+analisis, visualisasi, dan pelaporan ke berbagai tingkat.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>3.1 Bagan Struktur Tim Tanggap Darurat Kesehatan</strong></p><p>Buat bagan yang menunjukkan struktur tim tanggap darurat kesehatan.
+Tunjukkan posisi PMIK dan alur koordinasi dengan profesi lain. Ukuran
+minimal 15 cm × 12 cm. Bagan dapat digambar tangan atau dibuat
+digital.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tempel bagan di sini</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>3.2 Tabel Kolaborasi PMIK dengan Profesi Kesehatan
+Lain</strong></p><p>Buat minimal empat contoh kolaborasi. Baris pertama adalah
+contoh.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>PMIK berkolaborasi dengan</th>
+<th>Bentuk kolaborasi</th>
+<th>Alur informasi/data</th>
+<th>Output yang dihasilkan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contoh</td>
+<td>Dokter</td>
+<td>Dokumentasi diagnosis dan tindakan medis</td>
+<td>Dokter ke PMIK (diagnosis); PMIK ke dokter (riwayat pasien)</td>
+<td>Rekam medis lengkap dan data morbiditas</td>
+</tr>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Refleksi (maksimal 200 kata)</strong></p><p>Tuliskan apa yang Anda pahami tentang pentingnya kolaborasi,
+bagaimana PMIK dapat berkontribusi secara optimal, dan tantangan yang
+mungkin dihadapi.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="lembar-kerja-praktikum-5.1.5---2">LEMBAR KERJA PRAKTIKUM 5.1.5 -
+2</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis
+Collab) dan Final Practice</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Peran RMIK dijalankan dengan benar pada Babak 1 dan 2 dan kolaborasi
+lintas profesi tampak pada keputusan, komunikasi, dan skor tim.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Isi log HCC: babak, keputusan atau
+tindakan RMIK, data yang diminta atau diberikan ke profesi lain, dan
+dampaknya pada indikator.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Babak</th>
+<th>Keputusan/tindakan RMIK</th>
+<th>Data dari/ke profesi lain</th>
+<th>Dampak pada indikator</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Logbook (Lampiran 2)</summary><p>BUKU CATATAN PRAKTIKUM (LOGBOOK). Logbook diisi individu pada setiap
+tahap sintaks. Waktu mulai dan selesai ditulis sesuai kenyataan, dan
+paraf dosen atau PLP diminta pada akhir sesi. Isinya menjadi dasar
+bagian prosedur dan kronologi pada laporan.</p><h3 id="logbook-kegiatan-1-5.1.5">Logbook Kegiatan 1 (5.1.5)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional. <strong>Sifat kegiatan:</strong> mandiri / kelompok.
+<strong>Lembar No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Orientasi</td>
+<td>15 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Eksplorasi mandiri</td>
+<td>50 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Analisis individual</td>
+<td>50 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Sintesis dan visualisasi</td>
+<td>35 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Refleksi</td>
+<td>20 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Tindak lanjut: pengumpulan (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="logbook-kegiatan-2-5.1.5">Logbook Kegiatan 2 (5.1.5)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis Collab)
+dan Final Practice. <strong>Sifat kegiatan:</strong> mandiri / kelompok.
+<strong>Lembar No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Prebriefing dan pembentukan tim (Sesi 1, TM15)</td>
+<td>20 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Babak 1: RHA dan tugas performa (Sesi 1)</td>
+<td>60 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Babak 2: SITREP dan kolaborasi (Sesi 1)</td>
+<td>60 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Debriefing latihan (Sesi 1)</td>
+<td>30 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Final Practice: simulasi komprehensif (Sesi 2, TM16)</td>
+<td>110 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Evaluasi: kuis profesi, survei, dan debriefing akhir (Sesi 2)</td>
+<td>60 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Malang, ................... 20....</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Diketahui oleh</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>Dosen Pengasuh Mata Kuliah</p>
+<p>&lt;&lt;Nama Dosen&gt;&gt;</p></td>
+<td><p>Mahasiswa / Ketua Kelompok</p>
+<p>&lt;&lt;Nama Mahasiswa&gt;&gt;</p></td>
+</tr>
+</tbody>
+</table></div><p><strong>PEMBAGIAN TUGAS</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Nama mahasiswa</th>
+<th>Tugas yang telah diselesaikan</th>
+<th>Alokasi waktu</th>
+<th>Lokasi kegiatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><details class="acc"><summary>Daftar referensi praktikum PKKB</summary><ul class="ref"><li><strong>UTAMA:</strong></li><li>1. American Heart Association. (2020). BLS Provider Manual. Dallas:
+AHA. <a href="https://cpr.heart.org/" target="_blank" rel="noopener">https://cpr.heart.org/</a></li><li>2. Anggraini, M., dkk. (2017). Bahan Ajar Rekam Medis dan Informasi
+Kesehatan: Klasifikasi, Kodefikasi Penyakit dan Masalah Terkait.
+Jakarta: Kemenkes RI.</li><li>3. Badan Nasional Penanggulangan Bencana. (2008). Peraturan Kepala
+BNPB Nomor 10 Tahun 2008 tentang Pedoman Komando Tanggap Darurat
+Bencana.
+<a href="https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf" target="_blank" rel="noopener">https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf</a></li><li>4. Federal Emergency Management Agency. (2017). National Incident
+Management System (3rd ed.).
+<a href="https://www.fema.gov/emergency-managers/nims" target="_blank" rel="noopener">https://www.fema.gov/emergency-managers/nims</a></li><li>5. Indonesian Resuscitation Council (PERKI). (2021). Buku Panduan
+BLS. <a href="http://www.perki.or.id/" target="_blank" rel="noopener">http://www.perki.or.id/</a></li><li>6. Interprofessional Education Collaborative. (2016). Core
+Competencies for Interprofessional Collaborative Practice: 2016 Update.
+<a href="https://www.ipecollaborative.org/ipec-core-competencies" target="_blank" rel="noopener">https://www.ipecollaborative.org/ipec-core-competencies</a></li><li>7. Kementerian Kesehatan Republik Indonesia. (2022). Peraturan
+Menteri Kesehatan Nomor 24 Tahun 2022 tentang Rekam Medis.
+<a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>8. Kementerian Kesehatan RI. (2019). Pedoman Teknis Penanggulangan
+Krisis Kesehatan Akibat Bencana. <a href="https://www.kemkes.go.id/" target="_blank" rel="noopener">https://www.kemkes.go.id/</a></li><li>9. Kementerian Kesehatan RI. (2019). Permenkes No. 75 Tahun 2019
+tentang Penanggulangan Krisis Kesehatan. <a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>10. Kementerian Kesehatan RI. (2023). Pedoman Nasional Penanggulangan
+Krisis Kesehatan.
+<a href="https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan" target="_blank" rel="noopener">https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan</a></li><li>11. Kholidah, D., Sunindya, B. R. (2026). Suplemen Materi RHA dan
+SITREP: Panduan Praktis dan Template; Lembar Kegiatan Praktikum
+Mahasiswa Sistem Komando. Google Classroom PKKB.</li><li>12. Kholidah, D., Sunindya, B. R., &amp; Susatia, B. (2026). Health
+Crisis Collab (HCC): aplikasi simulasi kolaboratif IPE bencana dan
+Panduan Penggunaan HCC. Poltekkes Kemenkes Malang. Dokumen internal.</li><li>13. Palang Merah Indonesia. (2019). Buku Panduan Pertolongan Pertama.
+<a href="https://pmi.or.id/" target="_blank" rel="noopener">https://pmi.or.id/</a></li><li>14. Pan American Health Organization. (2015). Hospital safety index
+(2nd ed.). <a href="https://iris.paho.org/handle/10665.2/31966" target="_blank" rel="noopener">https://iris.paho.org/handle/10665.2/31966</a></li><li>15. Poltekkes Kemenkes Malang. (2026). Panduan IPE PKKB 2026 (Revisi
+Peran Mahasiswa RMIK). Dokumen internal.</li><li>16. Sphere Association. (2018). The Sphere Handbook (4th ed.).
+<a href="https://spherestandards.org/handbook-2018/" target="_blank" rel="noopener">https://spherestandards.org/handbook-2018/</a></li><li>17. Utomo, E. (2026). Lembar Kerja Praktikum (LKP) Triage,
+Stabilisasi, Transportasi, dan Evakuasi Korban Bencana. Google Classroom
+PKKB.</li><li>18. Wager, K. A., Lee, F. W., &amp; Glaser, J. P. (2017). Health Care
+Information Systems (4th ed.), Chapter 12. San Francisco:
+Jossey-Bass.</li><li>19. World Health Organization. (2010). Framework for Action on
+Interprofessional Education and Collaborative Practice.
+<a href="https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice" target="_blank" rel="noopener">https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice</a></li><li>20. World Health Organization. (2010). ICD-10 Version 2010.
+<a href="https://icd.who.int/browse10/2010/en" target="_blank" rel="noopener">https://icd.who.int/browse10/2010/en</a></li><li>21. World Health Organization. (2013). Rapid health assessment
+protocols for emergencies.
+<a href="https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1</a></li><li>22. World Health Organization. (2021). Hospital emergency response
+checklist.
+<a href="https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3</a></li><li><strong>PENDUKUNG:</strong></li><li>1. Benson, M., Koenig, K. L., &amp; Schultz, C. H. (1996). Disaster
+triage: START, then SAVE. Prehospital and Disaster Medicine, 11(2),
+117–124.</li><li>2. Haig, K. M., Sutton, S., &amp; Whittington, J. (2006). SBAR: A
+shared mental model for improving communication between clinicians.
+Joint Commission Journal on Quality and Patient Safety, 32(3),
+167–175.</li></ul></details></div></section></main><footer><div class="wrap">Penanggulangan Krisis Kesehatan pada Bencana (RM541124) · Program Studi D3 Rekam Medis dan Informasi Kesehatan · Jurusan RMIK · Poltekkes Kemenkes Malang</div></footer><script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
+for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script></body></html>

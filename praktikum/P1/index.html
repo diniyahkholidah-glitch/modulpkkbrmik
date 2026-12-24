@@ -1,0 +1,3917 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>E-Modul Praktikum 1 PKKB · Sub-CPMK 5.1.2</title><meta content="E-modul ajar berbasis web untuk mata kuliah Metodologi Penelitian Kesehatan program studi D3 Rekam Medis dan Informasi Kesehatan. Mahasiswa membaca materi per kegiatan belajar, menonton video, mengerjakan latihan pilihan ganda interaktif dengan umpan balik, serta melihat tes formatif dan tugas. Tampilan bergradasi tosca dengan kartu modul, tabel, dan diagram alur berpikir ilmiah. Mirip modul pembelajaran daring atau e-learning kampus." name="claude:search"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><style>
+:root{color-scheme:light dark;--bg:light-dark(#f3fbfa,#081716);--card:light-dark(#ffffff,#0f2422);--ink:light-dark(#0b2422,#e2f5f2);--mute:light-dark(#46625f,#a3c4bf);--line:light-dark(#c9ebe6,#1f3d3a);--o1:#115e59;--o2:#0d9488;--o3:#2dd4bf;--tint:light-dark(#e3f6f3,#132e2b);--acc:light-dark(#0f766e,#5eead4);--grad:linear-gradient(120deg,#115e59 0%,#0d9488 50%,#2dd4bf 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 14px}
+h3{font-size:19px;margin:26px 0 8px;color:var(--acc)}
+h4{font-size:16.5px;margin:18px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 8px;background:var(--card)}
+th{background:var(--grad);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:600}
+.mute{color:var(--mute)}
+details.acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--card)}
+details.acc>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal);list-style:none}
+details.acc>summary::before{content:"▸ ";}
+details.acc[open]>summary::before{content:"▾ ";}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>*:not(summary){margin-left:16px;margin-right:16px}
+td.grp{font-weight:700;background:light-dark(#e6f7f4,#12302d)}
+p.cap{font-weight:700;font-size:14px;margin:16px 0 6px}
+.hero.prak{background:linear-gradient(120deg,#134e4a 0%,#0f766e 45%,#14b8a6 100%)}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--acc)}.stack td:empty{display:none}}
+.hero{background:var(--grad);color:#fff;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.2),rgba(255,255,255,0) 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.back{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{background:rgba(255,255,255,.28)}
+.lbox{background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-left:auto}.logo{height:38px;width:auto;display:block}@media(max-width:480px){.logo{height:28px}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 40px;position:relative;z-index:1}
+.idn{margin:0 0 18px;font-size:15.5px;line-height:1.5}.idn p{margin:0;opacity:.95}.idn .mk{font-weight:800;font-size:17px;opacity:1}.idn .ps{white-space:nowrap;font-size:clamp(12.5px,1.9vw,15.5px)}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.by{margin:0 0 18px;font-size:16.5px}.by strong{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.start{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:#fff;color:#115e59;font-weight:800;text-decoration:none}
+.start:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:980px;margin:0 auto;scrollbar-width:thin}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--tint)}
+.nav a.on{background:var(--grad);color:#fff;border-color:transparent}
+@media(max-width:900px){.nav{position:static}}
+main section{padding:44px 0 8px}
+.box{border-radius:16px;padding:18px 20px;margin:14px 0 20px;background:var(--tint);border-left:5px solid var(--o2)}
+.box b.t{display:block;margin-bottom:6px;color:var(--acc)}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.ex{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--o3)}
+.case{background:var(--grad);color:#fff;border:0;border-radius:18px;padding:22px 24px}
+.case b.t{color:#fff;font-size:19px}
+.case ol{margin:8px 0 0;padding-left:22px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:6px}
+figure{margin:18px 0 24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:#46625f;margin-top:8px}
+.vid{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0 14px}
+.vid:hover{border-color:var(--o2)}
+.play{flex:none;width:112px;aspect-ratio:16/10;border-radius:12px;background:var(--grad);display:grid;place-items:center}
+.vid small{color:var(--mute);display:block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:10px 0 20px}
+.grid2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.grid2 b{display:block;color:var(--acc);margin-bottom:2px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0 8px}
+.flow div{flex:1 1 130px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.flow small{display:block;font-weight:500;font-size:13px;margin-top:4px;color:var(--mute)}
+.flow .hi{background:var(--grad)!important;color:#fff;border:0}.flow .hi small{color:#fff}
+.flow span{align-self:center;color:var(--acc);font-weight:800;font-size:20px;flex:none}
+.kbh{background:var(--grad);color:#fff;border-radius:20px;padding:20px 22px;margin:8px 0 18px}
+.kbh small{display:block;font-weight:700;opacity:.92;font-size:14px}
+.kbh h2{margin:4px 0 0;color:#fff}
+.kbh p{margin:8px 0 0;opacity:.95;font-size:15px}
+.task{background:var(--card);border:2px solid var(--o2);border-radius:18px;padding:20px 22px;margin:18px 0}
+.task .tag{display:inline-block;background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.task h3{margin:4px 0 6px}
+.task .meta{font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.lat{margin-top:26px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.q p{font-weight:600;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--tint)}
+.q input{margin-top:5px;accent-color:#0d9488;width:18px;height:18px;flex:none}
+.q label.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#0f2a1a)}
+.q label.no{border-color:#dc2626;background:light-dark(#fef2f2,#2c1111)}
+.fb{font-size:14.5px;border-radius:10px;padding:10px 12px;background:var(--tint);display:none}
+.fb.show{display:block}
+.score{font-weight:800;font-size:18px;color:var(--acc)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 6px 0 0}
+.btn:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.reveal{display:none;margin-top:10px;font-size:15px;background:var(--tint);border-radius:10px;padding:10px 12px}
+.reveal.show{display:block}
+.kbsep{border:0;border-top:2px dashed var(--line);margin:40px 0 0}
+.soon{background:var(--card);border:1px dashed var(--o2);border-radius:16px;padding:16px 18px;color:var(--mute)}
+.ref li{margin-bottom:10px;padding-left:2em;text-indent:-2em;list-style:none}
+.ref{padding:0}.ref a{overflow-wrap:anywhere}
+.rh{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:16px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ch{background:var(--grad);color:#fff;padding:14px 18px}
+.card .ch small{display:block;font-weight:700;font-size:13px;opacity:.92}
+.card .ch h3{color:#fff;margin:4px 0 0;font-size:18px;line-height:1.3}
+.card ul{list-style:none;padding:14px 18px 0;margin:0;font-size:14.5px}
+.card li{border-bottom:1px solid var(--line);padding:0 0 8px}
+.card .go{margin:auto 18px 18px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none}
+.card .go.off{background:var(--tint);color:var(--mute)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:0}
+.dl a.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.go.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.wbar{display:flex;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:6px 0 18px}
+.wbar span{padding:12px 10px;text-align:center}
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-left:3px solid var(--o2)}
+.tl li{position:relative;padding:0 0 14px 22px;margin:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{color:var(--acc);display:inline-block;min-width:96px}
+footer{background:var(--grad);color:#fff;margin-top:48px;padding:22px 0;font-size:14px}
+</style><style>
+figure{margin:18px 0}figure img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.lq{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;background:var(--card)}
+.lq p{margin:0}
+.dl{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:6px 8px 6px 0}
+.sh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:28px 0 4px}
+td p{margin:0 0 6px}td p:last-child{margin:0}
+.lk table td{height:2.2em}
+</style></head><body>
+<header class="hero prak"><div class="wrap"><div class="top"><a class="back" href="../../index.html#praktikum">← Daftar Modul</a><span class="lbox"><img class="logo" src="../../logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
+<div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Praktikum MK Penanggulangan Krisis Kesehatan pada Bencana (Kode MK RM541124)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
+<h1>Sistem Komando, HERP, RHA, dan SITREP</h1><p class="by">Oleh: <strong>Diniyah Kholidah, SST, SGz, MPH.</strong></p>
+<div class="chips"><span class="chip">E-Modul Praktikum 1</span><span class="chip">Sub-CPMK 5.1.2</span><span class="chip">Pertemuan 3–7</span><span class="chip">4 Kegiatan</span></div>
+<a class="start" href="#tentang">Mulai praktikum</a> </div><div><svg class="art" viewBox="0 0 420 340" role="img" aria-label="Ilustrasi praktikum: tim lintas profesi, papan klip lembar kerja, dan tanda triage">
+<circle cx="210" cy="170" r="150" fill="rgba(255,255,255,.12)"/>
+<rect x="130" y="60" width="160" height="220" rx="16" fill="#fff"/><rect x="180" y="48" width="60" height="26" rx="8" fill="#99f6e4"/>
+<rect x="152" y="98" width="20" height="20" rx="4" fill="#ef4444"/><rect x="182" y="102" width="86" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="132" width="20" height="20" rx="4" fill="#eab308"/><rect x="182" y="136" width="70" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="166" width="20" height="20" rx="4" fill="#22c55e"/><rect x="182" y="170" width="80" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="200" width="20" height="20" rx="4" fill="#111827"/><rect x="182" y="204" width="60" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="238" width="116" height="10" rx="5" fill="#5eead4"/>
+<circle cx="70" cy="120" r="22" fill="#fff"/><rect x="48" y="146" width="44" height="60" rx="18" fill="#fff"/>
+<circle cx="352" cy="130" r="22" fill="#fff"/><rect x="330" y="156" width="44" height="60" rx="18" fill="#fff"/>
+<path d="M96 170 Q120 160 128 170" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/><path d="M292 170 Q312 160 326 176" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/>
+</svg></div></div></div></header>
+<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#teori" data-h="teori">Landasan Teori</a><a href="#metode" data-h="metode">Metode</a><a href="#kegiatan" data-h="kegiatan">Kegiatan</a><a href="#penilaian" data-h="penilaian">Penilaian</a><a href="#lk" data-h="lk">Lembar Kerja</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
+<main><section id="tentang"><div class="wrap"><h2>Tentang E-Modul Praktikum Ini</h2><p>E-modul praktikum ini memandu kegiatan praktikum Sub-CPMK 5.1.2 (TM 3–7). Isinya sama dengan Modul Praktikum PKKB D3 RMIK 2027 untuk Sub-CPMK ini, tanpa lampiran kunci dosen.</p><p class="cap"><strong>Tabel 1.2 Capaian Praktikum Sub-CPMK 5.1.2</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Rumusan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sub-CPMK</strong></td>
+<td>Sub-CPMK 5.1.2: Mahasiswa mampu menggambarkan struktur sistem
+komando dan menyusun rencana kontinjensi serta mekanisme penanggulangan
+krisis kesehatan pada bencana berdasarkan protokol dan standar nasional
+dengan tepat dan sistematis (C3, A4, P2).</td>
+</tr>
+<tr>
+<td><strong>Bahan kajian</strong></td>
+<td>Pemetaan Sistem Komando Insiden (ICS); Menyusun Rencana Kontinjensi
+dan HERP; Sistem RHA dan SITREP; Integrasi Sistem Respons Bencana:
+Presentasi Portofolio</td>
+</tr>
+<tr>
+<td><strong>Indikator penilaian</strong></td>
+<td><p>1. Bagan komando lengkap dengan peran dan alur lapor; tim
+kesehatan terorganisasi.</p>
+<p>2. Ringkasan HERP 2–3 halaman memuat komponen utama termasuk prosedur
+RMIK.</p>
+<p>3. RHA terisi benar dan SITREP awal ringkas, akurat, dan siap
+dikirim.</p>
+<p>4. Alur integrasi ICS–HERP–RHA–SITREP koheren dan ditampilkan dalam
+portofolio.</p></td>
+</tr>
+<tr>
+<td><strong>Kode taksonomi</strong></td>
+<td>C3 = menerapkan (kognitif); A4 = mengorganisasi nilai (afektif); P2
+= memanipulasi (psikomotor)</td>
+</tr>
+</tbody>
+</table></div><h3>Peta kegiatan praktikum</h3><div class="scroll"><table class="stack"><thead><tr><th>Kegiatan</th><th>Pertemuan</th><th>Judul</th><th>Waktu</th></tr></thead><tbody><tr><td>Kegiatan 1</td><td>TM3</td><td>Pemetaan Sistem Komando Insiden (ICS)</td><td>170 menit</td></tr><tr><td>Kegiatan 2</td><td>TM4</td><td>Menyusun Rencana Kontinjensi dan HERP</td><td>170 menit</td></tr><tr><td>Kegiatan 3</td><td>TM5</td><td>Sistem RHA dan SITREP</td><td>170 menit</td></tr><tr><td>Kegiatan 4</td><td>TM6–7</td><td>Integrasi Sistem Respons Bencana: Presentasi Portofolio</td><td>170 menit</td></tr></tbody></table></div><p class="sh">Tujuan</p><ol type="1">
+<li><p>Menggambarkan struktur sistem komando dan pengorganisasian dasar
+tim kesehatan pada kasus bencana.</p></li>
+<li><p>Menyusun ringkasan rencana kedaruratan rumah sakit (HERP) yang
+memuat prosedur rekam medis darurat.</p></li>
+<li><p>Mengisi RHA dan menyusun SITREP awal dari data kasus.</p></li>
+<li><p>Mengintegrasikan ICS, HERP, dan RHA–SITREP dalam satu alur
+respons dan mempresentasikannya.</p></li>
+</ol><div class="box"><b class="t">Cara memakai e-modul praktikum</b><ol><li>Pelajari Landasan Teori dan Bab yang sesuai pada E-Modul Ajar sebelum praktikum.</li><li>Baca prosedur, sintaks, dan kasus pada bagian Kegiatan.</li><li>Isi lembar kerja dan logbook selama praktikum dengan waktu nyata.</li><li>Periksa hasil dengan daftar tilik, lalu unggah luaran ke Google Classroom.</li></ol></div><details class="acc"><summary>Tata tertib praktikum</summary><p><strong>1. Kehadiran dan Ketepatan Waktu</strong></p><ul>
+<li><p>Mahasiswa hadir tepat waktu sesuai jadwal dan mengisi daftar
+hadir setiap sesi.</p></li>
+<li><p>Mahasiswa yang terlambat lebih dari 10 menit tidak diperbolehkan
+mengikuti praktikum, kecuali dengan izin dosen atau pengawas
+praktikum.</p></li>
+</ul><p><strong>2. Pakaian dan Perlengkapan</strong></p><ul>
+<li><p>Mahasiswa mengenakan pakaian sopan dan rapi sesuai ketentuan
+institusi; pada praktik keterampilan (BLS, triage, evakuasi) memakai
+pakaian yang memudahkan gerak dan sepatu tertutup.</p></li>
+<li><p>Mahasiswa membawa perlengkapan yang dibutuhkan: laptop, buku
+catatan, alat tulis, dan modul praktikum ini.</p></li>
+</ul><p><strong>3. Penggunaan Perangkat dan Alat</strong></p><ul>
+<li><p>Perangkat komputer, manekin, AED latih, tandu, dan alat lain
+dipakai hanya untuk kegiatan praktikum.</p></li>
+<li><p>Mahasiswa menjaga kebersihan alat dan tidak memodifikasi atau
+menginstal program tanpa izin.</p></li>
+<li><p>Kerusakan akibat kelalaian menjadi tanggung jawab yang
+bersangkutan.</p></li>
+</ul><p><strong>4. Pelaksanaan Praktikum</strong></p><ul>
+<li><p>Mahasiswa mengikuti instruksi dosen atau PLP dengan tertib dan
+cermat, serta menyelesaikan tugas pada sesi praktikum.</p></li>
+<li><p>Dilarang menyalin pekerjaan orang lain tanpa izin
+(plagiarisme).</p></li>
+<li><p>Seluruh data kasus adalah fiktif; dilarang memotret atau menyalin
+data pasien nyata.</p></li>
+</ul><p><strong>5. Keselamatan, Keamanan, dan Kerapian</strong></p><ul>
+<li><p>Mahasiswa mengutamakan keselamatan diri, teman, dan manekin;
+hentikan latihan bila ada yang cedera atau tidak nyaman.</p></li>
+<li><p>Mahasiswa menjaga keamanan data hasil pekerjaan, lalu merapikan
+tempat kerja setelah praktikum.</p></li>
+</ul><p><strong>6. Kedisiplinan dan Etika</strong></p><ul>
+<li><p>Mahasiswa bersikap sopan, tidak mengganggu jalannya praktikum,
+dan menghormati dosen, PLP, serta teman.</p></li>
+</ul><p><strong>7. Sanksi</strong></p><ul>
+<li><p>Pelanggaran dapat dikenai peringatan, pengurangan nilai, hingga
+dilarang mengikuti praktikum berikutnya.</p></li>
+<li><p>Pelanggaran berat seperti perusakan alat atau plagiarisme
+diproses sesuai kebijakan institusi.</p></li>
+</ul></details><details class="acc"><summary>Format laporan praktikum</summary><p><strong>LAPORAN PELAKSANAAN PRAKTIKUM</strong></p><p><strong>MATA KULIAH PENANGGULANGAN KRISIS KESEHATAN PADA
+BENCANA</strong></p><p>Disusun oleh: Nama / Kelompok</p><p><strong>PROGRAM STUDI D3 RMIK, JURUSAN REKAM MEDIS DAN INFORMASI
+KESEHATAN, POLTEKKES KEMENKES MALANG</strong></p><p>&lt;&lt;Tahun&gt;&gt;</p><ol type="1">
+<li><p><strong>Sub Capaian Pembelajaran Mata Kuliah (Bahan
+Kajian):</strong> tuliskan sub-CPMK dari kegiatan yang dikerjakan (lihat
+Tabel 1.2).</p></li>
+<li><p><strong>Capaian Pembelajaran Praktikum (indikator pada
+RPS):</strong> tuliskan indikator kegiatan (lihat Bab I bagian
+C).</p></li>
+<li><p><strong>Tujuan Praktikum:</strong> tulis tujuan praktikum yang
+dikerjakan.</p></li>
+<li><p><strong>Alat dan Bahan:</strong> daftar alat dan bahan yang
+dipakai.</p></li>
+<li><p><strong>Dasar Teori:</strong> ringkasan teori dengan
+sitasi.</p></li>
+<li><p><strong>Prosedur:</strong> tahapan pada lembar kerja, dapat
+digambar sebagai bagan alir (flow chart); sertakan waktu nyata dari
+logbook.</p></li>
+<li><p><strong>Hasil (indikator capaian):</strong> capaian yang
+diharapkan.</p></li>
+<li><p><strong>Kegiatan Praktikum:</strong> tabel Nomor, Materi, Sifat
+Kegiatan, dan Tanggal.</p></li>
+<li><p><strong>Hasil Praktikum:</strong> hasil nyata, mengacu pada butir
+7.</p></li>
+<li><p><strong>Kesimpulan:</strong> tujuan praktikum tercapai atau tidak
+tercapai (capaian pembelajaran praktikum).</p></li>
+</ol><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Sub-CPMK</th>
+<th>Materi</th>
+<th>Sifat kegiatan</th>
+<th>Tanggal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5.1.2</td>
+<td>Pemetaan Sistem Komando Insiden (ICS)</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>5.1.2</td>
+<td>Menyusun Rencana Kontinjensi dan HERP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>5.1.2</td>
+<td>Sistem RHA dan SITREP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>5.1.2</td>
+<td>Integrasi Sistem Respons Bencana: Presentasi Portofolio</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>5.1.3</td>
+<td>Simulasi dan Evaluasi Prosedur Basic Life Support</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>5.1.3</td>
+<td>Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi Korban
+Bencana</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>5.1.4</td>
+<td>Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>5.1.4</td>
+<td>Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>5.1.5</td>
+<td>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>5.1.5</td>
+<td>Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis
+Collab) dan Final Practice</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="teori"><div class="wrap"><div class="kbh"><small>Landasan Teori · Sub-CPMK 5.1.2</small><h2>Sistem Komando, HERP, RHA, dan SITREP</h2></div><p>Bagian ini merangkum teori yang dipakai saat mengisi lembar kerja
+Sub-CPMK 5.1.2. Uraian disusun menurut bahan kajian pada RPS: sistem
+komando, analisis risiko, rencana kontinjensi dan HERP, RHA dan SITREP,
+serta sistem terintegrasi. Penjelasan lebih lengkap tersedia pada Modul
+Ajar PKKB (Sub-CPMK 5.1.2).</p><h3 id="b.1-sistem-komando-dan-pengorganisasian-dasar">B.1 Sistem
+Komando dan Pengorganisasian Dasar</h3><p>Pada bencana, banyak pihak datang bersamaan: BPBD, TNI dan Polri,
+tenaga kesehatan, relawan, dan lembaga kemanusiaan. Tanpa satu rantai
+komando, tugas saling tumpang tindih, perintah menjadi ganda, dan sumber
+daya terbuang. <strong>Sistem komando</strong> memberi struktur
+organisasi sementara yang jelas dan dapat diperbesar atau diperkecil
+sesuai skala kejadian (BNPB, 2008).</p><p>Incident Command System (ICS) berasal dari Amerika Serikat dan
+menjadi bagian National Incident Management System (FEMA, 2017). Di
+Indonesia, konsepnya diadopsi pada Pedoman Komando Tanggap Darurat
+Bencana (Peraturan Kepala BNPB Nomor 10 Tahun 2008). Prinsip utamanya
+adalah <strong>kesatuan komando</strong> (unity of command), rentang
+kendali yang terbatas, dan terminologi yang sama.</p><p class="cap"><strong>Tabel 3.1 Unsur Sistem Komando dan Fungsinya</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Unsur</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Komandan</td>
+<td>Memimpin dan mengambil keputusan atas seluruh operasi tanggap
+darurat</td>
+</tr>
+<tr>
+<td>Staf komando</td>
+<td>Hubungan masyarakat dan informasi, keselamatan, serta penghubung
+antarinstansi</td>
+</tr>
+<tr>
+<td>Operasi</td>
+<td>Melaksanakan kegiatan lapangan, misalnya pelayanan medis dan
+evakuasi</td>
+</tr>
+<tr>
+<td>Perencanaan</td>
+<td>Mengumpulkan dan menganalisis informasi, menyusun rencana tindakan
+dan laporan situasi</td>
+</tr>
+<tr>
+<td>Logistik</td>
+<td>Menyediakan sarana, peralatan, obat, dan dukungan operasional</td>
+</tr>
+<tr>
+<td>Administrasi dan keuangan</td>
+<td>Mencatat biaya, kepegawaian, dan dokumentasi administrasi</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari BNPB (2008) dan Modul Ajar PKKB (Sub-CPMK
+5.1.2).</em></p><p><strong>Posisi bidang kesehatan dan RMIK.</strong> Bidang kesehatan
+umumnya berada pada unsur Operasi (klaster kesehatan). Fungsi pencatatan
+dan pelaporan data korban menghubungkan Operasi dengan Perencanaan,
+sehingga PMIK menjadi sumber data bagi keputusan komando.</p><p><strong>Pengorganisasian dasar tim kesehatan</strong> terdiri atas
+koordinator tim, pelayanan medis (triage, tindakan, rujukan), surveilans
+dan RHA, logistik farmasi, pencatatan dan informasi (RMIK), serta
+komunikasi. Bagan disusun sesuai skala kejadian dan dapat disederhanakan
+pada bencana kecil.</p><figure><img alt="Gambar 2.1 Struktur sistem komando penanganan darurat bencana" loading="lazy" src="img/142595e6900c2cb3d6d90d3faed87385b915c6a8.png"/><figcaption>Gambar 2.1 Struktur sistem komando penanganan darurat bencana Sumber: diadaptasi oleh penulis dari BNPB (2008) dan FEMA (2017).</figcaption></figure><h3 id="b.2-analisis-risiko-dan-rencana-kontinjensi">B.2 Analisis Risiko
+dan Rencana Kontinjensi</h3><p><strong>Analisis risiko</strong> menilai tiga hal: ancaman (hazard),
+kerentanan (vulnerability), dan kapasitas. Hasilnya dipakai untuk
+menetapkan prioritas kesiapsiagaan. Strategi penanggulangan mencakup
+sistem peringatan dini, koordinasi multisektor, manajemen logistik
+kesehatan, pelibatan masyarakat, dan penguatan sistem kesehatan
+(Kemenkes, 2023).</p><p class="cap"><strong>Tabel 3.2 Jenis Rencana Penanggulangan Bencana</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Rencana</th>
+<th>Waktu disusun</th>
+<th>Isi utama</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mitigasi</td>
+<td>Sebelum bencana</td>
+<td>Pengurangan risiko, misalnya jalur evakuasi, titik kumpul, dan
+lokasi cadangan data</td>
+</tr>
+<tr>
+<td>Kontinjensi</td>
+<td>Sebelum bencana, untuk satu skenario ancaman</td>
+<td>Skenario dan asumsi dampak, kebijakan, pembagian peran antarsektor,
+kebutuhan sumber daya, pemantauan dan latihan</td>
+</tr>
+<tr>
+<td>Operasi</td>
+<td>Saat tanggap darurat</td>
+<td>Tindakan aktual berdasarkan data RHA dan SITREP</td>
+</tr>
+<tr>
+<td>Pemulihan</td>
+<td>Setelah fase akut</td>
+<td>Pengembalian layanan, rehabilitasi, dan evaluasi</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari Modul Ajar PKKB (Sub-CPMK 5.1.2) dan Kemenkes
+(2023).</em></p><p>Rencana kontinjensi bersifat antisipatif, sedangkan rencana operasi
+bersifat aktual dan dipakai ketika kejadian berlangsung. Rencana yang
+tidak dilatih akan sulit dijalankan.</p><h3 id="b.3-rencana-kedaruratan-rumah-sakit-atau-herp">B.3 Rencana
+Kedaruratan Rumah Sakit atau HERP</h3><p>Hospital Emergency Response Plan (HERP) adalah rencana rumah sakit
+untuk tetap berfungsi dan menyerap lonjakan korban, baik pada bencana
+eksternal (banjir, gempa) maupun internal (kebakaran, listrik padam).
+Acuan yang lazim dipakai adalah WHO Hospital Emergency Response
+Checklist (WHO, 2021) dan Hospital Safety Index (PAHO, 2015).</p><p class="cap"><strong>Tabel 3.3 Komponen HERP</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aktivasi</td>
+<td>Kriteria dan tingkat siaga, siapa yang mengaktifkan, alur
+pemberitahuan</td>
+</tr>
+<tr>
+<td>Struktur komando rumah sakit</td>
+<td>Komandan insiden rumah sakit dan fungsi operasi, perencanaan,
+logistik, keuangan</td>
+</tr>
+<tr>
+<td>Kapasitas lonjakan (surge)</td>
+<td>Penambahan tempat tidur, area triage, area pelayanan darurat,
+pemanggilan tenaga</td>
+</tr>
+<tr>
+<td>Komunikasi</td>
+<td>Alat komunikasi utama dan cadangan, alur informasi internal dan
+eksternal</td>
+</tr>
+<tr>
+<td>Logistik dan utilitas</td>
+<td>Obat, alat, listrik, air, oksigen, dan cadangannya</td>
+</tr>
+<tr>
+<td>Keamanan dan alur pasien</td>
+<td>Pengendalian akses, alur masuk dan keluar korban, evakuasi
+internal</td>
+</tr>
+<tr>
+<td>Pelayanan informasi dan rekam medis</td>
+<td>Registrasi korban massal, formulir darurat, identifikasi korban
+tidak dikenal, backup data</td>
+</tr>
+<tr>
+<td>Pemulihan</td>
+<td>Kembali ke layanan normal, evaluasi, perbaikan rencana</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari WHO (2021) dan Modul Ajar PKKB (Sub-CPMK
+5.1.2).</em></p><p>Komponen pelayanan informasi dan rekam medis sering terlewat pada
+dokumen HERP. Di sinilah PMIK dapat menuliskan prosedur registrasi
+darurat dan alur data.</p><figure><img alt="Gambar 2.2 Komponen ringkasan rencana kedaruratan rumah sakit (HERP)" loading="lazy" src="img/7acff0e9a5edf94df38d9af4f868bbd0dff56e91.png"/><figcaption>Gambar 2.2 Komponen ringkasan rencana kedaruratan rumah sakit (HERP) Sumber: diadaptasi oleh penulis dari WHO (2021).</figcaption></figure><h3 id="b.4-rapid-health-assessment-atau-rha">B.4 Rapid Health
+Assessment atau RHA</h3><p>RHA adalah penilaian cepat kondisi kesehatan pada awal tanggap
+darurat untuk "memotret" kebutuhan. Prinsipnya cepat, sederhana, dan
+cukup akurat untuk bertindak (WHO, 2013). RHA awal dilakukan dalam 24–72
+jam pertama.</p><p class="cap"><strong>Tabel 3.4 Komponen Data RHA</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Contoh data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Demografi terdampak</td>
+<td>Jumlah korban dan pengungsi; kelompok rentan (balita, lansia, ibu
+hamil, penyandang disabilitas)</td>
+</tr>
+<tr>
+<td>Morbiditas dan mortalitas</td>
+<td>Kasus sakit dan cedera, korban meninggal, potensi wabah</td>
+</tr>
+<tr>
+<td>Infrastruktur kesehatan</td>
+<td>Status rumah sakit dan puskesmas, kapasitas layanan, ketersediaan
+tenaga</td>
+</tr>
+<tr>
+<td>Kebutuhan prioritas</td>
+<td>Obat, alat, tenaga, layanan gawat darurat, rujukan</td>
+</tr>
+<tr>
+<td>Air, sanitasi, pangan, hunian</td>
+<td>Akses air bersih, jamban, pangan dan gizi, tempat tinggal</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari WHO (2013), Sphere Association (2018), dan
+Modul Ajar PKKB (Sub-CPMK 5.1.2).</em></p><p>Data dikumpulkan melalui pengamatan langsung, wawancara informan
+kunci, dan telaah data sekunder (BMKG, BPBD, dinas kesehatan). Data
+estimasi harus diberi keterangan sumber dan tingkat keyakinan. Tahapan
+RHA adalah persiapan, pengumpulan data, analisis, penyusunan
+rekomendasi, dan pelaporan; urutan ini tidak boleh dilompati.</p><h3 id="b.5-situation-report-atau-sitrep">B.5 Situation Report atau
+SITREP</h3><p>SITREP adalah laporan situasi berkala yang memuat perkembangan
+kejadian, kondisi kesehatan, respons yang telah dilakukan, kebutuhan
+mendesak, dan rencana berikutnya. Fungsinya sebagai alat komunikasi
+antarpemangku kepentingan, dokumentasi, dan dasar keputusan.</p><p class="cap"><strong>Tabel 3.5 Jenis SITREP</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jenis</th>
+<th>Waktu</th>
+<th>Fokus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SITREP awal</td>
+<td>Segera, kurang dari 6 jam</td>
+<td>Kebutuhan yang paling mendesak</td>
+</tr>
+<tr>
+<td>SITREP harian</td>
+<td>Hari 1–7 (fase akut)</td>
+<td>Perkembangan korban, layanan, penyakit, logistik</td>
+</tr>
+<tr>
+<td>SITREP berkala</td>
+<td>Setiap 2–3 hari pascafase akut</td>
+<td>Kecenderungan penyakit dan pemulihan layanan</td>
+</tr>
+<tr>
+<td>SITREP mingguan</td>
+<td>Fase pemulihan</td>
+<td>Rekapitulasi dan rencana pemulihan</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari Modul Ajar PKKB (Sub-CPMK 5.1.2) dan Kemenkes
+(2023).</em></p><p><strong>Struktur SITREP yang ringkas:</strong> header (nomor, tanggal
+dan jam, pelapor) → gambaran situasi → dampak kesehatan → status
+fasilitas dan layanan → respons dan sumber daya → kebutuhan dan kendala
+→ rencana 24–48 jam → kontak. SITREP yang baik singkat dan langsung
+menunjukkan isu kritis.</p><h3 id="b.6-sistem-terintegrasi-respons-bencana">B.6 Sistem Terintegrasi
+Respons Bencana</h3><p>Keempat komponen bekerja sebagai satu sistem: <strong>ICS</strong>
+menjadi kerangka organisasi, <strong>HERP</strong> menjadi cetak biru
+operasional rumah sakit, <strong>RHA</strong> menyediakan data awal, dan
+<strong>SITREP</strong> mengalirkan informasi ke komando dan mitra.</p><p><strong>Alur terpadu:</strong> bencana terjadi → komando diaktifkan →
+RHA mengumpulkan data → SITREP dikirim ke komando dan dinas kesehatan →
+keputusan alokasi sumber daya → HERP diaktifkan sesuai kebutuhan → data
+rumah sakit kembali ke SITREP berikutnya. Pada alur ini PMIK menjaga
+mutu dan ketepatan waktu data yang mengalir.</p><h3 id="b.7-etika-dan-pelaporan">B.7 Etika dan Pelaporan</h3><ul>
+<li><p>Gunakan data fiktif pada latihan dan jangan menuliskan identitas
+korban nyata.</p></li>
+<li><p>Cantumkan sumber dan tingkat keyakinan untuk setiap data
+estimasi.</p></li>
+<li><p>Laporan harus dapat diperiksa ulang: tanggal, jam, dan pelapor
+tercatat.</p></li>
+</ul></div></section><hr class="kbsep"><section id="metode"><div class="wrap"><h2>Metode dan Luaran Pembelajaran</h2><p>Kegiatan 1 memakai Collaborative Learning + Case-Based Learning;
+Kegiatan 2 memakai Problem-Based Learning (PBL); Kegiatan 3 memakai
+Case-Based Learning (CBL); Kegiatan 4 memakai Collaborative Learning +
+Case-Based Learning; presentasi portofolio. Pengorganisasian
+kegiatan:</p><ul>
+<li><p>Kelompok 4–5 mahasiswa; satu ketua dan satu notulen per
+kelompok.</p></li>
+<li><p>Dosen sebagai fasilitator; mahasiswa membawa perangkat untuk
+membuka Modul Ajar PKKB (Sub-CPMK 5.1.2) dan menggambar bagan.</p></li>
+<li><p>Setiap kelompok mengunggah laporan satu kali per
+kegiatan.</p></li>
+</ul><p class="cap"><strong>Tabel 3.1 Sintaks Pembelajaran Sub-CPMK 5.1.2</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tahap</th>
+<th>Kegiatan 1</th>
+<th>Kegiatan 2</th>
+<th>Kegiatan 3</th>
+<th>Kegiatan 4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penyajian dan pemahaman kasus</td>
+<td>Orientasi pada masalah</td>
+<td>Penyajian dan pemahaman kasus</td>
+<td>Penyajian dan pemahaman kasus</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+<td>Pengorganisasian belajar</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pengembangan solusi</td>
+<td>Penyelidikan mandiri dan kelompok</td>
+<td>Pengembangan solusi</td>
+<td>Pengembangan solusi</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan refleksi</td>
+<td>Pengembangan dan penyajian solusi</td>
+<td>Presentasi dan refleksi</td>
+<td>Presentasi dan refleksi</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>Analisis dan evaluasi proses</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>–</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div><h3>Luaran praktikum</h3><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kegiatan</th>
+<th>Luaran</th>
+<th>Nama berkas PDF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5.1.2-1: Pemetaan Sistem Komando Insiden (ICS)</td>
+<td>bagan struktur komando; lembar kerja 1; laporan singkat</td>
+<td>Kelompok_P512_Kegiatan1.pdf</td>
+</tr>
+<tr>
+<td>2</td>
+<td>5.1.2-2: Menyusun Rencana Kontinjensi dan HERP</td>
+<td>draf ringkasan HERP; lembar kerja 2</td>
+<td>Kelompok_P512_Kegiatan2.pdf</td>
+</tr>
+<tr>
+<td>3</td>
+<td>5.1.2-3: Sistem RHA dan SITREP</td>
+<td>formulir RHA terisi; SITREP awal; laporan praktikum</td>
+<td>Kelompok_P512_Kegiatan3.pdf</td>
+</tr>
+<tr>
+<td>4</td>
+<td>5.1.2-4: Integrasi Sistem Respons Bencana: Presentasi
+Portofolio</td>
+<td>peta alur integrasi; portofolio kelompok; laporan praktikum
+5.1.2</td>
+<td>Kelompok_P512_Kegiatan4.pdf</td>
+</tr>
+
+
+
+
+
+
+</tbody>
+</table></div></div></section><hr class="kbsep"><section id="kegiatan"><div class="wrap"><div class="kbh"><small>Kegiatan Praktikum · Sub-CPMK 5.1.2</small><h2>Sistem Komando, HERP, RHA, dan SITREP</h2><p>4 kegiatan · TM 3–7</p></div><h3 id="judul-praktikum">1. Judul Praktikum</h3><p>Sistem Komando, HERP, RHA–SITREP, dan Sistem Terintegrasi.</p><p class="cap"><strong>Tabel 4.1 Identitas Kegiatan Sub-CPMK 5.1.2</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kegiatan</th>
+<th>Metode</th>
+<th>Waktu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kegiatan 1: Pemetaan Sistem Komando Insiden (ICS)</td>
+<td>Collaborative Learning + Case-Based Learning</td>
+<td>170 menit (praktik) + tugas R4</td>
+</tr>
+<tr>
+<td>Kegiatan 2: Menyusun Rencana Kontinjensi dan HERP</td>
+<td>Problem-Based Learning (PBL)</td>
+<td>170 menit (praktik) + tugas R4</td>
+</tr>
+<tr>
+<td>Kegiatan 3: Sistem RHA dan SITREP</td>
+<td>Case-Based Learning (CBL)</td>
+<td>170 menit (praktik) + tugas R4 (laporan praktikum)</td>
+</tr>
+<tr>
+<td>Kegiatan 4: Integrasi Sistem Respons Bencana: Presentasi
+Portofolio</td>
+<td>Collaborative Learning + Case-Based Learning; presentasi
+portofolio</td>
+<td>Penyusunan portofolio mandiri R4 (TM6) + 170 menit presentasi
+(TM7)</td>
+</tr>
+</tbody>
+</table></div><h3 id="materi">2. Materi</h3><p><strong>Kegiatan 1: Pemetaan Sistem Komando Insiden (ICS).</strong>
+Memetakan struktur sistem komando insiden pada kasus bencana kelompok:
+stakeholder, bagan struktur, matrix peran, flowchart alur komando, dan
+analisis kritis, termasuk posisi PMIK dalam struktur.</p><p><strong>Kegiatan 2: Menyusun Rencana Kontinjensi dan HERP.</strong>
+Melakukan analisis kerentanan dan bahaya (HVA), menyusun strategi
+mitigasi, rencana kontinjensi dua skenario prioritas, rencana operasi
+darurat HERP, serta rencana pemulihan dan after action review pada kasus
+kelompok, dengan fokus komponen pelayanan informasi dan rekam medis.</p><p><strong>Kegiatan 3: Sistem RHA dan SITREP.</strong> Merancang
+formulir RHA, SOP pengumpulan data, alur data RHA ke SITREP, template
+SITREP delapan komponen, dan mengisi SITREP-1 pada T+6 jam berdasarkan
+kasus kelompok.</p><p><strong>Kegiatan 4: Integrasi Sistem Respons Bencana: Presentasi
+Portofolio.</strong> Mengintegrasikan hasil Kegiatan 1 sampai 3 menjadi
+diagram sistem, timeline operasi 0–72 jam, analisis feedback loop,
+bottleneck, dan sintesis peran PMIK, lalu mempresentasikannya kepada
+kelas yang membahas kasus berbeda.</p><h3 id="alat-dan-bahan">3. Alat dan Bahan</h3><p><strong>Kegiatan 1: Pemetaan Sistem Komando Insiden
+(ICS)</strong></p><ul>
+<li><p>Studi kasus tercetak atau digital</p></li>
+<li><p>Kertas flipchart dan spidol atau aplikasi diagram</p></li>
+<li><p>Template bagan komando</p></li>
+<li><p>Lembar Kerja Praktikum 1 (Lampiran 3)</p></li>
+</ul><p><strong>Kegiatan 2: Menyusun Rencana Kontinjensi dan
+HERP</strong></p><ul>
+<li><p>Skenario dan profil rumah sakit</p></li>
+<li><p>Daftar tilik komponen HERP</p></li>
+<li><p>Komputer atau perangkat untuk menulis</p></li>
+<li><p>Lembar Kerja Praktikum 2 (Lampiran 3)</p></li>
+</ul><p><strong>Kegiatan 3: Sistem RHA dan SITREP</strong></p><ul>
+<li><p>Data kasus banjir (di bawah)</p></li>
+<li><p>Formulir RHA dan template SITREP</p></li>
+<li><p>Kalkulator atau spreadsheet</p></li>
+<li><p>Lembar Kerja Praktikum 3 (Lampiran 3)</p></li>
+</ul><p><strong>Kegiatan 4: Integrasi Sistem Respons Bencana: Presentasi
+Portofolio</strong></p><ul>
+<li><p>Hasil Kegiatan 1–3</p></li>
+<li><p>Template alur integrasi</p></li>
+<li><p>Slide atau poster portofolio</p></li>
+<li><p>Lembar Kerja Praktikum 4 (Lampiran 3)</p></li>
+</ul><h3 id="prosedur">4. Prosedur</h3><p>Setiap kegiatan dikerjakan mengikuti tahap sintaks. Kolom *Menit ke-*
+menunjukkan rentang waktu setiap tahap, sedangkan kolom *Durasi*
+menunjukkan lama unjuk kerja pada tahap itu. Waktu ini bukan total
+durasi praktikum. Mahasiswa memakainya untuk mengisi logbook (Lampiran
+2) dan menulis kronologi pada laporan. Tahap yang belum selesai
+diselesaikan di luar jam praktikum sebelum batas pengumpulan.</p><p><strong>Kegiatan 1: Pemetaan Sistem Komando Insiden (ICS) (170
+menit)</strong></p><p class="cap"><strong>Tabel 4.2 Sintaks dan Prosedur Unjuk Kerja 5.1.2 Kegiatan
+1</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Penyajian dan pemahaman kasus</td>
+<td>1–20</td>
+<td>20</td>
+<td>Membaca kasus dan mencatat informasi penting</td>
+<td>Menyajikan kasus dan tujuan</td>
+<td>Catatan informasi kunci</td>
+</tr>
+<tr>
+<td>2. Identifikasi masalah dan analisis kasus</td>
+<td>21–70</td>
+<td>50</td>
+<td>Berdiskusi dalam kelompok kolaboratif dan mengisi lembar kerja
+analisis</td>
+<td>Membimbing diskusi dengan pertanyaan pemantik</td>
+<td>Lembar kerja analisis</td>
+</tr>
+<tr>
+<td>3. Pengembangan solusi</td>
+<td>71–120</td>
+<td>50</td>
+<td>Menyusun bagan struktur komando</td>
+<td>Memantau dan memberi arahan</td>
+<td>bagan struktur komando</td>
+</tr>
+<tr>
+<td>4. Presentasi dan refleksi</td>
+<td>121–170</td>
+<td>50</td>
+<td>Mempresentasikan hasil, memberi dan menerima tanggapan</td>
+<td>Umpan balik dan penilaian rubrik</td>
+<td>Catatan umpan balik</td>
+</tr>
+<tr>
+<td>5. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, mengunggah ke Google
+Classroom: lembar kerja 1; laporan singkat</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kegiatan 2: Menyusun Rencana Kontinjensi dan HERP (170
+menit)</strong></p><p class="cap"><strong>Tabel 4.3 Sintaks dan Prosedur Unjuk Kerja 5.1.2 Kegiatan
+2</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Orientasi pada masalah</td>
+<td>1–10</td>
+<td>10</td>
+<td>Membaca skenario masalah, mencatat yang diketahui dan belum
+diketahui</td>
+<td>Menyajikan masalah dan tujuan</td>
+<td>Catatan masalah pada logbook</td>
+</tr>
+<tr>
+<td>2. Pengorganisasian belajar</td>
+<td>11–40</td>
+<td>30</td>
+<td>Membentuk kelompok, membagi peran, menyusun pertanyaan
+penyelidikan</td>
+<td>Memfasilitasi pembagian tugas</td>
+<td>Daftar peran dan pertanyaan</td>
+</tr>
+<tr>
+<td>3. Penyelidikan mandiri dan kelompok</td>
+<td>41–130</td>
+<td>90</td>
+<td>Mempelajari pedoman dan standar, menyusun: draf ringkasan HERP</td>
+<td>Membimbing dan memberi sumber</td>
+<td>Lembar kerja terisi dan draf ringkasan HERP</td>
+</tr>
+<tr>
+<td>4. Pengembangan dan penyajian solusi</td>
+<td>131–150</td>
+<td>20</td>
+<td>Menyusun dan mempresentasikan solusi serta menerima tanggapan</td>
+<td>Umpan balik dan penilaian rubrik</td>
+<td>Solusi dan catatan umpan balik</td>
+</tr>
+<tr>
+<td>5. Analisis dan evaluasi proses</td>
+<td>151–170</td>
+<td>20</td>
+<td>Merefleksikan proses berpikir, merevisi solusi, dan menarik
+kesimpulan</td>
+<td>Memandu refleksi</td>
+<td>Catatan revisi dan refleksi</td>
+</tr>
+<tr>
+<td>5. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, mengunggah ke Google
+Classroom: lembar kerja 2</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kegiatan 3: Sistem RHA dan SITREP (170 menit)</strong></p><p class="cap"><strong>Tabel 4.4 Sintaks dan Prosedur Unjuk Kerja 5.1.2 Kegiatan
+3</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Penyajian dan pemahaman kasus</td>
+<td>1–10</td>
+<td>10</td>
+<td>Membaca kasus dan mencatat informasi penting</td>
+<td>Menyajikan kasus dan tujuan</td>
+<td>Catatan informasi kunci</td>
+</tr>
+<tr>
+<td>2. Identifikasi masalah dan analisis kasus</td>
+<td>11–50</td>
+<td>40</td>
+<td>Berdiskusi dan mengisi lembar kerja analisis</td>
+<td>Membimbing diskusi dengan pertanyaan pemantik</td>
+<td>Lembar kerja analisis</td>
+</tr>
+<tr>
+<td>3. Pengembangan solusi</td>
+<td>51–130</td>
+<td>80</td>
+<td>Menyusun formulir RHA terisi</td>
+<td>Memantau dan memberi arahan</td>
+<td>formulir RHA terisi</td>
+</tr>
+<tr>
+<td>4. Presentasi dan refleksi</td>
+<td>131–170</td>
+<td>40</td>
+<td>Mempresentasikan hasil, memberi dan menerima tanggapan</td>
+<td>Umpan balik dan penilaian rubrik</td>
+<td>Catatan umpan balik</td>
+</tr>
+<tr>
+<td>5. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, mengunggah ke Google
+Classroom: SITREP awal; laporan praktikum</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kegiatan 4: Integrasi Sistem Respons Bencana: Presentasi
+Portofolio (170 menit)</strong></p><p class="cap"><strong>Tabel 4.5 Sintaks dan Prosedur Unjuk Kerja 5.1.2 Kegiatan
+4</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Penyajian dan pemahaman kasus</td>
+<td>1–15</td>
+<td>15</td>
+<td>Membaca kasus dan mencatat informasi penting</td>
+<td>Menyajikan kasus dan tujuan</td>
+<td>Catatan informasi kunci</td>
+</tr>
+<tr>
+<td>2. Identifikasi masalah dan analisis kasus</td>
+<td>16–75</td>
+<td>60</td>
+<td>Berdiskusi dalam kelompok kolaboratif dan mengisi lembar kerja
+analisis</td>
+<td>Membimbing diskusi dengan pertanyaan pemantik</td>
+<td>Lembar kerja analisis</td>
+</tr>
+<tr>
+<td>3. Pengembangan solusi</td>
+<td>76–115</td>
+<td>40</td>
+<td>Menyusun peta alur integrasi</td>
+<td>Memantau dan memberi arahan</td>
+<td>peta alur integrasi</td>
+</tr>
+<tr>
+<td>4. Presentasi dan refleksi</td>
+<td>116–170</td>
+<td>55</td>
+<td>Mempresentasikan hasil, memberi dan menerima tanggapan</td>
+<td>Umpan balik dan penilaian rubrik</td>
+<td>Catatan umpan balik</td>
+</tr>
+<tr>
+<td>5. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, mengunggah ke Google
+Classroom: portofolio kelompok; laporan praktikum 5.1.2</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="langkah-langkah">5. Langkah-langkah</h3><p><strong>Kegiatan 1: Pemetaan Sistem Komando Insiden
+(ICS)</strong></p><ol type="1">
+<li><p>Pembacaan kasus dan diskusi awal kelompok; tulis ringkasan kasus
+pada Lembar Kerja (20 menit).</p></li>
+<li><p>Tugas 1.1 Identifikasi stakeholder dan lembaga (15
+menit).</p></li>
+<li><p>Tugas 1.2 Bagan struktur ICS, minimal Incident Commander, Command
+Staff, dan empat Section (35 menit).</p></li>
+<li><p>Tugas 1.3 Matrix peran dan fungsi komponen ICS (30
+menit).</p></li>
+<li><p>Tugas 1.4 Flowchart alur komando dan koordinasi lintas lembaga
+(20 menit).</p></li>
+<li><p>Tugas 1.5 Analisis kritis struktur ICS: kelebihan, kelemahan, dan
+rekomendasi (20 menit).</p></li>
+<li><p>Refleksi kelompok dan pengecekan Lembar Kerja (30
+menit).</p></li>
+</ol><p><strong>Kegiatan 2: Menyusun Rencana Kontinjensi dan
+HERP</strong></p><ol type="1">
+<li><p>Review hasil Kegiatan 1 dan baca ulang kasus kelompok (10
+menit).</p></li>
+<li><p>Tugas 2.1 Hazard Vulnerability Analysis (HVA) (30
+menit).</p></li>
+<li><p>Tugas 2.2 Strategi mitigasi struktural dan non-struktural (20
+menit).</p></li>
+<li><p>Tugas 2.3 Rencana kontinjensi untuk dua skenario prioritas (30
+menit).</p></li>
+<li><p>Tugas 2.4 Rencana operasi darurat HERP (40 menit).</p></li>
+<li><p>Tugas 2.5 Rencana pemulihan dan after action review (20
+menit).</p></li>
+<li><p>Refleksi kelompok dan pengecekan Lembar Kerja (20
+menit).</p></li>
+</ol><p><strong>Kegiatan 3: Sistem RHA dan SITREP</strong></p><ol type="1">
+<li><p>Review hasil Kegiatan 1 dan 2 dan baca ulang data kasus (10
+menit).</p></li>
+<li><p>Tugas 3.1 Perancangan formulir RHA lima komponen (25
+menit).</p></li>
+<li><p>Tugas 3.2 SOP pengumpulan data RHA (15 menit).</p></li>
+<li><p>Tugas 3.3 Flowchart alur data RHA ke SITREP (20 menit).</p></li>
+<li><p>Tugas 3.4 Template SITREP delapan komponen (25 menit).</p></li>
+<li><p>Tugas 3.5 Simulasi pengisian SITREP-1 pada T+6 jam (35
+menit).</p></li>
+<li><p>Tugas 3.6 Matrix aktivitas PMIK per fase bencana (15
+menit).</p></li>
+<li><p>Refleksi kelompok dan pengecekan Lembar Kerja (25
+menit).</p></li>
+</ol><p><strong>Kegiatan 4: Integrasi Sistem Respons Bencana: Presentasi
+Portofolio</strong></p><ol type="1">
+<li><p>Review dan sintesis hasil Kegiatan 1, 2, dan 3 (15
+menit).</p></li>
+<li><p>Tugas 4.1 Diagram integrasi sistem disaster response (25
+menit).</p></li>
+<li><p>Tugas 4.2 Timeline operasi terintegrasi 0–72 jam (35
+menit).</p></li>
+<li><p>Tugas 4.3 Analisis feedback loop kritis (20 menit).</p></li>
+<li><p>Tugas 4.4 Identifikasi bottleneck dan solusi (20 menit).</p></li>
+<li><p>Tugas 4.5 Sintesis peran PMIK dalam sistem terintegrasi (15
+menit).</p></li>
+<li><p>Presentasi portofolio, tanggapan kelompok lain, dan refleksi
+terintegrasi lintas praktikum (40 menit).</p></li>
+</ol><h3 id="kasus">6. Kasus</h3><p>Kasus berikut ditugaskan kepada mahasiswa. Baca seluruh kasus dengan
+teliti, kerjakan semua tugas secara berurutan, dan kumpulkan luaran
+sesuai ketentuan. Nama, lembaga, dan data pada kasus bersifat
+<strong>fiktif</strong>.</p><p><strong>Kasus Kegiatan 1: Kasus Contoh (kunci dosen): Gempa Bumi di
+Kabupaten Tirta Jaya (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Pukul 03.10 terjadi gempa bumi berkekuatan M6,2 di Kabupaten Tirta
+Jaya. Gempa merusak 300 rumah, melukai 80 orang (12 di antaranya luka
+berat), dan membuat 600 orang mengungsi di tiga titik: lapangan desa,
+masjid, dan balai kecamatan. Rumah sakit rujukan, RSUD Tirta Sehat (120
+tempat tidur), terisi 95% dan dua puskesmas mengalami kerusakan
+ringan.</p><p>Bantuan datang dari BPBD, TNI/Polri, PMI, relawan, dan beberapa LSM.
+Pada pukul 08.00 ketua relawan LSM dan koordinator lapangan BPBD memberi
+perintah berbeda kepada dua tim medis yang sama: satu tim diminta ke
+lapangan desa, tim yang sama diminta ke balai kecamatan. Data korban
+dicatat pada empat buku berbeda dan tidak ada satu orang pun yang
+merekapnya. Bupati meminta gambaran penanganan pada rapat pukul
+10.00.</p><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Sebutkan paling sedikit tiga masalah utama koordinasi pada kasus
+ini dan jelaskan akibatnya.</p></li>
+<li><p>Susun bagan struktur komando penanganan darurat: komandan, staf
+komando, dan bidang operasi, perencanaan, logistik, serta administrasi
+dan keuangan.</p></li>
+<li><p>Tentukan posisi tim kesehatan dalam bagan dan uraikan peran PMIK,
+termasuk siapa yang menerima dan merekap data korban.</p></li>
+<li><p>Gambarkan alur pelaporan dari pos pelayanan ke komando dalam satu
+jalur.</p></li>
+<li><p>Jelaskan cara menyelesaikan perintah ganda dengan prinsip
+kesatuan komando.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 1 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Bagan struktur komando (satu halaman, digital atau foto bagan
+tangan).</p></li>
+<li><p>Lembar Kerja Praktikum 1 yang terisi.</p></li>
+<li><p>Laporan singkat kelompok (maksimal dua halaman) dan
+logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Kasus Kelompok (Kasus Utama)</strong></p><p>Setiap kelompok mengerjakan satu kasus yang berbeda dari kelompok
+lain. Dosen menetapkan kasus per kelompok. Kasus yang sama dipakai pada
+Kegiatan 1 sampai 4. Dokumen kasus lengkap (profil wilayah, kronologi,
+dampak, status fasilitas kesehatan, stakeholder, dan data) dibagikan
+dosen melalui Google Classroom. Pada akhir Kegiatan 4, setiap kelompok
+menyampaikan temuan utamanya agar kelompok lain mendapat wawasan dari
+kasus yang berbeda. Kegiatan 1 sampai 4 pada bagian Kasus di atas berisi
+kasus contoh dengan kunci untuk dosen.</p><div class="box case"><b class="t">Kasus 1: Banjir bandang Lembah Watuapi, Kabupaten Flores Tengah (NTT)</b>
+<p>Siklon Tropis Badai Gading, 3 April 2025 pukul 02.14 WITA, debit
+banjir sekitar 1.840 m³/detik. Dampak: 53 meninggal, 87 hilang, 1.640
+luka-luka, 42.180 pengungsi (12.840 KK), 5 kecamatan dan 47 desa
+terdampak. RSUD terendam, 6 puskesmas rusak, dan 3 puskesmas
+tutup.</p></div><div class="box case"><b class="t">Kasus 2: Banjir bandang dan tanah longsor, Kabupaten Lembahsari (Sulawesi Tengah)</b>
+<p>Curah hujan ekstrem 312 mm dalam 12 jam, Kamis 6 November 2025 pukul
+02.18 WIB. Tiga kecamatan terendam dan tertimbun.</p></div><div class="box case"><b class="t">Kasus 3: Erupsi freatik tanpa peringatan, dataran tinggi Wonosobo (Jawa Tengah)</b>
+<p>Erupsi pada siang hari, 14 Juni 2025 pukul 10.47 WIB, saat ribuan
+wisatawan berada di tepi kawah, termasuk 840 anak dari rombongan study
+tour. Status gunung Level I (Normal), sehingga tidak ada peringatan. Gas
+mofet (CO₂ dan H₂S) merembes ke lembah.</p></div><div class="box case"><b class="t">Kasus 4: Erupsi Gunung Ranakah VEI 4, Kabupaten Manggarai Timur (Flores, NTT)</b>
+<p>Dini hari 22 Agustus 2025 pukul 02.14 WITA. Dampak: 86 meninggal, 240
+hilang, 58.480 pengungsi (16.800 KK). Abu setebal 12–18 cm, bandara
+ditutup lebih dari 48 jam sehingga bantuan hanya lewat laut, dan
+wisatawan asing terjebak di lereng.</p></div><div class="box case"><b class="t">Kasus 5: Erupsi Gunung Api Sindara, Kabupaten Tegalrejo (Jawa Tengah)</b>
+<p>Erupsi freatik-magmatik dengan kolom abu 4.200 m pada 22 September
+2025. Posko Komando Darurat kabupaten aktif dengan PVMBG sebagai
+penasihat teknis. Sekitar 2.100 warga menolak evakuasi dari KRB
+III.</p></div><div class="box case"><b class="t">Kasus 6: Gempa bumi sesar Rinjani, Kabupaten Lombok Utara (NTB)</b>
+<p>Gempa M 7,0 SR, 29 Juli 2025 pukul 06.47 WITA, kedalaman 15 km,
+disusul ratusan gempa susulan. Dampak: 62 meninggal, 284 luka berat,
+2.140 luka ringan, 58.420 pengungsi (17.280 KK), 14.680 bangunan rusak
+berat, 6 kecamatan dan 52 desa terdampak.</p></div><div class="box case"><b class="t">Kasus 7: Gempa M 7,3 dan peringatan tsunami, Kota Padang Selatan (Sumatera Barat)</b>
+<p>Gempa 14 Februari 2025 pukul 10.17 WIB pada jam sekolah dan jam
+kerja. Peringatan tsunami aktif 47 menit memicu evakuasi massal 320.000
+jiwa. Dampak: 124 meninggal, 48 hilang, 84.620 pengungsi. Korban
+terbanyak berasal dari desak-desakan dan kecelakaan lalu lintas saat
+evakuasi serta runtuhnya gedung sekolah.</p></div><div class="box case"><b class="t">Kasus 8: Gempa bumi Kabupaten Purwasari</b>
+<p>Kasus gempa dengan Posko Komando Darurat kabupaten. Kelompok tiba
+sebagai Tim Penanggulangan Krisis Kesehatan pada T+2 jam (pukul 07.12
+WIB, 14 Maret 2025) setelah Bupati menetapkan status darurat dan
+menunjuk Kepala BPBD sebagai Incident Commander.</p></div><div class="box case"><b class="t">Kasus 9: Kebakaran hutan dan lahan, Lembah Katingan (Kalimantan Tengah)</b>
+<p>Musim kemarau ekstrem El Niño. Kebakaran aktif sejak 15 Agustus 2025,
+siaga darurat 8 September 2025, ISPU 642 (berbahaya). Dampak: 124.680 ha
+terbakar, 48.420 kasus ISPA, 12.840 pengungsi dengan ISPA berat, asap
+lintas 3 provinsi dan 2 negara.</p></div><div class="box case"><b class="t">Kasus 10: Kebakaran hutan dan kabut asap, Kabupaten Rimbasari (Kalimantan Tengah)</b>
+<p>Musim kemarau panjang El Niño pada September–Oktober 2025, dengan
+ISPU kategori berbahaya selama 42 hari.</p></div><div class="box case"><b class="t">Kasus 11: Tanah longsor dan banjir bandang, Lembah Masamba Raya, Kabupaten Luwu Utara (Sulawesi Selatan)</b>
+<p>Bencana ganda: longsor dan banjir bandang dari tiga sungai terjadi
+bersamaan. Longsor membendung sungai lalu bendungan alam jebol. Dampak:
+74 meninggal, 128 hilang, 52.640 pengungsi (15.480 KK), 18 desa
+terisolir, 38 desa terdampak.</p></div><div class="box case"><b class="t">Kasus 12: Pandemi COVID-19 gelombang Delta, Kabupaten Lamongan Selatan (Jawa Timur)</b>
+<p>Hari ke-21 krisis kapasitas pada 21 Juli 2021: keterisian RS 380%,
+server SIMRS mati 16 jam, 8 tenaga kesehatan meninggal, 5.240 pasien
+isolasi mandiri tanpa pemantauan, dan ada tekanan agar sertifikat
+kematian COVID dimanipulasi. Berbeda dari bencana alam, krisis ini
+berlangsung perlahan dan PMIK berperan sebagai aktor utama.</p></div><div class="box case"><b class="t">Kasus 13: Gempa M 7,6 dan tsunami Teluk Bayangkara, Kabupaten Bahari Selatan (Sulawesi Tengah)</b>
+<p>14 Maret 2025 pukul 08.23 WIB, tinggi gelombang sekitar 6–9 m
+menerjang empat kecamatan. RSUD terendam dan 4.200 warga terisolir di
+Pulau Kalangan.</p></div><p><strong>Kasus Kegiatan 2: Kasus Contoh (kunci dosen): Rumah Sakit
+Harapan Sehat Menghadapi Banjir Kiriman (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>RS Harapan Sehat adalah rumah sakit tipe C dengan kapasitas 100
+tempat tidur yang berjarak sekitar 40 meter dari sungai. Pukul 06.00
+BPBD memperingatkan bahwa banjir kiriman akan tiba sekitar enam jam lagi
+dan rumah sakit diperkirakan menerima 50 korban dalam 24 jam
+pertama.</p><p>Kondisi rumah sakit: genset menyediakan listrik cadangan selama
+sekitar 8 jam; server SIMRS berada di lantai dasar; berkas rekam medis
+aktif dan ruang arsip berada di lantai dasar; formulir rekam medis
+cadangan tersedia di gudang lantai dua. Direktur meminta tim menyusun
+ringkasan HERP sebelum rapat siaga pukul 08.00.</p><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Tentukan pemicu aktivasi HERP dan siapa yang
+mengaktifkannya.</p></li>
+<li><p>Susun ringkasan HERP yang memuat delapan komponen (aktivasi,
+struktur komando rumah sakit, kapasitas lonjakan, komunikasi, logistik,
+keamanan, pelayanan informasi dan rekam medis, pemulihan): tindakan,
+penanggung jawab, waktu, dan sumber daya.</p></li>
+<li><p>Rinci rencana pelayanan rekam medis darurat: penyelamatan berkas
+dan data, pendaftaran korban dengan nomor sementara, formulir manual,
+serta pencadangan data.</p></li>
+<li><p>Buat lini waktu tindakan sejak pukul 06.00 sampai korban pertama
+tiba.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 2 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Ringkasan HERP (tabel 8 komponen).</p></li>
+<li><p>Lembar Kerja Praktikum 2 yang terisi.</p></li>
+<li><p>Laporan singkat kelompok dan logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Kasus Kelompok Kegiatan 2</strong></p><div class="box case"><b class="t">Kasus kelompok</b>
+<p>Kerjakan Kegiatan 2 pada kasus yang sama dengan Kegiatan 1 (kasus
+kelompok). Hasil Kegiatan 1 dibaca ulang sebagai dasar. Kasus Kegiatan 2
+pada bagian Kasus di atas adalah kasus contoh dengan kunci untuk
+dosen.</p></div><p><strong>Kasus Kegiatan 3: Kasus Contoh (kunci dosen): Banjir Bandang
+Kecamatan Sumber Harjo (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Pukul 14.00 hari pertama, tim RHA melaporkan kondisi Kecamatan Sumber
+Harjo setelah banjir bandang. Data lapangan berikut dikumpulkan dari
+kepala desa, puskesmas, dan relawan. Sebagian angka adalah data pasti,
+sedangkan angka lain masih berupa estimasi.</p><p class="cap"><strong>Tabel 4.6 Data Kasus 5.1.2 Kegiatan 3</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Data lapangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wilayah terdampak</td>
+<td>Empat desa, 5.400 jiwa terdampak, 1.200 mengungsi (estimasi)</td>
+</tr>
+<tr>
+<td>Korban</td>
+<td>Meninggal 3; luka berat 9; luka sedang 21; luka ringan 64; hilang
+5</td>
+</tr>
+<tr>
+<td>Kelompok rentan di pengungsian</td>
+<td>Balita 180; lansia 150; ibu hamil 32</td>
+</tr>
+<tr>
+<td>Fasilitas kesehatan</td>
+<td>Puskesmas Sumber Harjo terendam dan tidak berfungsi; dua poskesdes
+rusak ringan</td>
+</tr>
+<tr>
+<td>Kesehatan lingkungan</td>
+<td>Air bersih terbatas; 18 kasus diare baru</td>
+</tr>
+<tr>
+<td>Kebutuhan mendesak</td>
+<td>Tenaga medis tambahan, obat diare dan oralit, air bersih, tenda
+layanan</td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Isi ringkasan RHA pada lembar kerja: komponen, data, sumber,
+serta tandai data pasti atau estimasi.</p></li>
+<li><p>Tuliskan data yang belum ada dan siapa yang perlu
+ditanya.</p></li>
+<li><p>Susun SITREP awal berstruktur: header, gambaran situasi, dampak
+kesehatan, status fasilitas, respons, kebutuhan, rencana, dan
+kontak.</p></li>
+<li><p>Pastikan angka pada SITREP konsisten dengan data RHA dan tidak
+mengandung opini.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 3 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>SITREP awal (satu sampai dua halaman).</p></li>
+<li><p>Lembar Kerja Praktikum 3 yang terisi.</p></li>
+<li><p>Laporan praktikum dan logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Kasus Kelompok Kegiatan 3</strong></p><div class="box case"><b class="t">Kasus kelompok</b>
+<p>Kerjakan Kegiatan 3 pada kasus yang sama dengan Kegiatan 1 dan 2.
+Data kasus (dampak, korban, status fasilitas, dan kebutuhan) diambil
+dari dokumen kasus kelompok. Kasus Kegiatan 3 pada bagian Kasus di atas
+adalah kasus contoh dengan kunci untuk dosen.</p></div><p><strong>Kasus Kegiatan 4: Kasus Contoh (kunci dosen): Lanjutan Banjir
+Sumber Harjo: Integrasi Respons (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Pada pukul 18.00 hari pertama, jumlah korban rujukan ke RS Harapan
+Sehat bertambah 25 orang, sehingga rumah sakit mengaktifkan HERP tingkat
+lonjakan. Komando meminta SITREP ke-2 pada pukul 20.00. Data RHA
+lanjutan menunjukkan kasus diare meningkat dari 18 menjadi 41 orang dan
+satu poskesdes tidak lagi dapat dipakai.</p><p>Setiap kelompok diminta menunjukkan bagaimana struktur komando, HERP
+rumah sakit, data RHA lanjutan, dan SITREP saling terhubung, lalu
+mempresentasikannya sebagai portofolio.</p><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Susun bagan alur terpadu: pemicu, pelaku, data atau dokumen,
+keluaran, dan titik rawan untuk setiap langkah.</p></li>
+<li><p>Susun SITREP ke-2 ringkas dengan data terbaru.</p></li>
+<li><p>Tunjukkan peran PMIK pada setiap langkah alur.</p></li>
+<li><p>Tentukan minimal tiga titik rawan (data terlambat, data ganda,
+komunikasi putus) beserta cara mengatasinya.</p></li>
+<li><p>Presentasikan portofolio maksimal tujuh menit dan jawab
+pertanyaan.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 4 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Portofolio berisi bagan struktur komando, ringkasan HERP, RHA,
+SITREP-1, SITREP-2, dan bagan alur terpadu.</p></li>
+<li><p>Lembar Kerja Praktikum 4 yang terisi.</p></li>
+<li><p>Laporan praktikum dan logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Kasus Kelompok Kegiatan 4</strong></p><div class="box case"><b class="t">Kasus kelompok</b>
+<p>Kerjakan Kegiatan 4 pada kasus kelompok yang sama dengan Kegiatan 1
+sampai 3. Pada presentasi, setiap kelompok menyampaikan kekhasan
+kasusnya (misalnya jenis bahaya, kondisi geografis, dan tantangan PMIK)
+sehingga kelompok lain mendapat wawasan dari kasus yang berbeda. Kasus
+Kegiatan 4 pada bagian Kasus di atas adalah kasus contoh dengan kunci
+untuk dosen.</p></div><h3 id="pelaksanaan">7. Pelaksanaan</h3><p>Pelaksanaan dilakukan secara luring di ruang kelas atau laboratorium
+sesuai kegiatan (ruang keterampilan untuk BLS dan triage; laboratorium
+komputer dengan koneksi internet untuk kegiatan RMIK dan HCC), diisi
+dosen pengampu sesuai jadwal program studi; tahap laporan dan logbook
+(R4) dikerjakan melalui Google Classroom. Kasus yang dikerjakan setiap
+kelompok ditetapkan dosen pengampu. Gunakan data kasus sebagai bahan
+berpikir dan jangan menyalin pekerjaan kelompok lain.</p><h3 id="rangkuman">8. Rangkuman</h3><ol type="1">
+<li><p><strong>Pemetaan Sistem Komando Insiden (ICS):</strong> Struktur
+komando menghilangkan tumpang tindih; data korban mengalir dari operasi
+ke perencanaan.</p></li>
+<li><p><strong>Menyusun Rencana Kontinjensi dan HERP:</strong> HERP yang
+baik menyentuh pelayanan klinis dan juga informasi dan rekam
+medis.</p></li>
+<li><p><strong>Sistem RHA dan SITREP:</strong> SITREP awal harus cepat,
+ringkas, dan jujur tentang data yang masih estimasi.</p></li>
+<li><p><strong>Integrasi Sistem Respons Bencana: Presentasi
+Portofolio:</strong> Keempat komponen bekerja sebagai satu alur dan data
+adalah penghubungnya.</p></li>
+</ol></div></section><hr class="kbsep"><section id="penilaian"><div class="wrap"><h2>Evaluasi dan Penilaian</h2><p>Setiap kegiatan dinilai dengan rubrik analitik berskala 1–4 (1 =
+kurang, 2 = cukup, 3 = baik, 4 = sangat baik). <strong>Nilai kegiatan =
+Σ [(skor ÷ 4) × bobot]</strong> pada skala 100. Bobot praktikum terhadap
+nilai akhir mengikuti RPS MK PKKB. Mahasiswa dinyatakan
+<strong>kompeten</strong> bila nilai ≥ 70 dan <strong>tidak
+kompeten</strong> bila nilai &lt; 70.</p><p class="cap"><strong>Tabel 5.1 Rubrik 5.1.2 Kegiatan 1: Pemetaan Sistem Komando
+Insiden (ICS)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kelengkapan struktur komando</td>
+<td>3</td>
+<td>Semua unsur (komandan, staf, 4 bidang) lengkap dan sesuai kasus</td>
+</tr>
+<tr>
+<td>Ketepatan pembagian tugas tim kesehatan</td>
+<td>3</td>
+<td>Peran tim kesehatan jelas, tidak tumpang tindih, termasuk RMIK</td>
+</tr>
+<tr>
+<td>Alur pelaporan dan unity of command</td>
+<td>2</td>
+<td>Alur lapor satu jalur dan dijelaskan</td>
+</tr>
+<tr>
+<td>Presentasi dan kerja sama</td>
+<td>2</td>
+<td>Jelas, tepat waktu, semua anggota berkontribusi</td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel 5.2 Rubrik 5.1.2 Kegiatan 2: Menyusun Rencana
+Kontinjensi dan HERP</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kelengkapan komponen HERP</td>
+<td>3</td>
+<td>Delapan komponen terpenuhi dan sesuai skenario</td>
+</tr>
+<tr>
+<td>Prosedur rekam medis dan informasi</td>
+<td>3</td>
+<td>Registrasi massal, korban tidak dikenal, backup, dan mode manual
+jelas</td>
+</tr>
+<tr>
+<td>Kelayakan dan prioritas</td>
+<td>2</td>
+<td>Langkah realistis sesuai waktu dan sumber daya</td>
+</tr>
+<tr>
+<td>Presentasi dan kerja sama</td>
+<td>2</td>
+<td>Jelas dan kompak</td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel 5.3 Rubrik 5.1.2 Kegiatan 3: Sistem RHA dan
+SITREP</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ketepatan pengisian RHA</td>
+<td>3</td>
+<td>Semua komponen terisi dan konsisten dengan data</td>
+</tr>
+<tr>
+<td>Akurasi perhitungan</td>
+<td>2</td>
+<td>Total benar dan sumber data tercatat</td>
+</tr>
+<tr>
+<td>Kualitas SITREP</td>
+<td>3</td>
+<td>Struktur lengkap, ringkas, dan kebutuhan mendesak jelas</td>
+</tr>
+<tr>
+<td>Kejujuran data dan penulisan</td>
+<td>2</td>
+<td>Estimasi ditandai; bahasa jelas</td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel 5.4 Rubrik 5.1.2 Kegiatan 4: Integrasi Sistem Respons
+Bencana: Presentasi Portofolio</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Koherensi alur integrasi</td>
+<td>4</td>
+<td>Keempat komponen terhubung logis dan dapat diikuti</td>
+</tr>
+<tr>
+<td>Identifikasi titik rawan</td>
+<td>2</td>
+<td>Risiko dan solusi spesifik</td>
+</tr>
+<tr>
+<td>Kualitas portofolio</td>
+<td>2</td>
+<td>Lengkap, rapi, memuat hasil Kegiatan 1–3</td>
+</tr>
+<tr>
+<td>Presentasi</td>
+<td>2</td>
+<td>Jelas dan menjawab pertanyaan</td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Umpan balik</summary><p>Umpan balik diberikan kepada mahasiswa terkait:</p><ol type="1">
+<li><p>Keterlibatan dan kolaborasi dalam kelompok</p></li>
+<li><p>Ketepatan prosedur unjuk kerja dan pengelolaan waktu</p></li>
+<li><p>Kualitas analisis dan solusi pada lembar kerja</p></li>
+<li><p>Presentasi, laporan, dan refleksi</p></li>
+</ol><p>Dosen memberi umpan balik tertulis pada Google Classroom dalam waktu
+yang disepakati dan debriefing singkat pada akhir setiap kegiatan.
+Mahasiswa yang belum kompeten memperbaiki aspek dengan skor 1 dan
+berkonsultasi kembali; perbaikan laporan dapat dilakukan satu kali
+setelah umpan balik (sesuai kebijakan dosen).</p></details><details class="acc"><summary>Daftar tilik (Lampiran 4)</summary><p>Gunakan daftar ini saat telaah antarkelompok dan sebelum mengunggah
+setiap kegiatan.</p><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 1 (5.1.2)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kelengkapan struktur komando: Semua unsur (komandan, staf, 4 bidang)
+lengkap dan sesuai kasus</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ketepatan pembagian tugas tim kesehatan: Peran tim kesehatan jelas,
+tidak tumpang tindih, termasuk RMIK</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Alur pelaporan dan unity of command: Alur lapor satu jalur dan
+dijelaskan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan kerja sama: Jelas, tepat waktu, semua anggota
+berkontribusi</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 2 (5.1.2)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kelengkapan komponen HERP: Delapan komponen terpenuhi dan sesuai
+skenario</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Prosedur rekam medis dan informasi: Registrasi massal, korban tidak
+dikenal, backup, dan mode manual jelas</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kelayakan dan prioritas: Langkah realistis sesuai waktu dan sumber
+daya</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan kerja sama: Jelas dan kompak</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 3 (5.1.2)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ketepatan pengisian RHA: Semua komponen terisi dan konsisten dengan
+data</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Akurasi perhitungan: Total benar dan sumber data tercatat</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kualitas SITREP: Struktur lengkap, ringkas, dan kebutuhan mendesak
+jelas</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kejujuran data dan penulisan: Estimasi ditandai; bahasa jelas</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 4 (5.1.2)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Koherensi alur integrasi: Keempat komponen terhubung logis dan dapat
+diikuti</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identifikasi titik rawan: Risiko dan solusi spesifik</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kualitas portofolio: Lengkap, rapi, memuat hasil Kegiatan 1–3</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi: Jelas dan menjawab pertanyaan</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details><details class="acc"><summary>Lembar skor penilaian (Lampiran 5)</summary><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 1 (5.1.2)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kelengkapan struktur komando</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ketepatan pembagian tugas tim kesehatan</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Alur pelaporan dan unity of command</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan kerja sama</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 2 (5.1.2)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kelengkapan komponen HERP</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Prosedur rekam medis dan informasi</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kelayakan dan prioritas</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan kerja sama</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 3 (5.1.2)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ketepatan pengisian RHA</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Akurasi perhitungan</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kualitas SITREP</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kejujuran data dan penulisan</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 4 (5.1.2)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Koherensi alur integrasi</td>
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identifikasi titik rawan</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kualitas portofolio</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p></details><details class="acc"><summary>Petunjuk penilaian dan refleksi (Lampiran 6)</summary><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Skor</th>
+<th>Makna</th>
+<th>Contoh pada praktikum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>Sangat baik</td>
+<td>Lengkap, tepat, sistematis, dan dapat dijelaskan alasannya</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Baik</td>
+<td>Tepat dengan sedikit kekurangan minor</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cukup</td>
+<td>Sebagian tepat, ada kekeliruan atau bagian terlewat</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Kurang</td>
+<td>Banyak kekeliruan atau tidak dikerjakan</td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Rentang nilai</th>
+<th>Predikat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>85–100</td>
+<td>A (sangat baik)</td>
+</tr>
+<tr>
+<td>75–84</td>
+<td>B (baik)</td>
+</tr>
+<tr>
+<td>65–74</td>
+<td>C (cukup)</td>
+</tr>
+<tr>
+<td>&lt; 65</td>
+<td>Perlu perbaikan</td>
+</tr>
+</tbody>
+</table></div><p>Catatan: konversi di atas contoh; gunakan skala penilaian resmi
+institusi bila berbeda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek yang diamati</th>
+<th>Catatan observer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kerja sama dan pembagian peran</td>
+<td></td>
+</tr>
+<tr>
+<td>Komunikasi dalam kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>Ketepatan prosedur</td>
+<td></td>
+</tr>
+<tr>
+<td>Pengelolaan waktu</td>
+<td></td>
+</tr>
+<tr>
+<td>Sikap profesional dan etika</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi mahasiswa (individu)</th>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apa yang paling saya pelajari?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa kesulitan utama saya dan bagaimana mengatasinya?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa yang akan saya lakukan berbeda?</td>
+<td></td>
+</tr>
+<tr>
+<td>Bagaimana peran PMIK pada kegiatan ini?</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="lk"><div class="wrap lk"><h2>Lembar Kerja dan Logbook</h2><h3 id="tes-tugas-lembar-kerja">9. Tes (Tugas) / Lembar Kerja</h3><p><strong>Tugas 1: Pemetaan Sistem Komando Insiden (ICS)</strong></p><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok. Bagian
+Perspektif PMIK diisi dari sudut pandang profesi Anda. Isian dikerjakan
+pada Lembar Kerja Praktikum 5.1.2 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Ringkasan Kasus; Tugas 1.1
+Identifikasi Stakeholder dan Lembaga; Perspektif PMIK; Tugas 1.2 Bagan
+Struktur ICS; Penjelasan Bagan; Perspektif PMIK; Tugas 1.3 Matrix Peran
+dan Fungsi ICS; Tugas 1.4 Flowchart Alur Komando dan Koordinasi; Tugas
+1.5.a Kelebihan Struktur ICS (minimal 3); Tugas 1.5.b Kelemahan dan
+Potensi Bottleneck (minimal 3); Tugas 1.5.c Rekomendasi Perbaikan
+(minimal 3); Perspektif PMIK; Refleksi Kelompok.</p><p><strong>Tugas 2: Menyusun Rencana Kontinjensi dan HERP</strong></p><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok. Isian
+dikerjakan pada Lembar Kerja Praktikum 5.1.2 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Tugas 2.1 Hazard Vulnerability
+Analysis (HVA); Kesimpulan HVA; Perspektif PMIK; Tugas 2.2.a Mitigasi
+Struktural; Tugas 2.2.b Mitigasi Non-Struktural; Tugas 2.3 Rencana
+Kontinjensi (2 Skenario Prioritas); Tugas 2.4 Rencana Operasi Emergency;
+Perspektif PMIK; Tugas 2.5 Rencana Pemulihan dan After Action Review;
+Refleksi Kelompok.</p><p><strong>Tugas 3: Sistem RHA dan SITREP</strong></p><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok. Tandai data
+yang masih berupa estimasi. Isian dikerjakan pada Lembar Kerja Praktikum
+5.1.2 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Tugas 3.1 Formulir RHA,
+Komponen 1: Demografi Populasi Terdampak; Komponen 2: Morbiditas dan
+Mortalitas; Komponen 3: Status Fasilitas dan Layanan Kesehatan; Komponen
+4: Kebutuhan Kesehatan Prioritas; Komponen 5: Akses Layanan Dasar;
+Perspektif PMIK; Tugas 3.2 SOP Pengumpulan Data RHA; Tugas 3.3 Flowchart
+Alur Data RHA ke SITREP; Tugas 3.4 Template SITREP Kesehatan (8
+Komponen); Tugas 3.5 Simulasi Pengisian SITREP-1 (T+6 Jam); Catatan
+Refleksi SITREP-1; Tugas 3.6 Matrix Aktivitas PMIK per Fase Bencana;
+Refleksi Kelompok.</p><p><strong>Tugas 4: Integrasi Sistem Respons Bencana: Presentasi
+Portofolio</strong></p><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok dan hubungkan
+dengan hasil Kegiatan 1 sampai 3. Isian dikerjakan pada Lembar Kerja
+Praktikum 5.1.2 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Tugas 4.1 Diagram Integrasi
+Sistem Disaster Response; Penjelasan Diagram; Tugas 4.2 Timeline Operasi
+Terintegrasi 0–72 Jam; Milestone Kritis; Tugas 4.3 Analisis Feedback
+Loop Kritis (minimal 3); Tugas 4.4 Identifikasi Bottleneck dan Solusi;
+Tugas 4.5 Sintesis Peran PMIK dalam Sistem Terintegrasi; Kompetensi PMIK
+yang paling kritis dikembangkan; Perspektif PMIK; Refleksi
+Terintegrasi.</p><h3>Lembar Kerja Praktikum (Lampiran 3)</h3><h3 id="lembar-kerja-praktikum-5.1.2---1">LEMBAR KERJA PRAKTIKUM 5.1.2 -
+1</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Pemetaan Sistem Komando Insiden (ICS)</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Bagan komando lengkap dengan peran dan alur lapor; tim kesehatan
+terorganisasi.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok. Bagian
+Perspektif PMIK diisi dari sudut pandang profesi Anda.</p><p><strong>Ringkasan Kasus</strong></p><p>Tulis nama kasus, lokasi, waktu kejadian, dan dampak utama (jumlah
+korban, pengungsi, dan fasilitas kesehatan terdampak).</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Ringkasan kasus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 1.1 Identifikasi Stakeholder dan Lembaga</strong></p><p>Identifikasi semua lembaga yang terlibat dan tentukan tingkat
+keterlibatannya.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Lembaga/Stakeholder</th>
+<th>Bidang</th>
+<th>Keterlibatan (utama/pendukung)</th>
+<th>Keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Lembaga mana yang paling relevan dengan PMIK? Dalam kapasitas apa
+PMIK dilibatkan, dan pada tahap mana (prabencana, tanggap darurat,
+pemulihan)?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 1.2 Bagan Struktur ICS</strong></p><p>Gambarkan bagan (digital atau foto bagan tangan). Minimal memuat
+Incident Commander, Command Staff, dan empat Section (Operasi,
+Perencanaan, Logistik, Administrasi-Keuangan). Tempel bagan di sini.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Area bagan struktur ICS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Penjelasan Bagan</strong></p><p>Jelaskan alasan penyusunan bagan sesuai skala dan jenis bencana kasus
+Anda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Di mana posisi PMIK dalam bagan? Apakah berada di salah satu Section
+atau lintas Section? Jelaskan alasan penempatan tersebut.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 1.3 Matrix Peran dan Fungsi ICS</strong></p><p>Isi fungsi utama, personel/lembaga, dan catatan khusus sesuai
+kasus.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Komponen ICS</th>
+<th>Fungsi utama</th>
+<th>Personel/lembaga</th>
+<th>Catatan khusus (sesuai kasus)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Incident Commander</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Safety Officer</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Liaison Officer</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Public Information Officer</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Operations Section</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Planning Section</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Logistics Section</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Finance/Admin Section</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Health Emergency Operations Center (HEOC)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Tim Kesehatan Lapangan</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 1.4 Flowchart Alur Komando dan Koordinasi</strong></p><p>Buat flowchart (1) alur komando dari Incident Commander sampai
+operasional lapangan dan (2) koordinasi lintas lembaga. Gunakan simbol
+standar, arah panah, dan label lembaga.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Area flowchart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 1.5.a Kelebihan Struktur ICS (minimal 3)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kelebihan dan penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 1.5.b Kelemahan dan Potensi Bottleneck (minimal
+3)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kelemahan</th>
+<th>Dampak potensial</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 1.5.c Rekomendasi Perbaikan (minimal 3)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Rekomendasi</th>
+<th>Alasan/dasar ilmiah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Kelemahan atau bottleneck mana yang paling berkaitan dengan
+kompetensi PMIK? Apa yang dapat dilakukan PMIK untuk memperkuatnya?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Refleksi Kelompok</strong></p><p>(1) Bagaimana perbedaan skala bencana memengaruhi struktur ICS? (2)
+Posisi mana dalam ICS yang paling krusial pada kasus ini? (3) Bagaimana
+profesi kesehatan saling melengkapi, dan apa yang terjadi bila salah
+satu profesi tidak hadir?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="lembar-kerja-praktikum-5.1.2---2">LEMBAR KERJA PRAKTIKUM 5.1.2 -
+2</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Menyusun Rencana Kontinjensi dan HERP</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Ringkasan HERP 2–3 halaman memuat komponen utama termasuk prosedur
+RMIK.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok.</p><p><strong>Tugas 2.1 Hazard Vulnerability Analysis (HVA)</strong></p><p>Identifikasi minimal 8 hazard yang relevan dengan kasus. Beri skor
+Probabilitas (1–5: sangat jarang sampai sangat sering) dan Severity
+(1–5: minimal sampai katastrofik), lalu hitung Risk Score (P × S).
+Prioritas: T (tinggi), S (sedang), R (rendah).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Jenis hazard</th>
+<th>Kategori (alam/nonalam/sosial)</th>
+<th>P</th>
+<th>S</th>
+<th>Risk score</th>
+<th>Prioritas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kesimpulan HVA</strong></p><p>Tuliskan tiga hazard prioritas tertinggi beserta Risk Score.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tiga hazard prioritas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Dari tiga hazard prioritas, hazard mana yang paling berdampak pada
+pelayanan rekam medis dan informasi? Apa persiapan khusus yang
+diperlukan?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2.2.a Mitigasi Struktural</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Strategi mitigasi struktural</th>
+<th>Hazard yang diatasi</th>
+<th>Prioritas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2.2.b Mitigasi Non-Struktural</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Strategi mitigasi non-struktural</th>
+<th>Bentuk implementasi</th>
+<th>Penanggung jawab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2.3 Rencana Kontinjensi (2 Skenario
+Prioritas)</strong></p><p>Tulis nama dua skenario prioritas pada baris pertama, lalu lengkapi
+komponen lainnya.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Skenario 1</th>
+<th>Skenario 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nama skenario</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Deskripsi skenario</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Proyeksi korban (jiwa)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dampak terhadap fasilitas kesehatan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Aktivasi trigger points</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tim yang diaktifkan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Sumber daya yang diperlukan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Prosedur respons cepat (7 langkah)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Koordinasi lintas lembaga</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2.4 Rencana Operasi Emergency</strong></p><p>Rancang enam prosedur operasi darurat HERP.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Prosedur</th>
+<th>Rincian pada kasus ini</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prosedur aktivasi HERP (trigger points dan mekanisme)</td>
+<td></td>
+</tr>
+<tr>
+<td>Prosedur call-back staf (sistem pemanggilan kembali)</td>
+<td></td>
+</tr>
+<tr>
+<td>Surge capacity (ekspansi kapasitas pelayanan)</td>
+<td></td>
+</tr>
+<tr>
+<td>Triage massal (START/JumpSTART)</td>
+<td></td>
+</tr>
+<tr>
+<td>Patient tracking dan dokumentasi</td>
+<td></td>
+</tr>
+<tr>
+<td>Manajemen fatalitas (penanganan jenazah)</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Dari enam prosedur di atas, prosedur mana yang paling membutuhkan
+kontribusi PMIK? Jelaskan secara konkret apa yang dilakukan PMIK pada
+T+0 sampai T+6 jam pertama.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2.5 Rencana Pemulihan dan After Action
+Review</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Rincian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kriteria deaktivasi HERP (indikator yang harus terpenuhi)</td>
+<td></td>
+</tr>
+<tr>
+<td>Prosedur transisi ke operasi normal</td>
+<td></td>
+</tr>
+<tr>
+<td>Mekanisme After Action Review (AAR)</td>
+<td></td>
+</tr>
+<tr>
+<td>Dokumentasi lesson learned</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Refleksi Kelompok</strong></p><p>(1) Apa perbedaan HVA, kontinjensi, dan rencana operasi? (2) Prosedur
+mana yang paling sulit dan mengapa? (3) Bagaimana HERP mengatur
+pelayanan informasi dan rekam medis?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="lembar-kerja-praktikum-5.1.2---3">LEMBAR KERJA PRAKTIKUM 5.1.2 -
+3</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Sistem RHA dan SITREP</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>RHA terisi benar dan SITREP awal ringkas, akurat, dan siap
+dikirim.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok. Tandai data
+yang masih berupa estimasi.</p><p><strong>Tugas 3.1 Formulir RHA, Komponen 1: Demografi Populasi
+Terdampak</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Data</th>
+<th>Angka/jumlah</th>
+<th>Keterangan/sumber</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jumlah total populasi terdampak</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Jumlah pengungsi</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Jumlah anak &lt; 5 tahun</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Jumlah ibu hamil/menyusui</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Jumlah lansia (&gt; 60 tahun)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Jumlah penyandang disabilitas</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Komponen 2: Morbiditas dan Mortalitas</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Data</th>
+<th>Jumlah</th>
+<th>Persentase</th>
+<th>Keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jumlah meninggal (total)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Penyebab kematian terbanyak</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Jumlah luka berat</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Jumlah luka ringan</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Penyakit utama yang muncul</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Penyakit berpotensi KLB/wabah</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Komponen 3: Status Fasilitas dan Layanan
+Kesehatan</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Fasilitas</th>
+<th>Status</th>
+<th>Kapasitas tersisa (%)</th>
+<th>Akses</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rumah sakit rujukan</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Puskesmas</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Klinik/poskes darurat</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Pos kesehatan lapangan</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Apotek/gudang farmasi</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Komponen 4: Kebutuhan Kesehatan Prioritas</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kebutuhan</th>
+<th>Estimasi jumlah</th>
+<th>Urgensi</th>
+<th>Sumber pemenuhan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Komponen 5: Akses Layanan Dasar</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Layanan dasar</th>
+<th>Status</th>
+<th>Kualitas</th>
+<th>Tindakan yang dibutuhkan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Air bersih</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Sanitasi/MCK</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tempat pengungsian</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Pangan/nutrisi</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Layanan kesehatan reproduksi</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Layanan kesehatan jiwa</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Data RHA apa yang paling erat dengan kompetensi PMIK? Apa tantangan
+PMIK saat mengumpulkan data tersebut pada 6 jam pertama?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 3.2 SOP Pengumpulan Data RHA</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap</th>
+<th>Langkah-langkah</th>
+<th>Penanggung jawab</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Persiapan</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pengumpulan data</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Validasi data</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Agregasi dan analisis</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Pelaporan</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 3.3 Flowchart Alur Data RHA ke SITREP</strong></p><p>Alur: lapangan (tim RHA), validasi, agregasi, analisis, penyusunan
+SITREP, lalu diseminasi ke pemangku kepentingan.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Area flowchart</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 3.4 Template SITREP Kesehatan (8 Komponen)</strong></p><p>Tulis isi yang harus dimuat pada setiap komponen.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Isi yang dimuat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Header (nomor, tanggal/jam, periode, penyusun)</td>
+<td></td>
+</tr>
+<tr>
+<td>Situation overview</td>
+<td></td>
+</tr>
+<tr>
+<td>Health impact and needs</td>
+<td></td>
+</tr>
+<tr>
+<td>Response activities</td>
+<td></td>
+</tr>
+<tr>
+<td>Resource mobilization</td>
+<td></td>
+</tr>
+<tr>
+<td>Coordination and partnerships</td>
+<td></td>
+</tr>
+<tr>
+<td>Challenges and constraints</td>
+<td></td>
+</tr>
+<tr>
+<td>Planned actions (24–48 jam)</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 3.5 Simulasi Pengisian SITREP-1 (T+6 Jam)</strong></p><p>Isi SITREP-1 berdasarkan data kasus secara lengkap dan realistis.
+Periode laporan: T+0 sampai T+6 jam.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Isi SITREP-1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Header: nomor 1, tanggal/jam, periode, penyusun, kontak</td>
+<td></td>
+</tr>
+<tr>
+<td>Situation overview</td>
+<td></td>
+</tr>
+<tr>
+<td>Health impact and needs</td>
+<td></td>
+</tr>
+<tr>
+<td>Response activities</td>
+<td></td>
+</tr>
+<tr>
+<td>Resource mobilization</td>
+<td></td>
+</tr>
+<tr>
+<td>Coordination</td>
+<td></td>
+</tr>
+<tr>
+<td>Challenges</td>
+<td></td>
+</tr>
+<tr>
+<td>Planned actions (24 jam ke depan)</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Catatan Refleksi SITREP-1</strong></p><p>Bagian mana dari SITREP yang paling bergantung pada data PMIK? Apa
+dampaknya bila data PMIK tidak tersedia atau tidak akurat?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 3.6 Matrix Aktivitas PMIK per Fase Bencana</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Fase bencana</th>
+<th>Aktivitas PMIK terkait RHA</th>
+<th>Aktivitas PMIK terkait SITREP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prabencana (kesiapsiagaan)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tanggap darurat: golden period (T+0 sampai T+24 jam)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tanggap darurat: fase akut (T+24 jam sampai T+7 hari)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Pascabencana (pemulihan)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Refleksi Kelompok</strong></p><p>(1) Data apa yang paling sulit dikumpulkan dalam RHA pada 6 jam
+pertama dan mengapa? (2) Apa beda data prioritas SITREP-1 dan SITREP
+harian? (3) Bagaimana tenaga kesehatan menjaga kualitas data
+(kelengkapan, akurasi, ketepatan waktu) dalam situasi kacau?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="lembar-kerja-praktikum-5.1.2---4">LEMBAR KERJA PRAKTIKUM 5.1.2 -
+4</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Integrasi Sistem Respons Bencana: Presentasi Portofolio</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Alur integrasi ICS–HERP–RHA–SITREP koheren dan ditampilkan dalam
+portofolio.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok dan hubungkan
+dengan hasil Kegiatan 1 sampai 3.</p><p><strong>Tugas 4.1 Diagram Integrasi Sistem Disaster
+Response</strong></p><p>Buat diagram yang menunjukkan bagaimana ICS, HERP, RHA, dan SITREP
+bekerja terintegrasi, lengkap dengan arah aliran informasi, feedback
+loop, dan posisi PMIK.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Area diagram</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Penjelasan Diagram</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 4.2 Timeline Operasi Terintegrasi 0–72 Jam</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Fase/waktu</th>
+<th>ICS (struktur dan komando)</th>
+<th>HERP (operasi darurat)</th>
+<th>RHA (asesmen)</th>
+<th>SITREP (pelaporan)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fase 1: T+0 sampai T+6 jam (immediate)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fase 2: T+6 sampai T+24 jam (acute response)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fase 3: T+24 sampai T+72 jam (sustained response)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Fase 4: T+7 hari (transition)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Milestone Kritis</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Waktu</th>
+<th>Milestone</th>
+<th>Komponen terkait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 4.3 Analisis Feedback Loop Kritis (minimal
+3)</strong></p><p>Tulis nama setiap feedback loop pada baris pertama.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Feedback loop 1</th>
+<th>Feedback loop 2</th>
+<th>Feedback loop 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nama feedback loop</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Komponen yang terlibat</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Informasi yang mengalir</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Arah aliran (dari ke)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dampak jika terganggu</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Peran PMIK dalam feedback loop ini</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 4.4 Identifikasi Bottleneck dan Solusi</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Bottleneck</th>
+<th>Komponen terdampak</th>
+<th>Dampak pada operasi</th>
+<th>Solusi yang direkomendasikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 4.5 Sintesis Peran PMIK dalam Sistem
+Terintegrasi</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Dimensi peran</th>
+<th>Uraian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sebagai information manager (kontribusi data dan informasi)</td>
+<td></td>
+</tr>
+<tr>
+<td>Sebagai tenaga teknis (kontribusi teknis rekam medis)</td>
+<td></td>
+</tr>
+<tr>
+<td>Sebagai koordinator/kolaborator (kerja lintas profesi)</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kompetensi PMIK yang paling kritis dikembangkan</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kompetensi</th>
+<th>Alasan kritis (kaitan dengan sistem
+terintegrasi)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Bila PMIK tidak hadir dalam tim lintas profesi, komponen mana dalam
+sistem ICS, HERP, RHA, dan SITREP yang paling terganggu? Jelaskan
+alasannya.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Refleksi Terintegrasi</strong></p><p>(1) Bagaimana pemahaman kelompok tentang peran profesi dalam disaster
+response berubah? (2) Komponen mana yang paling sulit diintegrasikan dan
+mengapa? (3) Apa rekomendasi kelompok untuk memperkuat sistem disaster
+response yang melibatkan semua profesi? (4) Apa yang kelompok pelajari
+dari kasus kelompok lain?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Logbook (Lampiran 2)</summary><p>BUKU CATATAN PRAKTIKUM (LOGBOOK). Logbook diisi individu pada setiap
+tahap sintaks. Waktu mulai dan selesai ditulis sesuai kenyataan, dan
+paraf dosen atau PLP diminta pada akhir sesi. Isinya menjadi dasar
+bagian prosedur dan kronologi pada laporan.</p><h3 id="logbook-kegiatan-1-5.1.2">Logbook Kegiatan 1 (5.1.2)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Pemetaan Sistem Komando Insiden (ICS). <strong>Sifat kegiatan:</strong>
+mandiri / kelompok. <strong>Lembar No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penyajian dan pemahaman kasus</td>
+<td>20 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+<td>50 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pengembangan solusi</td>
+<td>50 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan refleksi</td>
+<td>50 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="logbook-kegiatan-2-5.1.2">Logbook Kegiatan 2 (5.1.2)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Menyusun Rencana Kontinjensi dan HERP. <strong>Sifat kegiatan:</strong>
+mandiri / kelompok. <strong>Lembar No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Orientasi pada masalah</td>
+<td>10 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pengorganisasian belajar</td>
+<td>30 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Penyelidikan mandiri dan kelompok</td>
+<td>90 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Pengembangan dan penyajian solusi</td>
+<td>20 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Analisis dan evaluasi proses</td>
+<td>20 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="logbook-kegiatan-3-5.1.2">Logbook Kegiatan 3 (5.1.2)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Sistem RHA dan SITREP. <strong>Sifat kegiatan:</strong> mandiri /
+kelompok. <strong>Lembar No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penyajian dan pemahaman kasus</td>
+<td>10 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+<td>40 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pengembangan solusi</td>
+<td>80 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan refleksi</td>
+<td>40 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="logbook-kegiatan-4-5.1.2">Logbook Kegiatan 4 (5.1.2)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Integrasi Sistem Respons Bencana: Presentasi Portofolio. <strong>Sifat
+kegiatan:</strong> mandiri / kelompok. <strong>Lembar No:</strong>
+........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penyajian dan pemahaman kasus</td>
+<td>15 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+<td>60 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pengembangan solusi</td>
+<td>40 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan refleksi</td>
+<td>55 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><details class="acc"><summary>Daftar referensi praktikum PKKB</summary><ul class="ref"><li><strong>UTAMA:</strong></li><li>1. American Heart Association. (2020). BLS Provider Manual. Dallas:
+AHA. <a href="https://cpr.heart.org/" target="_blank" rel="noopener">https://cpr.heart.org/</a></li><li>2. Anggraini, M., dkk. (2017). Bahan Ajar Rekam Medis dan Informasi
+Kesehatan: Klasifikasi, Kodefikasi Penyakit dan Masalah Terkait.
+Jakarta: Kemenkes RI.</li><li>3. Badan Nasional Penanggulangan Bencana. (2008). Peraturan Kepala
+BNPB Nomor 10 Tahun 2008 tentang Pedoman Komando Tanggap Darurat
+Bencana.
+<a href="https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf" target="_blank" rel="noopener">https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf</a></li><li>4. Federal Emergency Management Agency. (2017). National Incident
+Management System (3rd ed.).
+<a href="https://www.fema.gov/emergency-managers/nims" target="_blank" rel="noopener">https://www.fema.gov/emergency-managers/nims</a></li><li>5. Indonesian Resuscitation Council (PERKI). (2021). Buku Panduan
+BLS. <a href="http://www.perki.or.id/" target="_blank" rel="noopener">http://www.perki.or.id/</a></li><li>6. Interprofessional Education Collaborative. (2016). Core
+Competencies for Interprofessional Collaborative Practice: 2016 Update.
+<a href="https://www.ipecollaborative.org/ipec-core-competencies" target="_blank" rel="noopener">https://www.ipecollaborative.org/ipec-core-competencies</a></li><li>7. Kementerian Kesehatan Republik Indonesia. (2022). Peraturan
+Menteri Kesehatan Nomor 24 Tahun 2022 tentang Rekam Medis.
+<a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>8. Kementerian Kesehatan RI. (2019). Pedoman Teknis Penanggulangan
+Krisis Kesehatan Akibat Bencana. <a href="https://www.kemkes.go.id/" target="_blank" rel="noopener">https://www.kemkes.go.id/</a></li><li>9. Kementerian Kesehatan RI. (2019). Permenkes No. 75 Tahun 2019
+tentang Penanggulangan Krisis Kesehatan. <a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>10. Kementerian Kesehatan RI. (2023). Pedoman Nasional Penanggulangan
+Krisis Kesehatan.
+<a href="https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan" target="_blank" rel="noopener">https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan</a></li><li>11. Kholidah, D., Sunindya, B. R. (2026). Suplemen Materi RHA dan
+SITREP: Panduan Praktis dan Template; Lembar Kegiatan Praktikum
+Mahasiswa Sistem Komando. Google Classroom PKKB.</li><li>12. Kholidah, D., Sunindya, B. R., &amp; Susatia, B. (2026). Health
+Crisis Collab (HCC): aplikasi simulasi kolaboratif IPE bencana dan
+Panduan Penggunaan HCC. Poltekkes Kemenkes Malang. Dokumen internal.</li><li>13. Palang Merah Indonesia. (2019). Buku Panduan Pertolongan Pertama.
+<a href="https://pmi.or.id/" target="_blank" rel="noopener">https://pmi.or.id/</a></li><li>14. Pan American Health Organization. (2015). Hospital safety index
+(2nd ed.). <a href="https://iris.paho.org/handle/10665.2/31966" target="_blank" rel="noopener">https://iris.paho.org/handle/10665.2/31966</a></li><li>15. Poltekkes Kemenkes Malang. (2026). Panduan IPE PKKB 2026 (Revisi
+Peran Mahasiswa RMIK). Dokumen internal.</li><li>16. Sphere Association. (2018). The Sphere Handbook (4th ed.).
+<a href="https://spherestandards.org/handbook-2018/" target="_blank" rel="noopener">https://spherestandards.org/handbook-2018/</a></li><li>17. Utomo, E. (2026). Lembar Kerja Praktikum (LKP) Triage,
+Stabilisasi, Transportasi, dan Evakuasi Korban Bencana. Google Classroom
+PKKB.</li><li>18. Wager, K. A., Lee, F. W., &amp; Glaser, J. P. (2017). Health Care
+Information Systems (4th ed.), Chapter 12. San Francisco:
+Jossey-Bass.</li><li>19. World Health Organization. (2010). Framework for Action on
+Interprofessional Education and Collaborative Practice.
+<a href="https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice" target="_blank" rel="noopener">https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice</a></li><li>20. World Health Organization. (2010). ICD-10 Version 2010.
+<a href="https://icd.who.int/browse10/2010/en" target="_blank" rel="noopener">https://icd.who.int/browse10/2010/en</a></li><li>21. World Health Organization. (2013). Rapid health assessment
+protocols for emergencies.
+<a href="https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1</a></li><li>22. World Health Organization. (2021). Hospital emergency response
+checklist.
+<a href="https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3</a></li><li><strong>PENDUKUNG:</strong></li><li>1. Benson, M., Koenig, K. L., &amp; Schultz, C. H. (1996). Disaster
+triage: START, then SAVE. Prehospital and Disaster Medicine, 11(2),
+117–124.</li><li>2. Haig, K. M., Sutton, S., &amp; Whittington, J. (2006). SBAR: A
+shared mental model for improving communication between clinicians.
+Joint Commission Journal on Quality and Patient Safety, 32(3),
+167–175.</li></ul></details></div></section></main><footer><div class="wrap">Penanggulangan Krisis Kesehatan pada Bencana (RM541124) · Program Studi D3 Rekam Medis dan Informasi Kesehatan · Jurusan RMIK · Poltekkes Kemenkes Malang</div></footer><script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
+for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script></body></html>

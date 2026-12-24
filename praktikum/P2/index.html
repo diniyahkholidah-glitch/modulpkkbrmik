@@ -1,0 +1,2718 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>E-Modul Praktikum 2 PKKB · Sub-CPMK 5.1.3</title><meta content="E-modul ajar berbasis web untuk mata kuliah Metodologi Penelitian Kesehatan program studi D3 Rekam Medis dan Informasi Kesehatan. Mahasiswa membaca materi per kegiatan belajar, menonton video, mengerjakan latihan pilihan ganda interaktif dengan umpan balik, serta melihat tes formatif dan tugas. Tampilan bergradasi tosca dengan kartu modul, tabel, dan diagram alur berpikir ilmiah. Mirip modul pembelajaran daring atau e-learning kampus." name="claude:search"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><style>
+:root{color-scheme:light dark;--bg:light-dark(#f3fbfa,#081716);--card:light-dark(#ffffff,#0f2422);--ink:light-dark(#0b2422,#e2f5f2);--mute:light-dark(#46625f,#a3c4bf);--line:light-dark(#c9ebe6,#1f3d3a);--o1:#115e59;--o2:#0d9488;--o3:#2dd4bf;--tint:light-dark(#e3f6f3,#132e2b);--acc:light-dark(#0f766e,#5eead4);--grad:linear-gradient(120deg,#115e59 0%,#0d9488 50%,#2dd4bf 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 14px}
+h3{font-size:19px;margin:26px 0 8px;color:var(--acc)}
+h4{font-size:16.5px;margin:18px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 8px;background:var(--card)}
+th{background:var(--grad);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:600}
+.mute{color:var(--mute)}
+details.acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--card)}
+details.acc>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal);list-style:none}
+details.acc>summary::before{content:"▸ ";}
+details.acc[open]>summary::before{content:"▾ ";}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>*:not(summary){margin-left:16px;margin-right:16px}
+td.grp{font-weight:700;background:light-dark(#e6f7f4,#12302d)}
+p.cap{font-weight:700;font-size:14px;margin:16px 0 6px}
+.hero.prak{background:linear-gradient(120deg,#134e4a 0%,#0f766e 45%,#14b8a6 100%)}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--acc)}.stack td:empty{display:none}}
+.hero{background:var(--grad);color:#fff;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.2),rgba(255,255,255,0) 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.back{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{background:rgba(255,255,255,.28)}
+.lbox{background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-left:auto}.logo{height:38px;width:auto;display:block}@media(max-width:480px){.logo{height:28px}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 40px;position:relative;z-index:1}
+.idn{margin:0 0 18px;font-size:15.5px;line-height:1.5}.idn p{margin:0;opacity:.95}.idn .mk{font-weight:800;font-size:17px;opacity:1}.idn .ps{white-space:nowrap;font-size:clamp(12.5px,1.9vw,15.5px)}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.by{margin:0 0 18px;font-size:16.5px}.by strong{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.start{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:#fff;color:#115e59;font-weight:800;text-decoration:none}
+.start:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:980px;margin:0 auto;scrollbar-width:thin}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--tint)}
+.nav a.on{background:var(--grad);color:#fff;border-color:transparent}
+@media(max-width:900px){.nav{position:static}}
+main section{padding:44px 0 8px}
+.box{border-radius:16px;padding:18px 20px;margin:14px 0 20px;background:var(--tint);border-left:5px solid var(--o2)}
+.box b.t{display:block;margin-bottom:6px;color:var(--acc)}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.ex{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--o3)}
+.case{background:var(--grad);color:#fff;border:0;border-radius:18px;padding:22px 24px}
+.case b.t{color:#fff;font-size:19px}
+.case ol{margin:8px 0 0;padding-left:22px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:6px}
+figure{margin:18px 0 24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:#46625f;margin-top:8px}
+.vid{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0 14px}
+.vid:hover{border-color:var(--o2)}
+.play{flex:none;width:112px;aspect-ratio:16/10;border-radius:12px;background:var(--grad);display:grid;place-items:center}
+.vid small{color:var(--mute);display:block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:10px 0 20px}
+.grid2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.grid2 b{display:block;color:var(--acc);margin-bottom:2px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0 8px}
+.flow div{flex:1 1 130px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.flow small{display:block;font-weight:500;font-size:13px;margin-top:4px;color:var(--mute)}
+.flow .hi{background:var(--grad)!important;color:#fff;border:0}.flow .hi small{color:#fff}
+.flow span{align-self:center;color:var(--acc);font-weight:800;font-size:20px;flex:none}
+.kbh{background:var(--grad);color:#fff;border-radius:20px;padding:20px 22px;margin:8px 0 18px}
+.kbh small{display:block;font-weight:700;opacity:.92;font-size:14px}
+.kbh h2{margin:4px 0 0;color:#fff}
+.kbh p{margin:8px 0 0;opacity:.95;font-size:15px}
+.task{background:var(--card);border:2px solid var(--o2);border-radius:18px;padding:20px 22px;margin:18px 0}
+.task .tag{display:inline-block;background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.task h3{margin:4px 0 6px}
+.task .meta{font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.lat{margin-top:26px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.q p{font-weight:600;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--tint)}
+.q input{margin-top:5px;accent-color:#0d9488;width:18px;height:18px;flex:none}
+.q label.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#0f2a1a)}
+.q label.no{border-color:#dc2626;background:light-dark(#fef2f2,#2c1111)}
+.fb{font-size:14.5px;border-radius:10px;padding:10px 12px;background:var(--tint);display:none}
+.fb.show{display:block}
+.score{font-weight:800;font-size:18px;color:var(--acc)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 6px 0 0}
+.btn:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.reveal{display:none;margin-top:10px;font-size:15px;background:var(--tint);border-radius:10px;padding:10px 12px}
+.reveal.show{display:block}
+.kbsep{border:0;border-top:2px dashed var(--line);margin:40px 0 0}
+.soon{background:var(--card);border:1px dashed var(--o2);border-radius:16px;padding:16px 18px;color:var(--mute)}
+.ref li{margin-bottom:10px;padding-left:2em;text-indent:-2em;list-style:none}
+.ref{padding:0}.ref a{overflow-wrap:anywhere}
+.rh{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:16px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ch{background:var(--grad);color:#fff;padding:14px 18px}
+.card .ch small{display:block;font-weight:700;font-size:13px;opacity:.92}
+.card .ch h3{color:#fff;margin:4px 0 0;font-size:18px;line-height:1.3}
+.card ul{list-style:none;padding:14px 18px 0;margin:0;font-size:14.5px}
+.card li{border-bottom:1px solid var(--line);padding:0 0 8px}
+.card .go{margin:auto 18px 18px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none}
+.card .go.off{background:var(--tint);color:var(--mute)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:0}
+.dl a.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.go.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.wbar{display:flex;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:6px 0 18px}
+.wbar span{padding:12px 10px;text-align:center}
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-left:3px solid var(--o2)}
+.tl li{position:relative;padding:0 0 14px 22px;margin:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{color:var(--acc);display:inline-block;min-width:96px}
+footer{background:var(--grad);color:#fff;margin-top:48px;padding:22px 0;font-size:14px}
+</style><style>
+figure{margin:18px 0}figure img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.lq{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;background:var(--card)}
+.lq p{margin:0}
+.dl{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:6px 8px 6px 0}
+.sh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:28px 0 4px}
+td p{margin:0 0 6px}td p:last-child{margin:0}
+.lk table td{height:2.2em}
+</style></head><body>
+<header class="hero prak"><div class="wrap"><div class="top"><a class="back" href="../../index.html#praktikum">← Daftar Modul</a><span class="lbox"><img class="logo" src="../../logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
+<div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Praktikum MK Penanggulangan Krisis Kesehatan pada Bencana (Kode MK RM541124)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
+<h1>BLS, Triage, Stabilisasi, dan Evakuasi</h1><p class="by">Oleh: <strong>Diniyah Kholidah, SST, SGz, MPH.</strong></p>
+<div class="chips"><span class="chip">E-Modul Praktikum 2</span><span class="chip">Sub-CPMK 5.1.3</span><span class="chip">Pertemuan 8–10</span><span class="chip">2 Kegiatan</span></div>
+<a class="start" href="#tentang">Mulai praktikum</a> </div><div><svg class="art" viewBox="0 0 420 340" role="img" aria-label="Ilustrasi praktikum: tim lintas profesi, papan klip lembar kerja, dan tanda triage">
+<circle cx="210" cy="170" r="150" fill="rgba(255,255,255,.12)"/>
+<rect x="130" y="60" width="160" height="220" rx="16" fill="#fff"/><rect x="180" y="48" width="60" height="26" rx="8" fill="#99f6e4"/>
+<rect x="152" y="98" width="20" height="20" rx="4" fill="#ef4444"/><rect x="182" y="102" width="86" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="132" width="20" height="20" rx="4" fill="#eab308"/><rect x="182" y="136" width="70" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="166" width="20" height="20" rx="4" fill="#22c55e"/><rect x="182" y="170" width="80" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="200" width="20" height="20" rx="4" fill="#111827"/><rect x="182" y="204" width="60" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="238" width="116" height="10" rx="5" fill="#5eead4"/>
+<circle cx="70" cy="120" r="22" fill="#fff"/><rect x="48" y="146" width="44" height="60" rx="18" fill="#fff"/>
+<circle cx="352" cy="130" r="22" fill="#fff"/><rect x="330" y="156" width="44" height="60" rx="18" fill="#fff"/>
+<path d="M96 170 Q120 160 128 170" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/><path d="M292 170 Q312 160 326 176" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/>
+</svg></div></div></div></header>
+<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#teori" data-h="teori">Landasan Teori</a><a href="#metode" data-h="metode">Metode</a><a href="#kegiatan" data-h="kegiatan">Kegiatan</a><a href="#penilaian" data-h="penilaian">Penilaian</a><a href="#lk" data-h="lk">Lembar Kerja</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
+<main><section id="tentang"><div class="wrap"><h2>Tentang E-Modul Praktikum Ini</h2><p>E-modul praktikum ini memandu kegiatan praktikum Sub-CPMK 5.1.3 (TM 8–10). Isinya sama dengan Modul Praktikum PKKB D3 RMIK 2027 untuk Sub-CPMK ini, tanpa lampiran kunci dosen.</p><p class="cap"><strong>Tabel 1.3 Capaian Praktikum Sub-CPMK 5.1.3</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Rumusan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sub-CPMK</strong></td>
+<td>Sub-CPMK 5.1.3: Mahasiswa mampu mempraktikkan prosedur BLS, triage,
+stabilisasi, transportasi, dan evakuasi korban bencana berdasarkan
+protokol standar emergency dengan tepat dan sesuai alur yang ditetapkan
+(C3, A4, P3).</td>
+</tr>
+<tr>
+<td><strong>Bahan kajian</strong></td>
+<td>Simulasi dan Evaluasi Prosedur Basic Life Support; Simulasi Triage,
+Stabilisasi, Transportasi, dan Evakuasi Korban Bencana</td>
+</tr>
+<tr>
+<td><strong>Indikator penilaian</strong></td>
+<td><p>1. Prosedur BLS dilakukan runtut dan tepat pada manekin dengan
+skor OSCE sesuai standar.</p>
+<p>2. Kategori triage tepat, registrasi dan pencatatan korban lengkap,
+serta urutan evakuasi masuk akal.</p></td>
+</tr>
+<tr>
+<td><strong>Kode taksonomi</strong></td>
+<td>C3 = menerapkan (kognitif); A4 = mengorganisasi nilai (afektif); P3
+= melakukan keterampilan dengan tepat (psikomotor)</td>
+</tr>
+</tbody>
+</table></div><h3>Peta kegiatan praktikum</h3><div class="scroll"><table class="stack"><thead><tr><th>Kegiatan</th><th>Pertemuan</th><th>Judul</th><th>Waktu</th></tr></thead><tbody><tr><td>Kegiatan 1</td><td>TM8–9</td><td>Simulasi dan Evaluasi Prosedur Basic Life Support</td><td>340 menit</td></tr><tr><td>Kegiatan 2</td><td>TM10</td><td>Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi Korban Bencana</td><td>170 menit</td></tr></tbody></table></div><p class="sh">Tujuan</p><ol type="1">
+<li><p>Mempraktikkan BLS dewasa pada manekin sesuai pedoman dengan
+teknik kompresi, ventilasi, dan AED latih yang benar.</p></li>
+<li><p>Melakukan triage korban bencana dengan metode yang ditetapkan dan
+mencatatnya.</p></li>
+<li><p>Menjelaskan prinsip stabilisasi, transportasi aman, dan evakuasi
+serta dokumentasinya.</p></li>
+<li><p>Menunjukkan sikap profesional, keselamatan, dan etika selama
+simulasi.</p></li>
+</ol><div class="box"><b class="t">Cara memakai e-modul praktikum</b><ol><li>Pelajari Landasan Teori dan Bab yang sesuai pada E-Modul Ajar sebelum praktikum.</li><li>Baca prosedur, sintaks, dan kasus pada bagian Kegiatan.</li><li>Isi lembar kerja dan logbook selama praktikum dengan waktu nyata.</li><li>Periksa hasil dengan daftar tilik, lalu unggah luaran ke Google Classroom.</li></ol></div><details class="acc"><summary>Tata tertib praktikum</summary><p><strong>1. Kehadiran dan Ketepatan Waktu</strong></p><ul>
+<li><p>Mahasiswa hadir tepat waktu sesuai jadwal dan mengisi daftar
+hadir setiap sesi.</p></li>
+<li><p>Mahasiswa yang terlambat lebih dari 10 menit tidak diperbolehkan
+mengikuti praktikum, kecuali dengan izin dosen atau pengawas
+praktikum.</p></li>
+</ul><p><strong>2. Pakaian dan Perlengkapan</strong></p><ul>
+<li><p>Mahasiswa mengenakan pakaian sopan dan rapi sesuai ketentuan
+institusi; pada praktik keterampilan (BLS, triage, evakuasi) memakai
+pakaian yang memudahkan gerak dan sepatu tertutup.</p></li>
+<li><p>Mahasiswa membawa perlengkapan yang dibutuhkan: laptop, buku
+catatan, alat tulis, dan modul praktikum ini.</p></li>
+</ul><p><strong>3. Penggunaan Perangkat dan Alat</strong></p><ul>
+<li><p>Perangkat komputer, manekin, AED latih, tandu, dan alat lain
+dipakai hanya untuk kegiatan praktikum.</p></li>
+<li><p>Mahasiswa menjaga kebersihan alat dan tidak memodifikasi atau
+menginstal program tanpa izin.</p></li>
+<li><p>Kerusakan akibat kelalaian menjadi tanggung jawab yang
+bersangkutan.</p></li>
+</ul><p><strong>4. Pelaksanaan Praktikum</strong></p><ul>
+<li><p>Mahasiswa mengikuti instruksi dosen atau PLP dengan tertib dan
+cermat, serta menyelesaikan tugas pada sesi praktikum.</p></li>
+<li><p>Dilarang menyalin pekerjaan orang lain tanpa izin
+(plagiarisme).</p></li>
+<li><p>Seluruh data kasus adalah fiktif; dilarang memotret atau menyalin
+data pasien nyata.</p></li>
+</ul><p><strong>5. Keselamatan, Keamanan, dan Kerapian</strong></p><ul>
+<li><p>Mahasiswa mengutamakan keselamatan diri, teman, dan manekin;
+hentikan latihan bila ada yang cedera atau tidak nyaman.</p></li>
+<li><p>Mahasiswa menjaga keamanan data hasil pekerjaan, lalu merapikan
+tempat kerja setelah praktikum.</p></li>
+</ul><p><strong>6. Kedisiplinan dan Etika</strong></p><ul>
+<li><p>Mahasiswa bersikap sopan, tidak mengganggu jalannya praktikum,
+dan menghormati dosen, PLP, serta teman.</p></li>
+</ul><p><strong>7. Sanksi</strong></p><ul>
+<li><p>Pelanggaran dapat dikenai peringatan, pengurangan nilai, hingga
+dilarang mengikuti praktikum berikutnya.</p></li>
+<li><p>Pelanggaran berat seperti perusakan alat atau plagiarisme
+diproses sesuai kebijakan institusi.</p></li>
+</ul></details><details class="acc"><summary>Format laporan praktikum</summary><p><strong>LAPORAN PELAKSANAAN PRAKTIKUM</strong></p><p><strong>MATA KULIAH PENANGGULANGAN KRISIS KESEHATAN PADA
+BENCANA</strong></p><p>Disusun oleh: Nama / Kelompok</p><p><strong>PROGRAM STUDI D3 RMIK, JURUSAN REKAM MEDIS DAN INFORMASI
+KESEHATAN, POLTEKKES KEMENKES MALANG</strong></p><p>&lt;&lt;Tahun&gt;&gt;</p><ol type="1">
+<li><p><strong>Sub Capaian Pembelajaran Mata Kuliah (Bahan
+Kajian):</strong> tuliskan sub-CPMK dari kegiatan yang dikerjakan (lihat
+Tabel 1.2).</p></li>
+<li><p><strong>Capaian Pembelajaran Praktikum (indikator pada
+RPS):</strong> tuliskan indikator kegiatan (lihat Bab I bagian
+C).</p></li>
+<li><p><strong>Tujuan Praktikum:</strong> tulis tujuan praktikum yang
+dikerjakan.</p></li>
+<li><p><strong>Alat dan Bahan:</strong> daftar alat dan bahan yang
+dipakai.</p></li>
+<li><p><strong>Dasar Teori:</strong> ringkasan teori dengan
+sitasi.</p></li>
+<li><p><strong>Prosedur:</strong> tahapan pada lembar kerja, dapat
+digambar sebagai bagan alir (flow chart); sertakan waktu nyata dari
+logbook.</p></li>
+<li><p><strong>Hasil (indikator capaian):</strong> capaian yang
+diharapkan.</p></li>
+<li><p><strong>Kegiatan Praktikum:</strong> tabel Nomor, Materi, Sifat
+Kegiatan, dan Tanggal.</p></li>
+<li><p><strong>Hasil Praktikum:</strong> hasil nyata, mengacu pada butir
+7.</p></li>
+<li><p><strong>Kesimpulan:</strong> tujuan praktikum tercapai atau tidak
+tercapai (capaian pembelajaran praktikum).</p></li>
+</ol><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Sub-CPMK</th>
+<th>Materi</th>
+<th>Sifat kegiatan</th>
+<th>Tanggal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5.1.2</td>
+<td>Pemetaan Sistem Komando Insiden (ICS)</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>5.1.2</td>
+<td>Menyusun Rencana Kontinjensi dan HERP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>5.1.2</td>
+<td>Sistem RHA dan SITREP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>5.1.2</td>
+<td>Integrasi Sistem Respons Bencana: Presentasi Portofolio</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>5.1.3</td>
+<td>Simulasi dan Evaluasi Prosedur Basic Life Support</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>5.1.3</td>
+<td>Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi Korban
+Bencana</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>5.1.4</td>
+<td>Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>5.1.4</td>
+<td>Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>5.1.5</td>
+<td>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>5.1.5</td>
+<td>Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis
+Collab) dan Final Practice</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="teori"><div class="wrap"><div class="kbh"><small>Landasan Teori · Sub-CPMK 5.1.3</small><h2>BLS, Triage, Stabilisasi, dan Evakuasi</h2></div><p>Bagian ini merangkum teori yang dipakai saat berlatih Sub-CPMK 5.1.3
+menurut bahan kajian RPS: Basic Life Support serta triage, stabilisasi,
+transportasi, dan evakuasi. Prosedur ditulis ringkas sebagai pegangan
+praktik; pedoman resmi (AHA, PERKI) tetap menjadi rujukan utama, dan
+periksa pembaruan pedoman sebelum tahun ajaran 2027.</p><h3 id="c.1-basic-life-support-dan-rantai-kelangsungan-hidup">C.1 Basic
+Life Support dan Rantai Kelangsungan Hidup</h3><p>Basic Life Support (BLS) adalah rangkaian tindakan awal pada henti
+jantung: mengenali henti jantung, meminta bantuan, melakukan resusitasi
+jantung paru (RJP) berkualitas, dan menggunakan defibrilator eksternal
+otomatis (AED) sesegera mungkin (AHA, 2020). Pada bencana, penolong
+harus lebih dulu memastikan keamanan lokasi dari ancaman susulan,
+bangunan runtuh, listrik, dan air.</p><p><strong>Rantai kelangsungan hidup</strong> menggambarkan urutan yang
+saling menguatkan: pengenalan dini dan permintaan bantuan, RJP segera,
+defibrilasi cepat, perawatan lanjutan, dan perawatan pascahenti jantung.
+Satu mata rantai yang lemah menurunkan peluang selamat.</p><p class="cap"><strong>Tabel 3.1 Prosedur BLS Dewasa</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Langkah</th>
+<th>Tindakan</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Pastikan keamanan lokasi, penolong, dan korban</td>
+<td>Periksa ancaman susulan, bangunan, listrik, air</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Periksa respons (tepuk bahu, panggil)</td>
+<td>Korban tidak merespons</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Minta bantuan dan AED</td>
+<td>Tunjuk orang tertentu untuk menelepon</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Periksa napas dan nadi karotis, maksimal 10 detik</td>
+<td>Tidak bernapas atau hanya gasping berarti henti jantung</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Mulai kompresi dada</td>
+<td>Titik tengah dada, tumit satu tangan di atas tangan lain, lengan
+lurus</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Kompresi 30 : ventilasi 2</td>
+<td>100–120 kali per menit, kedalaman sekitar 5 cm (tidak lebih dari 6
+cm), biarkan dada mengembang penuh</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Pasang AED segera tersedia dan ikuti perintah</td>
+<td>Minimalkan jeda kompresi</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Lanjutkan sampai korban bergerak, tim medis mengambil alih, atau
+penolong tidak mampu</td>
+<td>Tukar penolong setiap sekitar 2 menit</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari AHA (2020) dan Modul Ajar PKKB (Sub-CPMK
+5.1.3).</em></p><p><strong>AED</strong> memberi instruksi suara: nyalakan, tempel
+bantalan sesuai gambar, biarkan alat menganalisis, pastikan semua
+menjauh sebelum syok, lalu segera lanjutkan RJP. Pada manekin latih
+gunakan alat latih tanpa energi. Pada dugaan cedera leher, buka jalan
+napas dengan teknik jaw thrust.</p><p><strong>Kesalahan umum:</strong> kompresi terlalu dangkal atau
+lambat, tidak melepas tekanan sepenuhnya, jeda panjang, ventilasi
+berlebihan, posisi kepala tidak tepat, dan terlambat memasang AED.</p><p><strong>Evaluasi kompetensi</strong> memakai OSCE dengan daftar tilik
+(checklist) dan rubrik analitik. Praktikum ini melatih keterampilan;
+mahasiswa tidak bersertifikat BLS dari praktikum ini saja.</p><figure><img alt="Gambar 2.3 Rantai kelangsungan hidup henti jantung dewasa" loading="lazy" src="img/d4aa02c6b6e723896d02268e5f29eb057c59d9ca.png"/><figcaption>Gambar 2.3 Rantai kelangsungan hidup henti jantung dewasa Sumber: diadaptasi oleh penulis dari AHA (2020).</figcaption></figure><h3 id="c.2-triage-bencana">C.2 Triage Bencana</h3><p>Triage adalah pemilahan korban berdasarkan tingkat kegawatan dan
+peluang selamat agar sumber daya yang terbatas menolong korban sebanyak
+mungkin. Pemilahan ditandai label berwarna dan diulang (re-triage)
+secara berkala karena kondisi korban dapat berubah.</p><p class="cap"><strong>Tabel 3.2 Kategori Triage</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kategori</th>
+<th>Warna</th>
+<th>Arti</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Segera</td>
+<td>Merah</td>
+<td>Mengancam nyawa, perlu tindakan segera dan masih dapat ditolong</td>
+<td>Sesak berat, perdarahan hebat, syok</td>
+</tr>
+<tr>
+<td>Tunda</td>
+<td>Kuning</td>
+<td>Serius tetapi stabil, dapat menunggu</td>
+<td>Patah tulang tertutup, luka bakar sedang</td>
+</tr>
+<tr>
+<td>Minor</td>
+<td>Hijau</td>
+<td>Cedera ringan, dapat berjalan</td>
+<td>Luka lecet, memar</td>
+</tr>
+<tr>
+<td>Meninggal atau tidak tertolong</td>
+<td>Hitam</td>
+<td>Tidak bernapas setelah jalan napas dibuka, atau cedera yang tidak
+mungkin selamat pada sumber daya terbatas</td>
+<td>Henti napas dan henti jantung pada bencana massal</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari Benson et al. (1996) dan Modul Ajar PKKB
+(Sub-CPMK 5.1.3).</em></p><p><strong>Metode START</strong> (Simple Triage And Rapid Treatment)
+menilai korban kurang dari satu menit: (1) dapat berjalan → hijau; (2)
+tidak bernapas setelah jalan napas dibuka → hitam, laju napas lebih dari
+30 per menit → merah; (3) pengisian kapiler lebih dari 2 detik atau nadi
+radialis tidak teraba → merah; (4) tidak mampu mengikuti perintah
+sederhana → merah; selain itu kuning. Untuk anak digunakan JumpSTART.
+Gunakan protokol yang berlaku pada instansi Anda.</p><p><strong>Peran PMIK.</strong> PMIK tidak menentukan kategori klinis,
+tetapi memastikan label triage, nomor RM sementara, dan catatan waktu
+terpasang dan tercatat, mencatat perubahan kategori, dan menjaga agar
+data tidak terpisah dari korbannya.</p><p><strong>Dilema etis.</strong> Triage dapat menimbulkan dilema,
+misalnya menunda pasien kuning demi merah, tidak memprioritaskan
+kategori hitam, atau tekanan keluarga. Prinsip pemandunya adalah
+keadilan, manfaat terbesar bagi banyak orang, transparansi kriteria, dan
+dokumentasi alasan keputusan.</p><figure><img alt="Gambar 2.4 Alur triage metode START" loading="lazy" src="img/2448b03b38c7bebd384b5275f5db53d2a8c07be7.png"/><figcaption>Gambar 2.4 Alur triage metode START Sumber: diadaptasi oleh penulis dari Benson et al. (1996).</figcaption></figure><h3 id="c.3-stabilisasi-dan-transportasi-korban">C.3 Stabilisasi dan
+Transportasi Korban</h3><ul>
+<li><p><strong>Stabilisasi:</strong> prioritas ABC (jalan napas,
+pernapasan, sirkulasi), kontrol perdarahan, imobilisasi patah tulang dan
+tulang belakang bila dicurigai, menjaga suhu tubuh, dan pemantauan
+ulang.</p></li>
+<li><p><strong>Transportasi:</strong> korban dipindahkan setelah
+distabilkan seperlunya; tujuan rujukan ditentukan menurut kapasitas
+fasilitas dan kategori triage.</p></li>
+<li><p><strong>Komunikasi serah terima</strong> memakai format MIST:
+mekanisme, cedera, tanda vital, terapi.</p></li>
+<li><p><strong>Dokumen:</strong> formulir rujukan dan label triage ikut
+bersama korban, dan lokasi korban dicatat agar dapat dilacak
+keluarga.</p></li>
+</ul><h3 id="c.4-evakuasi-korban">C.4 Evakuasi Korban</h3><ul>
+<li><p>Evakuasi dilakukan dari zona bahaya ke area aman; keselamatan
+penolong diutamakan.</p></li>
+<li><p>Teknik dipilih sesuai kondisi: bantuan berjalan, gendong, tandu,
+atau alat evakuasi.</p></li>
+<li><p>Zonasi lokasi: zona bahaya, area triage, area perawatan, area
+evakuasi, dan pos informasi.</p></li>
+<li><p>Setiap korban yang keluar dari area dicatat (waktu dan tujuan)
+agar data tetap lengkap.</p></li>
+</ul></div></section><hr class="kbsep"><section id="metode"><div class="wrap"><h2>Metode dan Luaran Pembelajaran</h2><p>Kegiatan 1 memakai Simulation-Based Learning (SBL) dan OSCE; Kegiatan
+2 memakai Case-Based Learning (CBL). Pengorganisasian kegiatan:</p><ul>
+<li><p>Kegiatan 1: rasio 1 manekin per 3–4 mahasiswa dengan peran
+penolong, observer, dan pencatat waktu bergilir; satu instruktur per
+beberapa manekin.</p></li>
+<li><p>Kegiatan 2: kelompok 5 mahasiswa; peran triage officer, pencatat
+RMIK, pembawa tandu, komunikator, dan observer.</p></li>
+<li><p>Kenakan pakaian yang nyaman dan lakukan kebersihan manekin sesuai
+petunjuk (desinfeksi wajah manekin atau gunakan face shield).</p></li>
+</ul><p class="cap"><strong>Tabel 3.2 Sintaks Pembelajaran Sub-CPMK 5.1.3</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tahap</th>
+<th>Kegiatan 1</th>
+<th>Kegiatan 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Prebriefing (Sesi 1, TM8)</td>
+<td>Penyajian dan pemahaman kasus</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pemodelan prosedur (Sesi 1)</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Simulasi skenario dan unjuk kerja (Sesi 1)</td>
+<td>Pengembangan solusi</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Debriefing (Sesi 1)</td>
+<td>Presentasi dan refleksi</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Latihan intensif (Sesi 2, TM9)</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Evaluasi OSCE individu (Sesi 2)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Umpan balik hasil OSCE (Sesi 2)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div><h3>Luaran praktikum</h3><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kegiatan</th>
+<th>Luaran</th>
+<th>Nama berkas PDF</th>
+</tr>
+</thead>
+<tbody>
+
+
+
+
+<tr>
+<td>5</td>
+<td>5.1.3-1: Simulasi dan Evaluasi Prosedur Basic Life Support</td>
+<td>video simulasi BLS; lembar kerja 1; laporan praktikum</td>
+<td>Kelompok_P513_Kegiatan1.pdf</td>
+</tr>
+<tr>
+<td>6</td>
+<td>5.1.3-2: Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi
+Korban Bencana</td>
+<td>lembar kerja 2 (triage); catatan registrasi triage; laporan
+praktikum</td>
+<td>Kelompok_P513_Kegiatan2.pdf</td>
+</tr>
+
+
+
+
+</tbody>
+</table></div></div></section><hr class="kbsep"><section id="kegiatan"><div class="wrap"><div class="kbh"><small>Kegiatan Praktikum · Sub-CPMK 5.1.3</small><h2>BLS, Triage, Stabilisasi, dan Evakuasi</h2><p>2 kegiatan · TM 8–10</p></div><h3 id="judul-praktikum-1">1. Judul Praktikum</h3><p>Basic Life Support, Triage, Stabilisasi, Transportasi, dan
+Evakuasi.</p><p class="cap"><strong>Tabel 4.7 Identitas Kegiatan Sub-CPMK 5.1.3</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kegiatan</th>
+<th>Metode</th>
+<th>Waktu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kegiatan 1: Simulasi dan Evaluasi Prosedur Basic Life Support</td>
+<td>Simulation-Based Learning (SBL) dan OSCE</td>
+<td>2 sesi × 170 menit (TM8 dan TM9) + video dan laporan R4</td>
+</tr>
+<tr>
+<td>Kegiatan 2: Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi
+Korban Bencana</td>
+<td>Case-Based Learning (CBL)</td>
+<td>170 menit</td>
+</tr>
+</tbody>
+</table></div><h3 id="materi-1">2. Materi</h3><p><strong>Kegiatan 1: Simulasi dan Evaluasi Prosedur Basic Life
+Support.</strong> Latihan berulang kompresi dada, ventilasi, penggunaan
+AED latih, dan evaluasi kompetensi menggunakan daftar tilik OSCE.</p><p><strong>Kegiatan 2: Simulasi Triage, Stabilisasi, Transportasi, dan
+Evakuasi Korban Bencana.</strong> Melakukan triage metode START pada 10
+kartu korban, menetapkan prioritas stabilisasi dan evakuasi, serta
+mencatat setiap korban sebagai petugas RMIK.</p><h3 id="alat-dan-bahan-1">3. Alat dan Bahan</h3><p><strong>Kegiatan 1: Simulasi dan Evaluasi Prosedur Basic Life
+Support</strong></p><ul>
+<li><p>Manekin dewasa BLS (dengan umpan balik bila tersedia)</p></li>
+<li><p>AED latih</p></li>
+<li><p>Face shield atau bag-valve-mask latih</p></li>
+<li><p>Timer atau metronom 100–120 per menit</p></li>
+<li><p>Daftar tilik OSCE BLS (Lampiran 4)</p></li>
+<li><p>Kain alas dan desinfektan</p></li>
+</ul><div class="box"><b class="t">Keselamatan</b>
+<p>Hentikan latihan bila ada nyeri dada, pusing, atau cedera pada
+penolong; hanya instruktur yang boleh menyalakan AED latih; jangan
+gunakan AED sungguhan pada manekin. Jaga kebersihan manekin.</p></div><p><strong>Kegiatan 2: Simulasi Triage, Stabilisasi, Transportasi, dan
+Evakuasi Korban Bencana</strong></p><ul>
+<li><p>10 kartu korban (di bawah)</p></li>
+<li><p>Label triage empat warna</p></li>
+<li><p>Formulir registrasi triage dan nomor RM sementara</p></li>
+<li><p>Tandu atau pengganti (untuk simulasi)</p></li>
+<li><p>Lembar Kerja Praktikum 2 (Lampiran 3)</p></li>
+</ul><h3 id="prosedur-1">4. Prosedur</h3><p>Setiap kegiatan dikerjakan mengikuti tahap sintaks. Kolom *Menit ke-*
+menunjukkan rentang waktu setiap tahap, sedangkan kolom *Durasi*
+menunjukkan lama unjuk kerja pada tahap itu. Waktu ini bukan total
+durasi praktikum. Mahasiswa memakainya untuk mengisi logbook (Lampiran
+2) dan menulis kronologi pada laporan. Tahap yang belum selesai
+diselesaikan di luar jam praktikum sebelum batas pengumpulan.</p><p><strong>Kegiatan 1: Simulasi dan Evaluasi Prosedur Basic Life Support
+(340 menit)</strong></p><p class="cap"><strong>Tabel 4.8 Sintaks dan Prosedur Unjuk Kerja 5.1.3 Kegiatan
+1</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Prebriefing (Sesi 1, TM8)</td>
+<td>1–15</td>
+<td>15</td>
+<td>Menyimak tujuan, skenario, keselamatan, dan standar penilaian</td>
+<td>Menjelaskan skenario dan keselamatan</td>
+<td>Daftar hadir dan checklist alat</td>
+</tr>
+<tr>
+<td>2. Pemodelan prosedur (Sesi 1)</td>
+<td>16–40</td>
+<td>25</td>
+<td>Mengamati demonstrasi prosedur BLS dan AED yang benar</td>
+<td>Mendemonstrasikan prosedur standar</td>
+<td>Catatan langkah kunci</td>
+</tr>
+<tr>
+<td>3. Simulasi skenario dan unjuk kerja (Sesi 1)</td>
+<td>41–125</td>
+<td>85</td>
+<td>Mempraktikkan prosedur bergantian (penolong, pengamat, pencatat
+waktu) dan merekam video simulasi</td>
+<td>Mengamati dan mengoreksi</td>
+<td>Lembar observasi dan video simulasi BLS</td>
+</tr>
+<tr>
+<td>4. Debriefing (Sesi 1)</td>
+<td>126–170</td>
+<td>45</td>
+<td>Mendiskusikan kekuatan dan kesalahan, mengisi lembar observasi</td>
+<td>Memandu refleksi</td>
+<td>Catatan refleksi</td>
+</tr>
+<tr>
+<td>5. Latihan intensif (Sesi 2, TM9)</td>
+<td>171–250</td>
+<td>80</td>
+<td>Berlatih mandiri dengan manekin sampai parameter kompresi
+konsisten</td>
+<td>Memantau dan memberi umpan balik</td>
+<td>Catatan latihan pada lembar kerja</td>
+</tr>
+<tr>
+<td>6. Evaluasi OSCE individu (Sesi 2)</td>
+<td>251–320</td>
+<td>70</td>
+<td>Menjalani OSCE BLS 5–7 menit per mahasiswa pada beberapa
+stasiun</td>
+<td>Menilai dengan daftar tilik OSCE</td>
+<td>Skor OSCE</td>
+</tr>
+<tr>
+<td>7. Umpan balik hasil OSCE (Sesi 2)</td>
+<td>321–340</td>
+<td>20</td>
+<td>Menerima umpan balik dan merencanakan perbaikan</td>
+<td>Menyampaikan umpan balik</td>
+<td>Catatan perbaikan</td>
+</tr>
+<tr>
+<td>8. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, dan mengunggah video serta
+laporan ke Google Classroom</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan, video, dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>340</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kegiatan 2: Simulasi Triage, Stabilisasi, Transportasi, dan
+Evakuasi Korban Bencana (170 menit)</strong></p><p class="cap"><strong>Tabel 4.9 Sintaks dan Prosedur Unjuk Kerja 5.1.3 Kegiatan
+2</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Penyajian dan pemahaman kasus</td>
+<td>1–25</td>
+<td>25</td>
+<td>Membaca kasus dan mencatat informasi penting</td>
+<td>Menyajikan kasus dan tujuan</td>
+<td>Catatan informasi kunci</td>
+</tr>
+<tr>
+<td>2. Identifikasi masalah dan analisis kasus</td>
+<td>26–55</td>
+<td>30</td>
+<td>Berdiskusi dan mengisi lembar kerja analisis</td>
+<td>Membimbing diskusi dengan pertanyaan pemantik</td>
+<td>Lembar kerja analisis</td>
+</tr>
+<tr>
+<td>3. Pengembangan solusi</td>
+<td>56–145</td>
+<td>90</td>
+<td>Menyusun lembar kerja 2 (triage)</td>
+<td>Memantau dan memberi arahan</td>
+<td>lembar kerja 2 (triage)</td>
+</tr>
+<tr>
+<td>4. Presentasi dan refleksi</td>
+<td>146–170</td>
+<td>25</td>
+<td>Mempresentasikan hasil, memberi dan menerima tanggapan</td>
+<td>Umpan balik dan penilaian rubrik</td>
+<td>Catatan umpan balik</td>
+</tr>
+<tr>
+<td>5. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, mengunggah ke Google
+Classroom: catatan registrasi triage; laporan praktikum</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="langkah-langkah-1">5. Langkah-langkah</h3><p><strong>Kegiatan 1: Simulasi dan Evaluasi Prosedur Basic Life
+Support</strong></p><ol type="1">
+<li><p>Sesi 1 (TM8): prebriefing dan demonstrasi oleh instruktur (40
+menit).</p></li>
+<li><p>Sesi 1: latihan skenario henti jantung dengan peran bergilir dan
+AED latih, sambil merekam video (85 menit).</p></li>
+<li><p>Sesi 1: debriefing dan perbaikan teknik (45 menit).</p></li>
+<li><p>Sesi 2 (TM9): latihan intensif dengan manekin (80
+menit).</p></li>
+<li><p>Sesi 2: evaluasi OSCE individu 5–7 menit per mahasiswa pada
+beberapa stasiun (70 menit).</p></li>
+<li><p>Sesi 2: umpan balik hasil OSCE (20 menit).</p></li>
+<li><p>Susun laporan dan unggah video simulasi (R4).</p></li>
+</ol><p><strong>Kegiatan 2: Simulasi Triage, Stabilisasi, Transportasi, dan
+Evakuasi Korban Bencana</strong></p><ol type="1">
+<li><p>Pembukaan: dosen menjelaskan peran PMIK dalam bencana, kasus, dan
+pembagian kelompok (10 menit).</p></li>
+<li><p>Pra-tugas: baca skenario bencana dan profil delapan korban serta
+bahan referensi (15 menit).</p></li>
+<li><p>Tugas I (bersama): analisis triage START/JumpSTART untuk delapan
+korban, tentukan kategori, warna tag, dan alasan berdasarkan napas,
+perfusi, dan status mental (30 menit).</p></li>
+<li><p>Tugas II (bersama): tentukan posisi transportasi dan prioritas
+ambulans, lalu rancang alur evakuasi zona hot, warm, dan cold (25
+menit).</p></li>
+<li><p>Tugas III-A (RMIK): dokumentasi triage dan rekam medis darurat,
+termasuk korban tanpa identitas, kodefikasi ICD-10, dan laporan MIST (35
+menit).</p></li>
+<li><p>Tugas IV-A (RMIK): sistem registrasi korban massal dan
+rekonsiliasi data (30 menit).</p></li>
+<li><p>Presentasi singkat setiap kelompok (5 menit) dan diskusi kelas
+tentang perbedaan temuan antarkasus (20 menit).</p></li>
+<li><p>Penutup: refleksi, klarifikasi miskonsepsi, dan penugasan laporan
+(5 menit).</p></li>
+</ol><h3 id="kasus-1">6. Kasus</h3><p>Kasus berikut ditugaskan kepada mahasiswa. Baca seluruh kasus dengan
+teliti, kerjakan semua tugas secara berurutan, dan kumpulkan luaran
+sesuai ketentuan. Nama, lembaga, dan data pada kasus bersifat
+<strong>fiktif</strong>.</p><p><strong>Kasus Kegiatan 1: Kasus Contoh (kunci dosen): Henti Jantung
+di Posko Pengungsian (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Pukul 10.20 di posko pengungsian, seorang bapak berusia sekitar 55
+tahun roboh saat mengantre makanan. Ia tidak merespons panggilan dan
+tidak bernapas normal (hanya terengah). Tiga relawan berada di dekatnya,
+tidak ada tenaga medis di tempat, dan satu AED latih tersedia di tenda
+logistik sekitar 30 langkah dari lokasi. Tim medis dari puskesmas
+diperkirakan tiba dalam 10 menit.</p><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Bentuk kelompok 3–4 orang dengan peran penolong, pengamat
+(observer), dan pencatat waktu; peran bergilir sehingga setiap mahasiswa
+menjadi penolong.</p></li>
+<li><p>Praktikkan BLS dewasa pada manekin mulai dari memastikan
+keamanan, memeriksa respons, meminta bantuan dan AED, memeriksa napas
+dan nadi tidak lebih dari 10 detik, kompresi dada 30 : ventilasi 2
+dengan kecepatan 100–120 per menit dan kedalaman sekitar 5 cm (tidak
+lebih dari 6 cm), hingga memasang dan memakai AED latih sesuai
+instruksi.</p></li>
+<li><p>Pengamat mengisi daftar tilik (Lampiran 4) dan pencatat waktu
+mengukur jeda kompresi.</p></li>
+<li><p>Setelah simulasi, bahas kekuatan dan kesalahan pada tahap
+debriefing, lalu ulangi bagian yang salah.</p></li>
+<li><p>Satu siklus kompresi dan ventilasi setiap penolong direkam
+sebagai bukti.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 1 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Video simulasi BLS dan lembar observasi.</p></li>
+<li><p>Lembar Kerja Praktikum 1 yang terisi.</p></li>
+<li><p>Laporan praktikum dan logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Kasus Kegiatan 2: Kasus Contoh (kunci dosen): Longsor di
+Dusun Banyu Alit: Triage Sepuluh Korban (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Pukul 15.30 terjadi longsor di Dusun Banyu Alit setelah hujan deras.
+Sepuluh korban dievakuasi ke lapangan dusun yang dijadikan area triage.
+Puskesmas terdekat berjarak sekitar 45 menit; tersedia satu ambulans,
+dua tandu, dan tim kecil dengan satu perekam medis yang bertugas
+mencatat. Sebagai triage officer, setiap kelompok memilah korban dengan
+metode START dan menentukan urutan stabilisasi, transportasi, dan
+evakuasi.</p><p class="cap"><strong>Tabel 4.10 Data Kasus 5.1.3 Kegiatan 2</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Korban</th>
+<th>Kondisi saat diperiksa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Berjalan, luka lecet</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Tidak berjalan, napas 24, CRT 1 detik, patuh perintah, patah tulang
+tungkai</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Tidak berjalan, napas 36</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Tidak bernapas dan tetap tidak bernapas setelah jalan napas
+dibuka</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tidak berjalan, napas 20, CRT 3 detik</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Tidak berjalan, napas 18, CRT 1,5 detik, bingung dan tidak mengikuti
+perintah</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Berjalan, luka sobek kecil di lengan</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Tidak bernapas, lalu bernapas 22 per menit setelah jalan napas
+dibuka, CRT 2 detik, patuh perintah</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Tidak berjalan, napas 28, CRT 1 detik, patuh perintah, luka bakar
+tangan</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Tidak berjalan, napas 16, nadi radialis tidak teraba</td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Tentukan kategori triage setiap korban (merah, kuning, hijau,
+atau hitam) dan tulis alasannya menurut alur START.</p></li>
+<li><p>Beri nomor rekam medis sementara pada setiap korban dan catat
+waktu pemeriksaan.</p></li>
+<li><p>Tentukan urutan stabilisasi, transportasi, dan evakuasi dengan
+satu ambulans dan dua tandu; jelaskan alasan urutannya.</p></li>
+<li><p>Pilih satu korban dan lakukan re-triage setelah 15 menit bila
+kondisinya berubah (misalnya korban 5).</p></li>
+<li><p>Tuliskan format serah terima ke tim medis dengan MIST (Mechanism,
+Injury, Signs, Treatment).</p></li>
+<li><p>Isi Lembar Kerja Praktikum 2 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Lembar Kerja Praktikum 2 (daftar triage sepuluh korban).</p></li>
+<li><p>Formulir registrasi dan pencatatan triage.</p></li>
+<li><p>Laporan praktikum dan logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Kasus Kelompok 1: Banjir Bandang Lembah Watuapi (Kabupaten
+Flores Tengah, NTT)</strong></p><p>Kejadian 3 April 2025 pukul 02.14 WITA. Siklon Tropis Badai Gading
+memicu banjir bandang dengan debit sekitar 1.840 m³/detik. Warga sedang
+tidur saat kejadian. RSUD terendam lumpur sehingga semua rujukan ke RS
+Ruteng (94 km). Tim RMIK bertugas di Posko Triage Cold Zone pada T+2 jam
+dengan 3 ambulans. Listrik padam dan semua dokumentasi dilakukan manual.
+Bahaya khusus: hipotermia (suhu malam 18°C), leptospirosis, crush
+syndrome, dan near-drowning.</p><p>Delapan korban tiba di posko triage. Nama pada kasus bersifat
+fiktif.</p><p class="cap"><strong>Tabel 4.11 Data Delapan Korban Kasus Kelompok 1</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>ID korban</th>
+<th>Temuan klinis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-01 — Yohanes, ♂ 42 th</td>
+<td>Ditemukan mengambang, tidak sadar. Napas sangat lambat ~8x/mnt
+setelah buka jalan napas. Tidak merespons. Kulit dingin, CRT &gt;4 dtk.
+Bibir kebiruan.</td>
+</tr>
+<tr>
+<td>K-02 — Anak perempuan, ♀ ~7 th</td>
+<td>Berlari sendiri ke posko, menangis. Luka lecet dahi dan memar lengan
+kiri. Napas normal, sadar, sangat ketakutan.</td>
+</tr>
+<tr>
+<td>K-03 — Margareta, ♀ 34 th</td>
+<td>Terjebak 3 jam, baru dievakuasi. Sadar. Nyeri hebat paha kanan,
+deformitas femur, krepitasi. CRT 3 dtk, TD 90/60, Nadi 118x/mnt.</td>
+</tr>
+<tr>
+<td>K-04 — Blasius, ♂ 67 th</td>
+<td>Sempat tidak sadar setelah tertimpa kayu. Sekarang bingung, GCS
+E3V3M4. Napas 22x/mnt, luka kepala berdarah aktif.</td>
+</tr>
+<tr>
+<td>K-05 — Ibu hamil, ♀ ~8 bulan</td>
+<td>Sadar, menggigil, kenceng-kenceng 1 jam. Napas 16x/mnt, Nadi
+96x/mnt, CRT normal. Perdarahan per vaginam ringan.</td>
+</tr>
+<tr>
+<td>K-06 — Silvester, ♂ 28 th</td>
+<td>Berjalan sendiri ke posko, pincang. Luka robek 8 cm di betis kiri,
+berdarah tidak masif. Nyeri lutut kanan. Sadar penuh.</td>
+</tr>
+<tr>
+<td>K-07 — Korban tidak dikenal, ♂ dewasa</td>
+<td>Tidak ada napas setelah buka jalan napas. Tidak ada nadi. Rigor
+mortis parsial. Tidak ada identitas.</td>
+</tr>
+<tr>
+<td>K-08 — Rosalinda, ♀ 19 th</td>
+<td>Sadar, sesak napas berat. Napas 32x/mnt, Nadi 124x/mnt, CRT 3 dtk.
+Riwayat asma, tidak bawa inhaler. Terpapar air banjir berlumpur.</td>
+</tr>
+</tbody>
+</table></div><p><strong>Kasus Kelompok 2: Erupsi Gunung Ranakah VEI 4 (Kabupaten
+Manggarai Timur, NTT)</strong></p><p>Kejadian 22 Agustus 2025 pukul 02.14 WITA. Erupsi VEI 4, awan panas
+(300–600°C) meluncur 11 km ke selatan, abu 12–18 cm menyelimuti kota
+Borong, semua bandara tutup sehingga akses hanya lewat laut 8–18 jam.
+Tim RMIK bertugas di Posko Triage Pelabuhan Borong (Cold Zone, T+4 jam).
+RSUD terancam lahar, petugas wajib memakai masker N95, dan sistem
+digital terganggu abu. Bahaya khusus: luka bakar awan panas, inhalasi
+abu dan SO₂, trauma jatuh, hipotermia.</p><p>Delapan korban tiba di posko triage. Nama pada kasus bersifat
+fiktif.</p><p class="cap"><strong>Tabel 4.12 Data Delapan Korban Kasus Kelompok 2</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>ID korban</th>
+<th>Temuan klinis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-01 — Kornelius, ♂ 38 th</td>
+<td>Tidak sadar, ditemukan 400m dari jalur awan panas. Luka bakar full
+thickness punggung + lengan atas bilateral (~35% TBSA). Napas agonal
+6x/mnt setelah jaw thrust. Nadi karotis sangat lemah.</td>
+</tr>
+<tr>
+<td>K-02 — Wisatawan WNA, ♀ ~25 th</td>
+<td>Sadar, berbicara Prancis. Luka bakar superfisial lengan bawah +
+wajah (~12% TBSA). Napas 28x/mnt, stridor, suara serak. Bulu hidung dan
+alis hangus.</td>
+</tr>
+<tr>
+<td>K-03 — Anak laki-laki, ♂ ~9 th</td>
+<td>Berlari sendiri ke pos, menangis. Batuk keras, mata merah, iritasi
+abu. Napas 24x/mnt sedikit sesak. Sadar penuh. Tidak ada luka
+bakar.</td>
+</tr>
+<tr>
+<td>K-04 — Florentina, ♀ 55 th</td>
+<td>Tidak sadar (GCS E1V1M2). Luka bakar partial thickness wajah, leher,
+dada depan (~20% TBSA). Napas 10x/mnt, stridor keras. Nadi 140x/mnt, CRT
+&gt;4 dtk.</td>
+</tr>
+<tr>
+<td>K-05 — Petrus, ♂ 45 th</td>
+<td>Berjalan ke pos minta bantuan. Batuk terus, dahak hitam, mata sangat
+merah. Suara parau. Napas 18x/mnt, Nadi 96x/mnt. Tidak ada luka bakar.
+Terpapar abu 30 menit.</td>
+</tr>
+<tr>
+<td>K-06 — Yuliana, ♀ 30 th</td>
+<td>Jatuh berlari evakuasi di kegelapan. Fraktur terbuka tibia kiri.
+Sadar, nyeri hebat. Perdarahan sedang. Napas 20x/mnt, CRT normal, Nadi
+102x/mnt. Tidak ada luka bakar.</td>
+</tr>
+<tr>
+<td>K-07 — Warga tidak dikenal, ♂ dewasa tua</td>
+<td>Terlentang di jalan desa. Tidak bernapas, tidak ada nadi. Wajah dan
+leher menghitam. Tidak ada respons. Tanda kematian. Tidak ada
+identitas.</td>
+</tr>
+<tr>
+<td>K-08 — Hendrikus, ♂ 72 th</td>
+<td>Duduk sesak napas berat di perahu evakuasi. Napas 36x/mnt, CRT 3
+dtk, Nadi 130x/mnt. Riwayat PPOK. Sedikit bingung. Tidak ada luka bakar
+— paparan abu dan SO₂ lama.</td>
+</tr>
+</tbody>
+</table></div><p><strong>Kasus Kelompok 3: Gempa M 7,3 dan Peringatan Tsunami (Kota
+Padang Selatan, Sumatera Barat)</strong></p><p>Kejadian 14 Februari 2025 pukul 10.17 WIB pada jam sekolah. Gempa M
+7,3 dan peringatan tsunami aktif 47 menit memicu evakuasi panik 320.000
+jiwa. Korban terbanyak akibat desak-desakan dan kecelakaan lalu lintas
+di jalur evakuasi. Tim RMIK bertugas di Pos Triage Lapangan SMA Bukit
+Tinggi (Cold Zone, T+90 menit). RSUD sedang kembali beroperasi dan SIMRS
+masih offline. Bahaya khusus: crush injury, trauma desak-desakan, cedera
+anak, dan kecurigaan cedera spinal.</p><p>Delapan korban tiba di posko triage. Nama pada kasus bersifat
+fiktif.</p><p class="cap"><strong>Tabel 4.13 Data Delapan Korban Kasus Kelompok 3</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>ID korban</th>
+<th>Temuan klinis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-01 — Siswa SD, ♂ ~10 th</td>
+<td>Tertimpa tembok kelas. Tidak sadar. Napas 8x/mnt, tidak teratur.
+Kepala berdarah masif. Pupil kanan melebar. Tidak merespons nyeri.</td>
+</tr>
+<tr>
+<td>K-02 — Dewi, ♀ 32 th (hamil 7 bulan)</td>
+<td>Jatuh dan terinjak dalam kerumunan evakuasi. Sadar, nyeri perut
+bawah dan panggul. Napas 20x/mnt, CRT normal, Nadi 108x/mnt. Perdarahan
+per vaginam.</td>
+</tr>
+<tr>
+<td>K-03 — Hendro, ♂ 48 th</td>
+<td>Kaki kiri terjepit beton runtuh selama 1,5 jam. Sadar, nyeri 9/10.
+Fraktur femur kiri terbuka, perdarahan banyak. TD 80/50, Nadi 134x/mnt,
+CRT &gt;3 dtk.</td>
+</tr>
+<tr>
+<td>K-04 — Remaja, ♀ 16 th</td>
+<td>Terjatuh dan terinjak di jalur evakuasi. Berjalan pincang ke pos.
+Memar punggung dan pinggang. Nyeri spinal lumbal. Sadar. Mati rasa di
+kaki kanan sejak 20 menit lalu.</td>
+</tr>
+<tr>
+<td>K-05 — Andi, ♂ 57 th</td>
+<td>Kecelakaan motor saat evakuasi. GCS E2V3M4. Luka kepala, darah dari
+telinga kiri. Napas 24x/mnt, Nadi 56x/mnt (bradikardi), TD 170/50.</td>
+</tr>
+<tr>
+<td>K-06 — Siti, ♀ 35 th</td>
+<td>Berlari ke pos, menangis. Luka lecet lutut dan telapak tangan.
+Hysteria ringan. Napas 18x/mnt, tidak ada cedera berat. Meminta info
+suaminya yang tidak ditemukan.</td>
+</tr>
+<tr>
+<td>K-07 — Korban tidak dikenal, ♂ dewasa</td>
+<td>Dari reruntuhan gedung kantor. Tidak bernapas, tidak ada nadi.
+Kepala hancur tertimpa kolom beton. Tanda kematian.</td>
+</tr>
+<tr>
+<td>K-08 — Rudi, ♂ 22 th</td>
+<td>Terserempet kendaraan di jalur evakuasi. Sadar. Fraktur terbuka
+radius-ulna kanan, berdarah sedang. Nyeri leher (tidak pakai helm).
+Napas normal, Nadi 88x/mnt, CRT normal.</td>
+</tr>
+</tbody>
+</table></div><p><strong>Kasus Kelompok 4: Tsunami Teluk Bayangkara (Kabupaten Bahari
+Selatan, Sulawesi Tengah)</strong></p><p>Kejadian 14 Maret 2025 pukul 08.23 WIB. Gempa M 7,6 dan tsunami 6–9 m
+menerjang empat kecamatan. RSUD Bahari Selatan terendam 1,2 m, 4.200
+warga terisolir di Pulau Kalangan, rujukan ke RSUP Sulawesi Tengah (280
+km). Tim RMIK bertugas di Posko Triage Kantor Bupati (Cold Zone, T+3
+jam). Data BPJS offline. Bahaya khusus: near-drowning, hipotermia,
+trauma benda tumpul, cedera spinal, dan infeksi luka air laut.</p><p>Delapan korban tiba di posko triage. Nama pada kasus bersifat
+fiktif.</p><p class="cap"><strong>Tabel 4.14 Data Delapan Korban Kasus Kelompok 4</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>ID korban</th>
+<th>Temuan klinis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-01 — Bayi, ♀ ~10 bulan</td>
+<td>Ditemukan dalam perahu terbalik, menangis lemah. Napas 48x/mnt,
+bibir kebiruan. Nadi brachialis lemah, CRT &gt;3 dtk. Suhu kulit sangat
+dingin.</td>
+</tr>
+<tr>
+<td>K-02 — Surya, ♂ 40 th</td>
+<td>Terseret gelombang 200 m, tidak sadar saat ditemukan. Setelah jaw
+thrust: napas 10x/mnt. Banyak air keluar saat dimiringkan. Nadi karotis
+teraba, CRT 3,5 dtk. Merintih saat nyeri.</td>
+</tr>
+<tr>
+<td>K-03 — Nur, ♀ 25 th</td>
+<td>Berjalan ke posko, basah, menggigil. Luka sobek 6 cm di paha kiri,
+sudah dikompres. Napas 20x/mnt, sadar, CRT normal. Nyeri dada kiri
+setelah terbentur puing.</td>
+</tr>
+<tr>
+<td>K-04 — Wahyu, ♂ 55 th</td>
+<td>Tidak bernapas, tidak ada nadi. Ditemukan telungkup di reruntuhan.
+Maserasi kulit, sianosis merata. Tanda kematian definitif.</td>
+</tr>
+<tr>
+<td>K-05 — Siti, ♀ 45 th</td>
+<td>Dibawa tandu. Sadar. Tidak bisa merasakan dan tidak bisa
+menggerakkan kedua kaki sejak terseret gelombang. Napas 18x/mnt, CRT
+normal, Nadi 92x/mnt. Riwayat benturan punggung keras.</td>
+</tr>
+<tr>
+<td>K-06 — Andi, ♂ 17 th</td>
+<td>Berpegangan di pohon, dievakuasi. Sadar, sangat ketakutan. Batuk
+banyak air laut. Napas 26x/mnt. Memar dada kiri. Nyeri saat napas dalam.
+CRT 2 dtk.</td>
+</tr>
+<tr>
+<td>K-07 — Halimah, ♀ 60 th</td>
+<td>Berlari mandiri ke pos, pincang. Luka lecet ringan, menggigil.
+Fraktur pergelangan tangan kiri. Napas normal, sadar penuh. Meminta
+pertolongan mencari cucunya.</td>
+</tr>
+<tr>
+<td>K-08 — Korban tidak dikenal, ♂ remaja</td>
+<td>Tersangkut puing kapal. Tidak bernapas awalnya. Setelah jaw thrust:
+napas 8x/mnt. Nadi lemah, CRT &gt;3 dtk. Tidak merespons perintah. Luka
+kepala berdarah masif.</td>
+</tr>
+</tbody>
+</table></div><p><strong>Kasus Kelompok 5: Erupsi Gunung Api Sindara (Kabupaten
+Tegalrejo, Jawa Tengah)</strong></p><p>Kejadian 22 September 2025 pukul 13.47 WIB. Erupsi freatik-magmatik
+dengan kolom abu 4.200 m. RSUD Tegalrejo tidak memiliki unit luka bakar,
+sekitar 2.100 warga menolak evakuasi dari KRB III, dan erupsi susulan 4
+hari kemudian memperluas dampak. Tim RMIK bertugas di Posko Triage
+Puskesmas Rawat Inap Tegalrejo (Cold Zone, T+3 jam). SIMRS puskesmas
+aktif, SIMRS RSUD lambat, rujukan ke RS Sardjito Yogyakarta (90 km).
+Bahaya khusus: luka bakar, inhalasi abu dan SO₂, trauma atap roboh,
+crush syndrome.</p><p>Delapan korban tiba di posko triage. Nama pada kasus bersifat
+fiktif.</p><p class="cap"><strong>Tabel 4.15 Data Delapan Korban Kasus Kelompok 5</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>ID korban</th>
+<th>Temuan klinis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-01 — Mbah Sariyo, ♂ 78 th</td>
+<td>Menolak evakuasi, rumah roboh terkena abu. Tidak sadar. Napas
+10x/mnt sangat dalam. Nadi 58x/mnt. Tidak merespons. Tidak ada luka
+bakar, tetapi dada tertimpa atap (diduga fraktur iga multipel).</td>
+</tr>
+<tr>
+<td>K-02 — Slamet, ♂ 34 th</td>
+<td>Terkena semburan material panas saat ambil ternak. Luka bakar
+partial thickness lengan kanan + dada depan (~18% TBSA). Sadar,
+kesakitan. Napas 24x/mnt, CRT 2 dtk, Nadi 108x/mnt. Tidak ada
+stridor.</td>
+</tr>
+<tr>
+<td>K-03 — Anak perempuan, ♀ 6 th</td>
+<td>Dibawa ibu, menangis keras. Batuk parah, mata merah, ingus
+abu-abuan. Napas 32x/mnt, menggunakan otot bantu napas. Berjalan
+sendiri. Tidak ada luka bakar. Terpapar abu 45 menit.</td>
+</tr>
+<tr>
+<td>K-04 — Sulastri, ♀ 42 th</td>
+<td>Luka bakar full thickness kedua tangan + wajah (~25% TBSA). Menjerit
+kesakitan, sangat agitasi. Napas 30x/mnt, sedikit stridor. Nadi
+134x/mnt, CRT &gt;3 dtk. Bulu hidung dan alis hangus total.</td>
+</tr>
+<tr>
+<td>K-05 — Triyono, ♂ 50 th</td>
+<td>Berjalan ke posko. Batuk terus, dahak hitam. Mata pedih, perih.
+Napas 16x/mnt, Nadi 84x/mnt, CRT normal. Riwayat hipertensi, tidak bawa
+obat. Tidak ada luka bakar.</td>
+</tr>
+<tr>
+<td>K-06 — Suroso, ♂ 29 th</td>
+<td>Sepeda motor tergelincir di abu. Fraktur tibia kiri tertutup. Sadar,
+nyeri sedang. Napas 18x/mnt, Nadi 90x/mnt, CRT normal. Tidak ada luka
+bakar — kecelakaan murni jalan licin.</td>
+</tr>
+<tr>
+<td>K-07 — Warga tidak dikenal, ♂ tua</td>
+<td>Terlentang di jalur evakuasi. Tidak bernapas. Tidak ada nadi. Pupil
+midriasis bilateral. Tidak ada respons. Tanda kematian definitif.</td>
+</tr>
+<tr>
+<td>K-08 — Lastri, ♀ 38 th</td>
+<td>Terkena awan panas parsial di tepi KRB I. Luka bakar full thickness
+wajah + leher (~15% TBSA). GCS 6, tidak sadar. Tidak ada napas setelah
+jaw thrust. Bulu hidung hangus. Tidak ada nadi perifer.</td>
+</tr>
+</tbody>
+</table></div><h3 id="pelaksanaan-1">7. Pelaksanaan</h3><p>Pelaksanaan dilakukan secara luring di ruang kelas atau laboratorium
+sesuai kegiatan (ruang keterampilan untuk BLS dan triage; laboratorium
+komputer dengan koneksi internet untuk kegiatan RMIK dan HCC), diisi
+dosen pengampu sesuai jadwal program studi; tahap laporan dan logbook
+(R4) dikerjakan melalui Google Classroom. Kasus yang dikerjakan setiap
+kelompok ditetapkan dosen pengampu. Gunakan data kasus sebagai bahan
+berpikir dan jangan menyalin pekerjaan kelompok lain.</p><h3 id="rangkuman-1">8. Rangkuman</h3><ol type="1">
+<li><p><strong>Simulasi dan Evaluasi Prosedur Basic Life
+Support:</strong> Kunci BLS: mulai cepat, kompresi berkualitas, jeda
+minimal, AED sedini mungkin.</p></li>
+<li><p><strong>Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi
+Korban Bencana:</strong> Triage menolong sebanyak mungkin korban; PMIK
+menjaga agar setiap korban tercatat dan dapat dilacak.</p></li>
+</ol></div></section><hr class="kbsep"><section id="penilaian"><div class="wrap"><h2>Evaluasi dan Penilaian</h2><p>Setiap kegiatan dinilai dengan rubrik analitik berskala 1–4 (1 =
+kurang, 2 = cukup, 3 = baik, 4 = sangat baik). <strong>Nilai kegiatan =
+Σ [(skor ÷ 4) × bobot]</strong> pada skala 100. Bobot praktikum terhadap
+nilai akhir mengikuti RPS MK PKKB. Mahasiswa dinyatakan
+<strong>kompeten</strong> bila nilai ≥ 70 dan <strong>tidak
+kompeten</strong> bila nilai &lt; 70.</p><p class="cap"><strong>Tabel 5.5 Rubrik 5.1.3 Kegiatan 1: Simulasi dan Evaluasi
+Prosedur Basic Life Support</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Keamanan dan respons</td>
+<td>1</td>
+<td>Memastikan aman dan menilai respons dengan benar</td>
+</tr>
+<tr>
+<td>Aktivasi bantuan dan AED</td>
+<td>1</td>
+<td>Menunjuk orang dan meminta AED dengan jelas</td>
+</tr>
+<tr>
+<td>Kompresi dada (posisi, kecepatan, kedalaman, recoil)</td>
+<td>4</td>
+<td>Seluruh parameter tepat dan konsisten</td>
+</tr>
+<tr>
+<td>Ventilasi dan rasio 30:2</td>
+<td>2</td>
+<td>Jalan napas terbuka, ventilasi efektif, rasio benar</td>
+</tr>
+<tr>
+<td>Penggunaan AED dan minimal jeda</td>
+<td>2</td>
+<td>Pemasangan dan instruksi tepat, jeda singkat</td>
+</tr>
+<tr>
+<td>Komunikasi, kerja sama, dan serah terima</td>
+<td>2</td>
+<td>Jelas dan profesional</td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel 5.6 Rubrik 5.1.3 Kegiatan 2: Simulasi Triage,
+Stabilisasi, Transportasi, dan Evakuasi Korban Bencana</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ketepatan kategori triage</td>
+<td>4</td>
+<td>Seluruh kartu terkategorisasi benar dengan alasan</td>
+</tr>
+<tr>
+<td>Registrasi dan pencatatan</td>
+<td>3</td>
+<td>Nomor RM, waktu, kategori, tujuan lengkap</td>
+</tr>
+<tr>
+<td>Urutan stabilisasi dan evakuasi</td>
+<td>2</td>
+<td>Prioritas logis dan aman</td>
+</tr>
+<tr>
+<td>Refleksi etika</td>
+<td>1</td>
+<td>Dilema dibahas dengan prinsip yang jelas</td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Umpan balik</summary><p>Umpan balik diberikan kepada mahasiswa terkait:</p><ol type="1">
+<li><p>Keterlibatan dan kolaborasi dalam kelompok</p></li>
+<li><p>Ketepatan prosedur unjuk kerja dan pengelolaan waktu</p></li>
+<li><p>Kualitas analisis dan solusi pada lembar kerja</p></li>
+<li><p>Presentasi, laporan, dan refleksi</p></li>
+</ol><p>Dosen memberi umpan balik tertulis pada Google Classroom dalam waktu
+yang disepakati dan debriefing singkat pada akhir setiap kegiatan.
+Mahasiswa yang belum kompeten memperbaiki aspek dengan skor 1 dan
+berkonsultasi kembali; perbaikan laporan dapat dilakukan satu kali
+setelah umpan balik (sesuai kebijakan dosen).</p></details><details class="acc"><summary>Daftar tilik (Lampiran 4)</summary><p>Gunakan daftar ini saat telaah antarkelompok dan sebelum mengunggah
+setiap kegiatan.</p><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 1 (5.1.3)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Keamanan dan respons: Memastikan aman dan menilai respons dengan
+benar</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Aktivasi bantuan dan AED: Menunjuk orang dan meminta AED dengan
+jelas</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kompresi dada (posisi, kecepatan, kedalaman, recoil): Seluruh
+parameter tepat dan konsisten</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ventilasi dan rasio 30:2: Jalan napas terbuka, ventilasi efektif,
+rasio benar</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Penggunaan AED dan minimal jeda: Pemasangan dan instruksi tepat,
+jeda singkat</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Komunikasi, kerja sama, dan serah terima: Jelas dan profesional</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 2 (5.1.3)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ketepatan kategori triage: Seluruh kartu terkategorisasi benar
+dengan alasan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Registrasi dan pencatatan: Nomor RM, waktu, kategori, tujuan
+lengkap</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Urutan stabilisasi dan evakuasi: Prioritas logis dan aman</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Refleksi etika: Dilema dibahas dengan prinsip yang jelas</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details><details class="acc"><summary>Lembar skor penilaian (Lampiran 5)</summary><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 1 (5.1.3)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Keamanan dan respons</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Aktivasi bantuan dan AED</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kompresi dada (posisi, kecepatan, kedalaman, recoil)</td>
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ventilasi dan rasio 30:2</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Penggunaan AED dan minimal jeda</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Komunikasi, kerja sama, dan serah terima</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 2 (5.1.3)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ketepatan kategori triage</td>
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Registrasi dan pencatatan</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Urutan stabilisasi dan evakuasi</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Refleksi etika</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p></details><details class="acc"><summary>Petunjuk penilaian dan refleksi (Lampiran 6)</summary><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Skor</th>
+<th>Makna</th>
+<th>Contoh pada praktikum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>Sangat baik</td>
+<td>Lengkap, tepat, sistematis, dan dapat dijelaskan alasannya</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Baik</td>
+<td>Tepat dengan sedikit kekurangan minor</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cukup</td>
+<td>Sebagian tepat, ada kekeliruan atau bagian terlewat</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Kurang</td>
+<td>Banyak kekeliruan atau tidak dikerjakan</td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Rentang nilai</th>
+<th>Predikat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>85–100</td>
+<td>A (sangat baik)</td>
+</tr>
+<tr>
+<td>75–84</td>
+<td>B (baik)</td>
+</tr>
+<tr>
+<td>65–74</td>
+<td>C (cukup)</td>
+</tr>
+<tr>
+<td>&lt; 65</td>
+<td>Perlu perbaikan</td>
+</tr>
+</tbody>
+</table></div><p>Catatan: konversi di atas contoh; gunakan skala penilaian resmi
+institusi bila berbeda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek yang diamati</th>
+<th>Catatan observer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kerja sama dan pembagian peran</td>
+<td></td>
+</tr>
+<tr>
+<td>Komunikasi dalam kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>Ketepatan prosedur</td>
+<td></td>
+</tr>
+<tr>
+<td>Pengelolaan waktu</td>
+<td></td>
+</tr>
+<tr>
+<td>Sikap profesional dan etika</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi mahasiswa (individu)</th>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apa yang paling saya pelajari?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa kesulitan utama saya dan bagaimana mengatasinya?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa yang akan saya lakukan berbeda?</td>
+<td></td>
+</tr>
+<tr>
+<td>Bagaimana peran PMIK pada kegiatan ini?</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="lk"><div class="wrap lk"><h2>Lembar Kerja dan Logbook</h2><h3 id="tes-tugas-lembar-kerja-1">9. Tes (Tugas) / Lembar Kerja</h3><p><strong>Tugas 1: Simulasi dan Evaluasi Prosedur Basic Life
+Support</strong></p><p><strong>Petunjuk:</strong> Isi catatan latihan setiap peran:
+parameter kompresi yang dicapai, kesalahan, dan perbaikan. Isian
+dikerjakan pada Lembar Kerja Praktikum 5.1.3 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Peran / giliran; Kecepatan (per
+menit); Kedalaman (cm); Kesalahan; Perbaikan.</p><p><strong>Tugas 2: Simulasi Triage, Stabilisasi, Transportasi, dan
+Evakuasi Korban Bencana</strong></p><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok. Praktikum
+ini tidak melatih prosedur klinis (tidak memasang tourniquet dan tidak
+melakukan CPR). Semua tugas berupa analisis dan keputusan berdasarkan
+kasus tertulis sesuai peran PMIK. Isian dikerjakan pada Lembar Kerja
+Praktikum 5.1.3 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Kasus Kelompok; Tugas I
+Analisis Triage Awal (Bersama); Rekapitulasi Triage; I.b Penggunaan
+JumpSTART; I.c Dilema Klasifikasi; Tugas II.a Posisi Transportasi dan
+Teknik Pemindahan (Bersama); II.b Urutan Pemberangkatan; II.c Rencana
+Evakuasi Zona Hot, Warm, dan Cold; Tugas III-A.1 Desain Komponen Triage
+Tag (RMIK); Tugas III-A.2 Rekam Medis Darurat Korban Teridentifikasi
+(RMIK); Tugas III-A.3 Korban Tanpa Identitas (RMIK); Tugas III-A.4
+Kodefikasi ICD-10 Cedera Bencana (RMIK); Tugas III-A.5 Laporan MIST
+untuk Rujukan (RMIK); Tugas IV-A.1 Formulir Registrasi Korban Massal
+(RMIK); Tugas IV-A.2 Pengelolaan Data Saat SIMRS Offline (RMIK); Tugas
+IV-A.3 Rekam Medis Korban Meninggal (RMIK); Tugas IV-A.4 Rekonsiliasi
+Data Pascabencana (RMIK).</p><h3>Lembar Kerja Praktikum (Lampiran 3)</h3><h3 id="lembar-kerja-praktikum-5.1.3---1">LEMBAR KERJA PRAKTIKUM 5.1.3 -
+1</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Simulasi dan Evaluasi Prosedur Basic Life Support</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Prosedur BLS dilakukan runtut dan tepat pada manekin dengan skor
+OSCE sesuai standar.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Isi catatan latihan setiap peran:
+parameter kompresi yang dicapai, kesalahan, dan perbaikan.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Peran / giliran</th>
+<th>Kecepatan (per menit)</th>
+<th>Kedalaman (cm)</th>
+<th>Kesalahan</th>
+<th>Perbaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="lembar-kerja-praktikum-5.1.3---2">LEMBAR KERJA PRAKTIKUM 5.1.3 -
+2</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi Korban
+Bencana</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Kategori triage tepat, registrasi dan pencatatan korban lengkap,
+serta urutan evakuasi masuk akal.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Kerjakan pada kasus kelompok. Praktikum
+ini tidak melatih prosedur klinis (tidak memasang tourniquet dan tidak
+melakukan CPR). Semua tugas berupa analisis dan keputusan berdasarkan
+kasus tertulis sesuai peran PMIK.</p><p><strong>Kasus Kelompok</strong></p><p>Tulis nomor kasus kelompok dan ringkasan skenario.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Nomor dan ringkasan kasus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas I Analisis Triage Awal (Bersama)</strong></p><p>Algoritma START: berjalan mandiri berarti hijau. Bila tidak berjalan,
+nilai napas (tidak bernapas setelah jalan napas dibuka berarti hitam;
+napas muncul setelah dibuka, atau napas &gt; 30 atau &lt; 10 per menit
+berarti merah), perfusi (CRT &gt; 2 detik atau nadi radialis tidak
+teraba berarti merah), dan status mental (tidak mengikuti perintah
+berarti merah). Selain itu kuning. Anak ≤ 8 tahun atau ≤ 25 kg memakai
+JumpSTART (napas normal 15–45 per menit).</p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>ID korban</th>
+<th>Jalan mandiri?</th>
+<th>R (napas/menit)</th>
+<th>P (CRT/nadi)</th>
+<th>M (ikuti perintah?)</th>
+<th>Kategori START</th>
+<th>Tag warna</th>
+<th>Alasan (basis RPM)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-01</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-02</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-03</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-04</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-05</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-06</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-07</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-08</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Rekapitulasi Triage</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Merah</th>
+<th>Kuning</th>
+<th>Hijau</th>
+<th>Hitam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>... korban</td>
+<td>... korban</td>
+<td>... korban</td>
+<td>... korban</td>
+</tr>
+</tbody>
+</table></div><p><strong>I.b Penggunaan JumpSTART</strong></p><p>Identifikasi korban yang memakai JumpSTART dan jelaskan perbedaan
+penilaian dibandingkan START biasa.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>I.c Dilema Klasifikasi</strong></p><p>Adakah korban yang sulit diklasifikasikan? Jelaskan dilema klinis dan
+keputusan akhir beserta alasannya.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas II.a Posisi Transportasi dan Teknik Pemindahan
+(Bersama)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>ID korban</th>
+<th>Kategori triage</th>
+<th>Posisi transportasi</th>
+<th>Teknik/alat pindah</th>
+<th>Alasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K-01</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-02</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-03</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-04</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-05</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-06</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-07</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>K-08</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>II.b Urutan Pemberangkatan</strong></p><p>Dengan jumlah ambulans terbatas sesuai konteks kasus, tuliskan urutan
+korban yang diberangkatkan pertama beserta fasilitas tujuan.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>II.c Rencana Evakuasi Zona Hot, Warm, dan Cold</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Zona</th>
+<th>Batas/lokasi pada kasus ini</th>
+<th>Personel yang diizinkan</th>
+<th>Prosedur khusus bencana ini</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hot zone</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Warm zone</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cold zone</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas III-A.1 Desain Komponen Triage Tag (RMIK)</strong></p><p>Rancang komponen data wajib pada triage tag darurat yang sesuai
+kondisi bencana kasus Anda (minimal 10 komponen).</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Komponen data (wajib ada di triage tag)</th>
+<th>Alasan dan fungsi data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas III-A.2 Rekam Medis Darurat Korban Teridentifikasi
+(RMIK)</strong></p><p>Pilih dua korban kategori merah. Isi data esensial yang dapat
+dikumpulkan pada lima menit pertama. Format nomor: RMD-[tanggal]-[nomor
+urut].</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Data</th>
+<th>Korban prioritas 1</th>
+<th>Korban prioritas 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nomor rekam medis darurat</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>ID korban/nama (jika diketahui)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tanggal dan jam masuk posko</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Mekanisme cedera/penyebab</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Keluhan utama</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tanda vital saat tiba (RR, nadi, CRT, AVPU)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Temuan utama dari triage</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tindakan yang diberikan di lapangan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Kategori triage</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tujuan rujukan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Petugas yang mencatat</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas III-A.3 Korban Tanpa Identitas (RMIK)</strong></p><p>Jelaskan: (a) cara memberi nomor rekam medis sementara; (b) data yang
+dapat dikumpulkan tanpa identitas resmi; (c) prosedur bila identitas
+ditemukan kemudian; dan (d) risiko bila nomor sementara tidak
+dihubungkan dengan identitas asli.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas III-A.4 Kodefikasi ICD-10 Cedera Bencana
+(RMIK)</strong></p><p>Pilih minimal lima korban. Tuliskan kode utama dan kode penyebab luar
+(X34–X39 untuk bencana alam).</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>ID korban</th>
+<th>Diagnosis/kondisi utama</th>
+<th>Kode ICD-10 utama</th>
+<th>Kode tambahan/penyebab luar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas III-A.5 Laporan MIST untuk Rujukan (RMIK)</strong></p><p>Pilih satu korban merah dengan prioritas tertinggi. Tulis laporan
+MIST yang akan disampaikan ke IGD tujuan: M (mekanisme cedera), I
+(cedera yang ditemukan), S (tanda vital: TD, nadi, RR, SpO₂, GCS), T
+(tindakan yang sudah diberikan), dan ETA.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Laporan MIST</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas IV-A.1 Formulir Registrasi Korban Massal
+(RMIK)</strong></p><p>Rancang formulir sederhana untuk kader atau relawan non-nakes.
+Formulir harus bisa diisi dalam 2 menit per korban (minimal 12
+kolom).</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Nama kolom pada formulir</th>
+<th>Catatan teknis (cara mengisi, format,
+wajib/opsional)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas IV-A.2 Pengelolaan Data Saat SIMRS Offline
+(RMIK)</strong></p><p>Jelaskan: (a) metode pencatatan manual yang disiapkan sebelum
+bencana; (b) cara memastikan tidak ada duplikasi saat data manual
+diinput ke SIMRS setelah online; dan (c) risiko bila proses ini tidak
+dilakukan dengan benar.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas IV-A.3 Rekam Medis Korban Meninggal (RMIK)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Uraian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dokumen yang wajib disiapkan PMIK</td>
+<td></td>
+</tr>
+<tr>
+<td>Pihak yang berwenang menerbitkan surat keterangan kematian</td>
+<td></td>
+</tr>
+<tr>
+<td>Isi minimal surat keterangan kematian</td>
+<td></td>
+</tr>
+<tr>
+<td>Prosedur rekam medis korban meninggal tanpa identitas</td>
+<td></td>
+</tr>
+<tr>
+<td>Penyerahan berkas rekam medis kepada tim DVI</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas IV-A.4 Rekonsiliasi Data Pascabencana
+(RMIK)</strong></p><p>Sebagian korban dievakuasi ke beberapa pos sebelum tiba di posko
+utama. Jelaskan prosedur rekonsiliasi: bagaimana memastikan satu korban
+tidak terdaftar dua kali dan bagaimana menggabungkan catatan dari
+beberapa pos.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Logbook (Lampiran 2)</summary><p>BUKU CATATAN PRAKTIKUM (LOGBOOK). Logbook diisi individu pada setiap
+tahap sintaks. Waktu mulai dan selesai ditulis sesuai kenyataan, dan
+paraf dosen atau PLP diminta pada akhir sesi. Isinya menjadi dasar
+bagian prosedur dan kronologi pada laporan.</p><h3 id="logbook-kegiatan-1-5.1.3">Logbook Kegiatan 1 (5.1.3)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Simulasi dan Evaluasi Prosedur Basic Life Support. <strong>Sifat
+kegiatan:</strong> mandiri / kelompok. <strong>Lembar No:</strong>
+........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Prebriefing (Sesi 1, TM8)</td>
+<td>15 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pemodelan prosedur (Sesi 1)</td>
+<td>25 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Simulasi skenario dan unjuk kerja (Sesi 1)</td>
+<td>85 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Debriefing (Sesi 1)</td>
+<td>45 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Latihan intensif (Sesi 2, TM9)</td>
+<td>80 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Evaluasi OSCE individu (Sesi 2)</td>
+<td>70 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Umpan balik hasil OSCE (Sesi 2)</td>
+<td>20 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="logbook-kegiatan-2-5.1.3">Logbook Kegiatan 2 (5.1.3)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi Korban Bencana.
+<strong>Sifat kegiatan:</strong> mandiri / kelompok. <strong>Lembar
+No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penyajian dan pemahaman kasus</td>
+<td>25 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Identifikasi masalah dan analisis kasus</td>
+<td>30 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pengembangan solusi</td>
+<td>90 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi dan refleksi</td>
+<td>25 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><details class="acc"><summary>Daftar referensi praktikum PKKB</summary><ul class="ref"><li><strong>UTAMA:</strong></li><li>1. American Heart Association. (2020). BLS Provider Manual. Dallas:
+AHA. <a href="https://cpr.heart.org/" target="_blank" rel="noopener">https://cpr.heart.org/</a></li><li>2. Anggraini, M., dkk. (2017). Bahan Ajar Rekam Medis dan Informasi
+Kesehatan: Klasifikasi, Kodefikasi Penyakit dan Masalah Terkait.
+Jakarta: Kemenkes RI.</li><li>3. Badan Nasional Penanggulangan Bencana. (2008). Peraturan Kepala
+BNPB Nomor 10 Tahun 2008 tentang Pedoman Komando Tanggap Darurat
+Bencana.
+<a href="https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf" target="_blank" rel="noopener">https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf</a></li><li>4. Federal Emergency Management Agency. (2017). National Incident
+Management System (3rd ed.).
+<a href="https://www.fema.gov/emergency-managers/nims" target="_blank" rel="noopener">https://www.fema.gov/emergency-managers/nims</a></li><li>5. Indonesian Resuscitation Council (PERKI). (2021). Buku Panduan
+BLS. <a href="http://www.perki.or.id/" target="_blank" rel="noopener">http://www.perki.or.id/</a></li><li>6. Interprofessional Education Collaborative. (2016). Core
+Competencies for Interprofessional Collaborative Practice: 2016 Update.
+<a href="https://www.ipecollaborative.org/ipec-core-competencies" target="_blank" rel="noopener">https://www.ipecollaborative.org/ipec-core-competencies</a></li><li>7. Kementerian Kesehatan Republik Indonesia. (2022). Peraturan
+Menteri Kesehatan Nomor 24 Tahun 2022 tentang Rekam Medis.
+<a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>8. Kementerian Kesehatan RI. (2019). Pedoman Teknis Penanggulangan
+Krisis Kesehatan Akibat Bencana. <a href="https://www.kemkes.go.id/" target="_blank" rel="noopener">https://www.kemkes.go.id/</a></li><li>9. Kementerian Kesehatan RI. (2019). Permenkes No. 75 Tahun 2019
+tentang Penanggulangan Krisis Kesehatan. <a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>10. Kementerian Kesehatan RI. (2023). Pedoman Nasional Penanggulangan
+Krisis Kesehatan.
+<a href="https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan" target="_blank" rel="noopener">https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan</a></li><li>11. Kholidah, D., Sunindya, B. R. (2026). Suplemen Materi RHA dan
+SITREP: Panduan Praktis dan Template; Lembar Kegiatan Praktikum
+Mahasiswa Sistem Komando. Google Classroom PKKB.</li><li>12. Kholidah, D., Sunindya, B. R., &amp; Susatia, B. (2026). Health
+Crisis Collab (HCC): aplikasi simulasi kolaboratif IPE bencana dan
+Panduan Penggunaan HCC. Poltekkes Kemenkes Malang. Dokumen internal.</li><li>13. Palang Merah Indonesia. (2019). Buku Panduan Pertolongan Pertama.
+<a href="https://pmi.or.id/" target="_blank" rel="noopener">https://pmi.or.id/</a></li><li>14. Pan American Health Organization. (2015). Hospital safety index
+(2nd ed.). <a href="https://iris.paho.org/handle/10665.2/31966" target="_blank" rel="noopener">https://iris.paho.org/handle/10665.2/31966</a></li><li>15. Poltekkes Kemenkes Malang. (2026). Panduan IPE PKKB 2026 (Revisi
+Peran Mahasiswa RMIK). Dokumen internal.</li><li>16. Sphere Association. (2018). The Sphere Handbook (4th ed.).
+<a href="https://spherestandards.org/handbook-2018/" target="_blank" rel="noopener">https://spherestandards.org/handbook-2018/</a></li><li>17. Utomo, E. (2026). Lembar Kerja Praktikum (LKP) Triage,
+Stabilisasi, Transportasi, dan Evakuasi Korban Bencana. Google Classroom
+PKKB.</li><li>18. Wager, K. A., Lee, F. W., &amp; Glaser, J. P. (2017). Health Care
+Information Systems (4th ed.), Chapter 12. San Francisco:
+Jossey-Bass.</li><li>19. World Health Organization. (2010). Framework for Action on
+Interprofessional Education and Collaborative Practice.
+<a href="https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice" target="_blank" rel="noopener">https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice</a></li><li>20. World Health Organization. (2010). ICD-10 Version 2010.
+<a href="https://icd.who.int/browse10/2010/en" target="_blank" rel="noopener">https://icd.who.int/browse10/2010/en</a></li><li>21. World Health Organization. (2013). Rapid health assessment
+protocols for emergencies.
+<a href="https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1</a></li><li>22. World Health Organization. (2021). Hospital emergency response
+checklist.
+<a href="https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3</a></li><li><strong>PENDUKUNG:</strong></li><li>1. Benson, M., Koenig, K. L., &amp; Schultz, C. H. (1996). Disaster
+triage: START, then SAVE. Prehospital and Disaster Medicine, 11(2),
+117–124.</li><li>2. Haig, K. M., Sutton, S., &amp; Whittington, J. (2006). SBAR: A
+shared mental model for improving communication between clinicians.
+Joint Commission Journal on Quality and Patient Safety, 32(3),
+167–175.</li></ul></details></div></section></main><footer><div class="wrap">Penanggulangan Krisis Kesehatan pada Bencana (RM541124) · Program Studi D3 Rekam Medis dan Informasi Kesehatan · Jurusan RMIK · Poltekkes Kemenkes Malang</div></footer><script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
+for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script></body></html>

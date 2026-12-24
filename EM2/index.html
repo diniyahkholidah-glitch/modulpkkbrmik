@@ -1,0 +1,596 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Modul Ajar 2 PKKB · Sub-CPMK 5.1.2</title><meta name="claude:search" content="E-modul ajar PKKB Sub-CPMK 5.1.2: Sistem Komando, HERP, RHA, dan SITREP"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#f3fbfa,#081716);--card:light-dark(#ffffff,#0f2422);--ink:light-dark(#0b2422,#e2f5f2);--mute:light-dark(#46625f,#a3c4bf);--line:light-dark(#c9ebe6,#1f3d3a);--o1:#115e59;--o2:#0d9488;--o3:#2dd4bf;--tint:light-dark(#e3f6f3,#132e2b);--acc:light-dark(#0f766e,#5eead4);--grad:linear-gradient(120deg,#115e59 0%,#0d9488 50%,#2dd4bf 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 14px}
+h3{font-size:19px;margin:26px 0 8px;color:var(--acc)}
+h4{font-size:16.5px;margin:18px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 8px;background:var(--card)}
+th{background:var(--grad);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:600}
+.mute{color:var(--mute)}
+details.acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--card)}
+details.acc>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal);list-style:none}
+details.acc>summary::before{content:"▸ ";}
+details.acc[open]>summary::before{content:"▾ ";}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>*:not(summary){margin-left:16px;margin-right:16px}
+td.grp{font-weight:700;background:light-dark(#e6f7f4,#12302d)}
+p.cap{font-weight:700;font-size:14px;margin:16px 0 6px}
+.hero.prak{background:linear-gradient(120deg,#134e4a 0%,#0f766e 45%,#14b8a6 100%)}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--acc)}.stack td:empty{display:none}}
+.hero{background:var(--grad);color:#fff;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.2),rgba(255,255,255,0) 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.back{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{background:rgba(255,255,255,.28)}
+.lbox{background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-left:auto}.logo{height:38px;width:auto;display:block}@media(max-width:480px){.logo{height:28px}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 40px;position:relative;z-index:1}
+.idn{margin:0 0 18px;font-size:15.5px;line-height:1.5}.idn p{margin:0;opacity:.95}.idn .mk{font-weight:800;font-size:17px;opacity:1}.idn .ps{white-space:nowrap;font-size:clamp(12.5px,1.9vw,15.5px)}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.by{margin:0 0 18px;font-size:16.5px}.by strong{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.start{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:#fff;color:#115e59;font-weight:800;text-decoration:none}
+.start:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:980px;margin:0 auto;scrollbar-width:thin}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--tint)}
+.nav a.on{background:var(--grad);color:#fff;border-color:transparent}
+@media(max-width:900px){.nav{position:static}}
+main section{padding:44px 0 8px}
+.box{border-radius:16px;padding:18px 20px;margin:14px 0 20px;background:var(--tint);border-left:5px solid var(--o2)}
+.box b.t{display:block;margin-bottom:6px;color:var(--acc)}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.ex{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--o3)}
+.case{background:var(--grad);color:#fff;border:0;border-radius:18px;padding:22px 24px}
+.case b.t{color:#fff;font-size:19px}
+.case ol{margin:8px 0 0;padding-left:22px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:6px}
+figure{margin:18px 0 24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:#46625f;margin-top:8px}
+.vid{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0 14px}
+.vid:hover{border-color:var(--o2)}
+.play{flex:none;width:112px;aspect-ratio:16/10;border-radius:12px;background:var(--grad);display:grid;place-items:center}
+.vid small{color:var(--mute);display:block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:10px 0 20px}
+.grid2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.grid2 b{display:block;color:var(--acc);margin-bottom:2px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0 8px}
+.flow div{flex:1 1 130px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.flow small{display:block;font-weight:500;font-size:13px;margin-top:4px;color:var(--mute)}
+.flow .hi{background:var(--grad)!important;color:#fff;border:0}.flow .hi small{color:#fff}
+.flow span{align-self:center;color:var(--acc);font-weight:800;font-size:20px;flex:none}
+.kbh{background:var(--grad);color:#fff;border-radius:20px;padding:20px 22px;margin:8px 0 18px}
+.kbh small{display:block;font-weight:700;opacity:.92;font-size:14px}
+.kbh h2{margin:4px 0 0;color:#fff}
+.kbh p{margin:8px 0 0;opacity:.95;font-size:15px}
+.task{background:var(--card);border:2px solid var(--o2);border-radius:18px;padding:20px 22px;margin:18px 0}
+.task .tag{display:inline-block;background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.task h3{margin:4px 0 6px}
+.task .meta{font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.lat{margin-top:26px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.q p{font-weight:600;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--tint)}
+.q input{margin-top:5px;accent-color:#0d9488;width:18px;height:18px;flex:none}
+.q label.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#0f2a1a)}
+.q label.no{border-color:#dc2626;background:light-dark(#fef2f2,#2c1111)}
+.fb{font-size:14.5px;border-radius:10px;padding:10px 12px;background:var(--tint);display:none}
+.fb.show{display:block}
+.score{font-weight:800;font-size:18px;color:var(--acc)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 6px 0 0}
+.btn:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.reveal{display:none;margin-top:10px;font-size:15px;background:var(--tint);border-radius:10px;padding:10px 12px}
+.reveal.show{display:block}
+.kbsep{border:0;border-top:2px dashed var(--line);margin:40px 0 0}
+.soon{background:var(--card);border:1px dashed var(--o2);border-radius:16px;padding:16px 18px;color:var(--mute)}
+.ref li{margin-bottom:10px;padding-left:2em;text-indent:-2em;list-style:none}
+.ref{padding:0}.ref a{overflow-wrap:anywhere}
+.rh{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:16px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ch{background:var(--grad);color:#fff;padding:14px 18px}
+.card .ch small{display:block;font-weight:700;font-size:13px;opacity:.92}
+.card .ch h3{color:#fff;margin:4px 0 0;font-size:18px;line-height:1.3}
+.card ul{list-style:none;padding:14px 18px 0;margin:0;font-size:14.5px}
+.card li{border-bottom:1px solid var(--line);padding:0 0 8px}
+.card .go{margin:auto 18px 18px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none}
+.card .go.off{background:var(--tint);color:var(--mute)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:0}
+.dl a.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.go.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.wbar{display:flex;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:6px 0 18px}
+.wbar span{padding:12px 10px;text-align:center}
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-left:3px solid var(--o2)}
+.tl li{position:relative;padding:0 0 14px 22px;margin:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{color:var(--acc);display:inline-block;min-width:96px}
+footer{background:var(--grad);color:#fff;margin-top:48px;padding:22px 0;font-size:14px}
+</style><style>
+figure{margin:18px 0}figure img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.lq{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;background:var(--card)}
+.lq p{margin:0}
+.dl{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:6px 8px 6px 0}
+.sh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:28px 0 4px}
+td p{margin:0 0 6px}td p:last-child{margin:0}
+.lk table td{height:2.2em}
+</style></head><body>
+<header class="hero"><div class="wrap"><div class="top"><a class="back" href="../index.html">← Daftar Modul</a><span class="lbox"><img class="logo" src="../logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
+<div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Ajar MK Penanggulangan Krisis Kesehatan pada Bencana (Kode MK RM541124)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
+<h1>Sistem Komando, HERP, RHA, dan SITREP</h1><p class="by">Oleh: <strong>Diniyah Kholidah, SST, SGz, MPH.</strong></p>
+<div class="chips"><span class="chip">E-Modul 2</span><span class="chip">Sub-CPMK 5.1.2</span><span class="chip">Pertemuan 3–7</span><span class="chip">8 bagian materi</span></div>
+<a class="start" href="#tentang">Mulai belajar</a> </div><div><svg class="art" viewBox="0 0 420 340" role="img" aria-label="Ilustrasi penanggulangan krisis kesehatan: posko kesehatan, palang medis, dan data korban">
+<circle cx="210" cy="170" r="150" fill="rgba(255,255,255,.12)"/>
+<path d="M70 230 Q130 200 190 230 T310 230 T380 230" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+<path d="M60 262 Q120 232 180 262 T300 262 T380 262" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+<path d="M120 150 L210 86 L300 150 Z" fill="#fff"/><rect x="138" y="148" width="144" height="86" rx="6" fill="#fff"/>
+<rect x="196" y="164" width="28" height="70" rx="4" fill="#0d9488"/><rect x="176" y="184" width="68" height="28" rx="4" fill="#0d9488"/>
+<rect x="300" y="64" width="78" height="96" rx="12" fill="#fff"/><rect x="314" y="82" width="50" height="8" rx="4" fill="#5eead4"/><rect x="314" y="100" width="40" height="8" rx="4" fill="#99f6e4"/><rect x="314" y="118" width="46" height="8" rx="4" fill="#99f6e4"/><rect x="314" y="136" width="30" height="8" rx="4" fill="#5eead4"/>
+<g font-family="Plus Jakarta Sans,system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff"><text x="30" y="96">siaga</text><text x="30" y="122">tanggap</text><text x="30" y="148">pulih</text></g>
+</svg></div></div></div></header>
+<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#s1" data-h="s1">C. Sistem Komando dan…</a><a href="#s2" data-h="s2">D. Analisis Risiko dan…</a><a href="#s3" data-h="s3">E. Rencana Kedaruratan…</a><a href="#s4" data-h="s4">F. RHA dan SITREP</a><a href="#s5" data-h="s5">G. Sistem Terintegrasi…</a><a href="#s6" data-h="s6">Bahan Tambahan</a><a href="#s7" data-h="s7">Ringkasan</a><a href="#s8" data-h="s8">Latihan</a><a href="#tugas" data-h="tugas">Penugasan</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
+<main><section id="tentang"><div class="wrap"><h2>Tentang E-Modul Ajar Ini</h2><p>E-modul ini adalah bahan belajar mandiri (R3) dan penugasan terstruktur (R4) untuk Sub-CPMK 5.1.2 pada TM 3–7. Isinya sama dengan Bab III Modul Ajar PKKB D3 RMIK 2027.</p><div class="scroll"><table class="stack"><thead><tr><th>Komponen</th><th>Keterangan</th></tr></thead><tbody><tr><td>Sub-CPMK 5.1.2</td><td>Mahasiswa mampu menggambarkan struktur sistem komando dan menyusun rencana kontinjensi serta mekanisme penanggulangan krisis kesehatan pada bencana berdasarkan protokol dan standar nasional dengan tepat dan sistematis (C3, A4, P2).</td></tr><tr><td>Pertemuan</td><td>TM 3–7 (5 pertemuan)</td></tr><tr><td>Beban belajar mandiri</td><td>Setiap TM: R3 belajar mandiri pra-kelas 1 x 60 menit dan R4 penugasan terstruktur teori 1 x 60 menit (total ± 600 menit).</td></tr><tr><td>Pasangan modul</td><td>E-Modul Praktikum PKKB (Sub-CPMK 5.1.2)</td></tr></tbody></table></div><p class="sh">Tujuan pembelajaran</p><p>Bab ini mendukung Sub-CPMK 5.1.2 (C3, A4, P2): menggambarkan struktur
+sistem komando dan menyusun rencana kontinjensi serta mekanisme
+penanggulangan krisis kesehatan berdasarkan protokol dan standar
+nasional. Pasangan modul ini adalah Modul Praktikum 5.1.2. Modalitas: R3
+(belajar mandiri asinkron melalui Google Classroom) dan R2 (tatap maya
+Zoom).</p><p>Setelah mempelajari bab ini, mahasiswa mampu:</p><ol type="1">
+<li><p>Menjelaskan konsep dan tujuan sistem komando penanganan darurat
+bencana (C2).</p></li>
+<li><p>Menggambarkan struktur dan fungsi sistem komando serta
+pengorganisasian dasar tim kesehatan (C3).</p></li>
+<li><p>Menjelaskan komponen analisis risiko, rencana kontinjensi, dan
+rencana kedaruratan rumah sakit (HERP) (C2).</p></li>
+<li><p>Menyusun ringkasan Rapid Health Assessment (RHA) dan Situation
+Report (SITREP) dari data kasus (C3).</p></li>
+<li><p>Mengintegrasikan ICS, HERP, dan RHA–SITREP menjadi satu alur
+respons bencana (C3, A4).</p></li>
+</ol><p class="sh">Cara belajar</p><p>Total waktu belajar mandiri sekitar 600 menit (R3 dan R4). Kerjakan
+secara berurutan dan catat pertanyaan untuk diskusi saat tatap muka.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tahap</th>
+<th>Kegiatan</th>
+<th>Perkiraan waktu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>TM3: Bagian C sistem komando (R3) dan latihan soal kasus (R4)</td>
+<td>± 120 menit</td>
+</tr>
+<tr>
+<td>2</td>
+<td>TM4: Bagian D–E perencanaan, kontinjensi, dan HERP (R3) dan latihan
+soal kasus (R4)</td>
+<td>± 120 menit</td>
+</tr>
+<tr>
+<td>3</td>
+<td>TM5: Bagian F RHA dan SITREP (R3) dan latihan soal kasus (R4)</td>
+<td>± 120 menit</td>
+</tr>
+<tr>
+<td>4</td>
+<td>TM6: Bagian G integrasi sistem (R3) dan latihan soal kasus (R4)</td>
+<td>± 120 menit</td>
+</tr>
+<tr>
+<td>5</td>
+<td>TM7: telaah ulang Bagian C–G (R3) dan tes formatif Sub-CPMK 5.1.2
+(R4)</td>
+<td>± 120 menit</td>
+</tr>
+</tbody>
+</table></div></div></section><hr class="kbsep"><section id="s1"><div class="wrap"><div class="kbh"><small>Bagian C · Sub-CPMK 5.1.2</small><h2>Sistem Komando dan Pengorganisasian Dasar</h2></div><h3 id="mengapa-perlu-sistem-komando">Mengapa perlu sistem komando</h3><p>Pada bencana, banyak pihak datang bersamaan: BPBD, TNI/Polri, tenaga
+kesehatan, relawan, dan lembaga kemanusiaan. Tanpa satu rantai komando,
+terjadi tumpang tindih tugas, perintah ganda, dan sumber daya terbuang.
+<strong>Sistem komando</strong> memberi struktur organisasi sementara
+yang jelas, dapat membesar atau mengecil sesuai skala kejadian.</p><ul>
+<li><p>Meningkatkan efisiensi operasional: peran dan tanggung jawab
+jelas.</p></li>
+<li><p>Mendukung keputusan tepat waktu.</p></li>
+<li><p>Menjaga keselamatan semua pihak.</p></li>
+<li><p>Fleksibel dan dapat diperbesar (skalabel).</p></li>
+</ul><h3 id="ics-dan-sistem-komando-penanganan-darurat-bencana-skpdb">ICS dan
+Sistem Komando Penanganan Darurat Bencana (SKPDB)</h3><p><strong>Incident Command System (ICS)</strong> dikembangkan di
+Amerika Serikat dan menjadi bagian National Incident Management System
+(NIMS) FEMA. Di Indonesia, konsepnya diadopsi dalam Pedoman Komando
+Tanggap Darurat Bencana (Peraturan Kepala BNPB No. 10 Tahun 2008).
+Prinsip penting: kesatuan komando (unity of command), rentang kendali
+terbatas, dan terminologi yang sama.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Unsur</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Komandan</strong></td>
+<td>Memimpin dan mengambil keputusan atas seluruh operasi tanggap
+darurat</td>
+</tr>
+<tr>
+<td><strong>Staf komando</strong></td>
+<td>Hubungan masyarakat/informasi, keselamatan, dan penghubung
+antarinstansi</td>
+</tr>
+<tr>
+<td><strong>Operasi</strong></td>
+<td>Melaksanakan kegiatan lapangan (misalnya pelayanan medis,
+evakuasi)</td>
+</tr>
+<tr>
+<td><strong>Perencanaan</strong></td>
+<td>Mengumpulkan dan menganalisis informasi, menyusun rencana tindakan
+dan laporan situasi</td>
+</tr>
+<tr>
+<td><strong>Logistik</strong></td>
+<td>Menyediakan sarana, peralatan, obat, dan dukungan operasional</td>
+</tr>
+<tr>
+<td><strong>Administrasi dan keuangan</strong></td>
+<td>Mencatat biaya, kepegawaian, dan dokumentasi administrasi</td>
+</tr>
+</tbody>
+</table></div><div class="box"><b class="t">Posisi bidang kesehatan dan RMIK</b>
+<p>Bidang kesehatan umumnya berada di unsur Operasi (klaster kesehatan).
+Fungsi pencatatan dan pelaporan data korban menghubungkan Operasi dengan
+Perencanaan, sehingga PMIK menjadi sumber data bagi pengambilan
+keputusan komando. Pos komando berperan sebagai pusat pengendalian
+operasi dan koordinasi.</p></div><figure><img alt="Bagan Sistem Komando Tanggap Darurat" loading="lazy" src="img/cf2ad6b54532d7c287c117c25235865c09aec1ee.jpg"/><figcaption>Gambar 3.1. Bagan Sistem Komando Tanggap Darurat Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Bagan memperlihatkan hubungan antara
+kepala daerah, BNPB/BPBD, dan Pos Komando Tanggap Darurat beserta
+bagian-bagiannya. Perhatikan garis komando yang tunggal dari komandan ke
+bagian-bagian di bawahnya. Prinsip ini disebut unity of command dan
+mencegah perintah yang saling bertentangan.</p><h3 id="pengorganisasian-dasar-tim-kesehatan">Pengorganisasian dasar tim
+kesehatan</h3><p>Tim kesehatan dibentuk dengan pembagian jelas: koordinator tim,
+pelayanan medis (triage, tindakan, rujukan), surveilans dan RHA,
+logistik farmasi, pencatatan dan informasi (RMIK), serta komunikasi.
+Bagan komando disusun sesuai skala kejadian dan dapat disederhanakan
+pada bencana kecil.</p><figure><img alt="Elemen utama struktur sistem komando" loading="lazy" src="img/91124a1a62af13362e8dbc53890e588ac150d965.jpg"/><figcaption>Gambar 3.2. Elemen utama struktur sistem komando Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Struktur dibangun dari komandan insiden,
+bagian operasi, perencanaan, logistik, keuangan dan administrasi, serta
+koordinasi antar-lembaga. Rumah sakit dan tim kesehatan mengisi fungsi
+ini sesuai skala kejadian. Bagian perencanaan sangat dekat dengan
+pekerjaan data dan dokumentasi PMIK.</p><figure><img alt="Struktur organisasi Posko PDB (kabupaten/kota)" loading="lazy" src="img/1fc36b215be1953c29778bbc5964b887b2b1ec23.jpg"/><figcaption>Gambar 3.3. Struktur organisasi Posko PDB (kabupaten/kota) Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Struktur posko terdiri dari komandan,
+wakil, sekretariat, bagian perencanaan, bagian data dan informasi, serta
+bidang operasi atau klaster. Bagian data dan informasi adalah ruang
+kerja PMIK di posko. Gunakan struktur ini sebagai acuan saat menggambar
+bagan pada praktikum.</p></div></section><hr class="kbsep"><section id="s2"><div class="wrap"><div class="kbh"><small>Bagian D · Sub-CPMK 5.1.2</small><h2>Analisis Risiko dan Perencanaan Penanggulangan</h2></div><ul>
+<li><p><strong>Analisis risiko:</strong> identifikasi ancaman (hazard),
+analisis kerentanan, dan analisis kapasitas. Hasil dipakai untuk
+menentukan prioritas kesiapsiagaan.</p></li>
+<li><p><strong>Strategi:</strong> sistem peringatan dini, koordinasi
+multisektor, manajemen logistik kesehatan, pelibatan masyarakat, dan
+penguatan sistem kesehatan.</p></li>
+<li><p><strong>Jenis rencana:</strong> rencana mitigasi, rencana
+kontinjensi, rencana operasi (saat tanggap darurat), dan rencana
+pemulihan.</p></li>
+</ul><figure><img alt="Mitigasi bencana" loading="lazy" src="img/683bead6c0c31510ec05c2ab6311b9cffb87d82d.jpg"/><figcaption>Gambar 3.4. Mitigasi bencana Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Mitigasi mengurangi risiko sebelum
+bencana terjadi, baik melalui pembangunan fisik maupun peningkatan
+kemampuan masyarakat, misalnya jalur evakuasi dan titik kumpul. Pada
+fasilitas kesehatan, mitigasi mencakup rancangan bangunan dan lokasi
+penyimpanan cadangan data.</p><h3 id="rencana-kontinjensi">Rencana kontinjensi</h3><p>Rencana kontinjensi disusun <strong>sebelum</strong> bencana terjadi
+untuk satu skenario ancaman tertentu (misalnya banjir bandang di waduk).
+Isi utamanya: skenario dan asumsi dampak, kebijakan dan strategi,
+pembagian peran antarsektor, kebutuhan dan mobilisasi sumber daya, serta
+mekanisme pemantauan dan latihan. Rencana yang tidak dilatih akan sulit
+dipakai.</p><figure><img alt="Rencana kontinjensi" loading="lazy" src="img/895975fa176333eca4018d5b659b406e1d8bd717.jpg"/><figcaption>Gambar 3.5. Rencana kontinjensi Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Rencana kontinjensi disusun sebelum
+bencana berdasarkan skenario kejadian dan dampaknya, kemudian disepakati
+lintas sektor. Rencana ini menjadi acuan penyusunan rencana operasi
+ketika kejadian benar-benar terjadi.</p><figure><img alt="Hubungan rencana kesiapsiagaan, kontinjensi, dan operasi" loading="lazy" src="img/3a8273b71d2bf384cecaceb828b689bfe6a2bc86.jpg"/><figcaption>Gambar 3.6. Hubungan rencana kesiapsiagaan, kontinjensi, dan operasi Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Tabel membandingkan perencanaan
+kesiapsiagaan, kontinjensi, dan operasi menurut kapan dibuat, ruang
+lingkup, dan tingkat kepastian. Intinya, rencana kontinjensi bersifat
+antisipatif, sedangkan rencana operasi bersifat aktual dan dipakai pada
+saat kejadian.</p></div></section><hr class="kbsep"><section id="s3"><div class="wrap"><div class="kbh"><small>Bagian E · Sub-CPMK 5.1.2</small><h2>Rencana Kedaruratan Rumah Sakit (HERP)</h2></div><p><strong>Hospital Emergency Response Plan (HERP)</strong> adalah
+rencana rumah sakit untuk tetap berfungsi dan merespons lonjakan korban
+saat bencana, baik bencana eksternal (banjir, gempa) maupun internal
+(kebakaran, listrik padam). Panduan WHO Hospital Emergency Response
+Checklist dan PAHO Hospital Safety Index dapat dijadikan acuan.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen HERP</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Aktivasi</strong></td>
+<td>Kriteria dan tingkat siaga, siapa yang mengaktifkan, alur
+pemberitahuan</td>
+</tr>
+<tr>
+<td><strong>Struktur komando rumah sakit</strong></td>
+<td>Komandan insiden rumah sakit dan fungsi operasi, perencanaan,
+logistik, keuangan</td>
+</tr>
+<tr>
+<td><strong>Kapasitas lonjakan (surge)</strong></td>
+<td>Penambahan tempat tidur, area triage, area pelayanan darurat,
+pemanggilan tenaga</td>
+</tr>
+<tr>
+<td><strong>Komunikasi</strong></td>
+<td>Alat komunikasi utama dan cadangan, alur informasi internal dan
+eksternal</td>
+</tr>
+<tr>
+<td><strong>Logistik dan utilitas</strong></td>
+<td>Obat, alat, listrik, air, oksigen, serta cadangan</td>
+</tr>
+<tr>
+<td><strong>Keamanan dan alur pasien</strong></td>
+<td>Pengendalian akses, alur masuk-keluar korban, evakuasi internal</td>
+</tr>
+<tr>
+<td><strong>Pelayanan informasi dan rekam medis</strong></td>
+<td>Registrasi korban massal, formulir darurat, identifikasi korban
+tidak dikenal, backup data</td>
+</tr>
+<tr>
+<td><strong>Pemulihan</strong></td>
+<td>Kembali ke layanan normal, evaluasi, dan perbaikan rencana</td>
+</tr>
+</tbody>
+</table></div><p>Pelayanan informasi dan rekam medis sering terlewat pada dokumen
+HERP. Ini peluang peran PMIK untuk menuliskan prosedur registrasi
+darurat dan alur data.</p></div></section><hr class="kbsep"><section id="s4"><div class="wrap"><div class="kbh"><small>Bagian F · Sub-CPMK 5.1.2</small><h2>RHA dan SITREP</h2></div><h3 id="rha">RHA</h3><p><strong>RHA</strong> adalah penilaian cepat kondisi kesehatan di awal
+tanggap darurat untuk "memotret" kebutuhan. Prinsipnya cepat, sederhana,
+dan cukup akurat untuk bertindak. Data yang dikumpulkan sebagai
+berikut.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Contoh data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Demografi terdampak</strong></td>
+<td>Jumlah korban, pengungsi, kelompok rentan (balita, lansia, ibu
+hamil, disabilitas)</td>
+</tr>
+<tr>
+<td><strong>Morbiditas dan mortalitas</strong></td>
+<td>Kasus sakit dan cedera, korban meninggal, potensi wabah</td>
+</tr>
+<tr>
+<td><strong>Infrastruktur kesehatan</strong></td>
+<td>Status rumah sakit dan puskesmas, kapasitas layanan, ketersediaan
+tenaga</td>
+</tr>
+<tr>
+<td><strong>Kebutuhan prioritas</strong></td>
+<td>Obat, alat, tenaga, layanan gawat darurat, rujukan</td>
+</tr>
+<tr>
+<td><strong>Air, sanitasi, pangan, hunian</strong></td>
+<td>Akses air bersih, jamban, pangan dan gizi, tempat tinggal</td>
+</tr>
+</tbody>
+</table></div><p>Metode pengumpulan: pengamatan langsung, wawancara informan kunci,
+dan telaah data sekunder (BMKG, BPBD, dinas kesehatan). Data estimasi
+harus diberi keterangan sumber dan tingkat keyakinan.</p><figure><img alt="Anatomi data RHA" loading="lazy" src="img/d3a33195f6c3a9124c932e27bfe8ab0701d31d1f.jpg"/><figcaption>Gambar 3.7. Anatomi data RHA Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Lima komponen minimal data RHA:
+demografi, morbiditas dan mortalitas, infrastruktur, kebutuhan
+prioritas, dan akses layanan dasar. Formulir RHA yang Anda susun pada
+praktikum harus memuat kelima komponen ini agar keputusan lapangan tepat
+sasaran.</p><figure><img alt="Proses pelaksanaan RHA" loading="lazy" src="img/2277f903967e00346829ec6458241f211a99e36c.jpg"/><figcaption>Gambar 3.8. Proses pelaksanaan RHA Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Langkahnya: persiapan, pengumpulan data,
+analisis data, penyusunan rekomendasi, dan pelaporan. Tiap langkah
+menghasilkan keluaran yang menjadi masukan langkah berikutnya, sehingga
+urutannya tidak boleh dilompati.</p><h3 id="sitrep">SITREP</h3><p><strong>SITREP</strong> adalah laporan situasi berkala yang
+menyampaikan perkembangan kejadian, kondisi kesehatan, respons yang
+sudah dilakukan, kebutuhan mendesak, dan rencana berikutnya. Fungsinya
+sebagai alat komunikasi antarpemangku kepentingan, dokumentasi, dan
+dasar keputusan.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jenis laporan</th>
+<th>Waktu</th>
+<th>Fokus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SITREP awal</td>
+<td>Segera, kurang dari 6 jam</td>
+<td>Gambaran awal kejadian, perkiraan korban, kebutuhan paling
+mendesak</td>
+</tr>
+<tr>
+<td>SITREP harian</td>
+<td>Hari 1–7 (fase akut)</td>
+<td>Perkembangan korban, layanan, penyakit, logistik</td>
+</tr>
+<tr>
+<td>SITREP berkala</td>
+<td>Setiap 2–3 hari pascafase akut</td>
+<td>Kecenderungan penyakit, pemulihan layanan</td>
+</tr>
+<tr>
+<td>SITREP mingguan</td>
+<td>Fase pemulihan</td>
+<td>Rekapitulasi dan rencana pemulihan</td>
+</tr>
+</tbody>
+</table></div><div class="box"><b class="t">Struktur SITREP yang ringkas</b>
+<p>Header (nomor, tanggal dan jam, pelapor) → gambaran situasi → dampak
+kesehatan (korban, penyakit) → status fasilitas dan layanan → respons
+dan sumber daya → kebutuhan dan kendala → rencana berikutnya → kontak.
+Gunakan suplemen Classroom "Panduan Praktis dan Template RHA–SITREP"
+sebagai format.</p></div><figure><img alt="Struktur SITREP kesehatan" loading="lazy" src="img/78c564e52fde2cace91eca017115574c35964db1.jpg"/><figcaption>Gambar 3.9. Struktur SITREP kesehatan Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> SITREP yang baik singkat dan langsung
+menunjukkan isu kritis. Susunannya mencakup informasi header, gambaran
+situasi, dampak kesehatan dan kebutuhan, aktivitas respons, mobilisasi
+sumber daya, koordinasi, kendala, dan rencana tindak lanjut 24–48
+jam.</p><figure><img alt="Frekuensi dan waktu pelaporan SITREP" loading="lazy" src="img/857a2bff8df5c1ca0616e2db7d4c1e903736ec17.jpg"/><figcaption>Gambar 3.10. Frekuensi dan waktu pelaporan SITREP Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Makin cepat situasi berubah, makin
+sering SITREP dibuat: SITREP awal dalam 6 jam, harian pada hari 1–7,
+lalu bertahap menjadi mingguan. Gunakan jadwal ini sebagai dasar
+menetapkan tenggat pelaporan.</p><figure><img alt="Jendela kritis fase tanggap darurat" loading="lazy" src="img/11a09a2f7e8085e59d619c2296ebcf9c746ec08a.jpg"/><figcaption>Gambar 3.11. Jendela kritis fase tanggap darurat Sumber: slide kuliah PKKB, Poltekkes Kemenkes Malang.</figcaption></figure><p><strong>Penjelasan.</strong> Intensitas respons paling tinggi pada 24
+jam pertama (golden period), kemudian menurun pada fase respons akut
+hari 1–7 dan respons lanjutan setelah 7 hari. Karena itu RHA awal
+dilakukan dalam 24–72 jam dan SITREP pertama secepat mungkin.</p></div></section><hr class="kbsep"><section id="s5"><div class="wrap"><div class="kbh"><small>Bagian G · Sub-CPMK 5.1.2</small><h2>Sistem Terintegrasi Respons Bencana</h2></div><p>Keempat komponen bekerja sebagai satu sistem.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Peran dalam sistem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ICS (sistem komando)</strong></td>
+<td>Kerangka organisasi: siapa memimpin, siapa melapor kepada siapa</td>
+</tr>
+<tr>
+<td><strong>HERP</strong></td>
+<td>Cetak biru operasional rumah sakit untuk menyerap lonjakan
+korban</td>
+</tr>
+<tr>
+<td><strong>RHA</strong></td>
+<td>Mata dan telinga: menyediakan data awal kebutuhan</td>
+</tr>
+<tr>
+<td><strong>SITREP</strong></td>
+<td>Saluran komunikasi: mengalirkan informasi ke komando dan mitra</td>
+</tr>
+</tbody>
+</table></div><p>Alur sederhana: bencana terjadi → komando diaktifkan → RHA
+mengumpulkan data → SITREP dikirim ke komando dan dinas kesehatan →
+keputusan alokasi sumber daya → HERP rumah sakit diaktifkan sesuai
+kebutuhan → data dari rumah sakit kembali ke SITREP berikutnya.
+Mahasiswa mengintegrasikan alur ini pada Praktikum 5.1.2 (Kegiatan
+4).</p><h3 id="contoh-kasus-fiktif-untuk-dicermati">Contoh kasus fiktif untuk
+dicermati</h3><div class="box case"><b class="t">Kasus: Banjir bandang di Kecamatan Sumber Harjo (fiktif)</b>
+<p>Hujan lebat menyebabkan banjir bandang. Empat desa terdampak, 1.200
+warga mengungsi, Puskesmas Sumber Harjo terendam, dan RSUD Harapan Sehat
+(60 km) menerima 40 korban dalam 3 jam.</p>
+<p>Pertanyaan: (1) Siapa komandan dan staf apa saja yang perlu dibentuk?
+(2) Data apa saja yang masuk RHA 24 jam pertama? (3) Apa isi SITREP
+awal? (4) Di mana PMIK berperan?</p></div></div></section><hr class="kbsep"><section id="s6"><div class="wrap"><div class="kbh"><small>Bagian H · Sub-CPMK 5.1.2</small><h2>Bahan Tambahan</h2></div><ul>
+<li><p>Pedoman Komando Tanggap Darurat Bencana (Perka BNPB 10/2008):
+<a href="https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf" target="_blank" rel="noopener">https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf</a></p></li>
+<li><p>FEMA NIMS: <a href="https://www.fema.gov/emergency-managers/nims" target="_blank" rel="noopener">https://www.fema.gov/emergency-managers/nims</a></p></li>
+<li><p>WHO Hospital Emergency Response Checklist:
+<a href="https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3</a></p></li>
+<li><p>PAHO Hospital Safety Index:
+<a href="https://iris.paho.org/handle/10665.2/31966" target="_blank" rel="noopener">https://iris.paho.org/handle/10665.2/31966</a></p></li>
+<li><p>WHO Rapid Health Assessment Protocols:
+<a href="https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1</a></p></li>
+<li><p>Sphere Handbook:
+<a href="https://spherestandards.org/handbook-2018/" target="_blank" rel="noopener">https://spherestandards.org/handbook-2018/</a></p></li>
+</ul></div></section><hr class="kbsep"><section id="s7"><div class="wrap"><div class="kbh"><small>Bagian I · Sub-CPMK 5.1.2</small><h2>Ringkasan dan Persiapan ke Kelas</h2></div><ul>
+<li><p>Satu rantai komando mencegah tumpang tindih; PMIK memasok data
+untuk fungsi Perencanaan.</p></li>
+<li><p>Kontinjensi disusun sebelum bencana dan harus dilatih.</p></li>
+<li><p>HERP memastikan rumah sakit berfungsi saat lonjakan; sertakan
+prosedur rekam medis.</p></li>
+<li><p>RHA memotret kebutuhan; SITREP menyalurkan informasi secara
+berkala.</p></li>
+<li><p>Keempatnya terintegrasi sebagai satu alur respons.</p></li>
+</ul></div></section><hr class="kbsep"><section id="s8"><div class="wrap"><div class="lat"><h2>Latihan Mandiri dan Kunci</h2><p>Jawab sebelum tatap muka. Kunci jawaban tersedia untuk mengecek
+pemahaman Anda.</p><div class="lq"><p><strong>1.</strong> Apa tujuan unity of command?</p><button class="btn" data-rv="rv6">Lihat kunci jawaban</button><div class="reveal" id="rv6">Setiap orang hanya menerima perintah dari satu atasan sehingga tidak
+ada perintah ganda.</div></div><div class="lq"><p><strong>2.</strong> Kapan rencana kontinjensi disusun?</p><button class="btn" data-rv="rv7">Lihat kunci jawaban</button><div class="reveal" id="rv7">Sebelum bencana, untuk skenario ancaman tertentu.</div></div><div class="lq"><p><strong>3.</strong> Sebutkan tiga data inti RHA.</p><button class="btn" data-rv="rv8">Lihat kunci jawaban</button><div class="reveal" id="rv8">Misalnya korban dan kelompok rentan, kondisi fasilitas kesehatan,
+kebutuhan prioritas.</div></div><div class="lq"><p><strong>4.</strong> Kapan SITREP awal dikirim?</p><button class="btn" data-rv="rv9">Lihat kunci jawaban</button><div class="reveal" id="rv9">Segera, kurang dari 6 jam setelah kejadian.</div></div><div class="lq"><p><strong>5.</strong> Apa kontribusi PMIK pada HERP?</p><button class="btn" data-rv="rv10">Lihat kunci jawaban</button><div class="reveal" id="rv10">Prosedur registrasi korban massal, formulir darurat, identifikasi
+korban tidak dikenal, dan backup data.</div></div></div></div></section><hr class="kbsep"><section id="tugas"><div class="wrap"><h2>Penugasan Terstruktur</h2><p>Kerjakan setelah tatap muka pada setiap pertemuan. Latihan Mandiri di atas adalah persiapannya.</p><div class="task"><span class="tag">Penugasan terstruktur (R4 Teori) · 1 x 60 menit</span><h3>TM3</h3><div class="meta">Individu · dikerjakan melalui Google Classroom</div><p style="margin:0">Bagian c sistem komando (r3) dan latihan soal kasus</p></div><div class="task"><span class="tag">Penugasan terstruktur (R4 Teori) · 1 x 60 menit</span><h3>TM4</h3><div class="meta">Individu · dikerjakan melalui Google Classroom</div><p style="margin:0">Bagian d–e perencanaan, kontinjensi, dan herp (r3) dan latihan soal kasus</p></div><div class="task"><span class="tag">Penugasan terstruktur (R4 Teori) · 1 x 60 menit</span><h3>TM5</h3><div class="meta">Individu · dikerjakan melalui Google Classroom</div><p style="margin:0">Bagian f rha dan sitrep (r3) dan latihan soal kasus</p></div><div class="task"><span class="tag">Penugasan terstruktur (R4 Teori) · 1 x 60 menit</span><h3>TM6</h3><div class="meta">Individu · dikerjakan melalui Google Classroom</div><p style="margin:0">Bagian g integrasi sistem (r3) dan latihan soal kasus</p></div><div class="task"><span class="tag">Penugasan terstruktur (R4 Teori) · 1 x 60 menit</span><h3>TM7</h3><div class="meta">Individu · dikerjakan melalui Google Classroom</div><p style="margin:0">Telaah ulang bagian c–g (r3) dan tes formatif sub-cpmk 5.1.2</p></div></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><details class="acc"><summary>Daftar referensi MK PKKB</summary><ul class="ref"><li>1. American Heart Association. (2020). BLS Provider Manual. Dallas:
+AHA. <a href="https://cpr.heart.org/" target="_blank" rel="noopener">https://cpr.heart.org/</a></li><li>2. American Heart Association. (2020). Part 3: Adult basic and
+advanced life support: 2020 American Heart Association Guidelines for
+CPR and ECC. Circulation, 142(16_suppl_2). <a href="https://cpr.heart.org/" target="_blank" rel="noopener">https://cpr.heart.org/</a>
+(periksa edisi terbaru).</li><li>3. Anggraini, M., dkk. (2017). Bahan Ajar Rekam Medis dan Informasi
+Kesehatan: Klasifikasi, Kodefikasi Penyakit dan Masalah Terkait.
+Jakarta: Kementerian Kesehatan RI.</li><li>4. Badan Nasional Penanggulangan Bencana. (2008). Peraturan Kepala
+BNPB Nomor 10 Tahun 2008 tentang Pedoman Komando Tanggap Darurat
+Bencana. Jakarta: BNPB.
+<a href="https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf" target="_blank" rel="noopener">https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf</a></li><li>5. Diniyah Kholidah. (2026). Konsep Dasar Bencana dan Kebijakan PKKB
+[Slide kuliah]. Google Classroom PKKB, Poltekkes Kemenkes Malang.</li><li>6. Federal Emergency Management Agency. (2017). National Incident
+Management System (3rd ed.). Washington, DC: FEMA.
+<a href="https://www.fema.gov/emergency-managers/nims" target="_blank" rel="noopener">https://www.fema.gov/emergency-managers/nims</a></li><li>7. Indonesian Resuscitation Council (PERKI). (2021). Buku Panduan
+BLS. Jakarta: PERKI. <a href="http://www.perki.or.id/" target="_blank" rel="noopener">http://www.perki.or.id/</a></li><li>8. Interprofessional Education Collaborative. (2016). Core
+Competencies for Interprofessional Collaborative Practice: 2016 Update.
+Washington, DC: IPEC.
+<a href="https://www.ipecollaborative.org/ipec-core-competencies" target="_blank" rel="noopener">https://www.ipecollaborative.org/ipec-core-competencies</a></li><li>9. Jensen, J., &amp; Thompson, S. (2016). The incident command
+system: A literature review. Disasters, 40(1), 158–182.
+<a href="https://doi.org/10.1111/disa.12135" target="_blank" rel="noopener">https://doi.org/10.1111/disa.12135</a></li><li>10. Kementerian Kesehatan Republik Indonesia. (2019). Pedoman Teknis
+Penanggulangan Krisis Kesehatan Akibat Bencana. Jakarta: Kemenkes RI.
+<a href="https://www.kemkes.go.id/" target="_blank" rel="noopener">https://www.kemkes.go.id/</a></li><li>11. Kementerian Kesehatan Republik Indonesia. (2019). Peraturan
+Menteri Kesehatan Nomor 75 Tahun 2019 tentang Penanggulangan Krisis
+Kesehatan. Jakarta: Kemenkes RI. <a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>12. Kementerian Kesehatan Republik Indonesia. (2022). Buku Tinjauan
+Penanggulangan Krisis Kesehatan Tahun 2021. Jakarta: Kemenkes RI.
+<a href="https://pusatkrisis.kemkes.go.id/buku-tinjauan-penanggulangan-krisis-kesehatan-tahun-2021" target="_blank" rel="noopener">https://pusatkrisis.kemkes.go.id/buku-tinjauan-penanggulangan-krisis-kesehatan-tahun-2021</a></li><li>13. Kementerian Kesehatan Republik Indonesia. (2022). Peraturan
+Menteri Kesehatan Nomor 24 Tahun 2022 tentang Rekam Medis.
+<a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a> (periksa status berlaku).</li><li>14. Kementerian Kesehatan Republik Indonesia. (2023). Pedoman
+Nasional Penanggulangan Krisis Kesehatan. Jakarta: Kemenkes RI.
+<a href="https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan" target="_blank" rel="noopener">https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan</a></li><li>15. Naeem, A., Zaheer, Z., Tabassum, S., Nazir, A., &amp; Naeem, F.
+(2023). Diseases caused by floods with a spotlight on the present
+situation of unprecedented floods in Pakistan: A short communication.
+Annals of Medicine and Surgery, 85(6), 3209–3212.
+<a href="https://doi.org/10.1097/MS9.0000000000000404" target="_blank" rel="noopener">https://doi.org/10.1097/MS9.0000000000000404</a></li><li>16. Palang Merah Indonesia. (2019). Buku Panduan Pertolongan Pertama
+(First Aid). Jakarta: PMI. <a href="https://pmi.or.id/" target="_blank" rel="noopener">https://pmi.or.id/</a></li><li>17. Pan American Health Organization. (2015). Hospital safety index:
+Guide for evaluators (2nd ed.). Washington, DC: PAHO.
+<a href="https://iris.paho.org/handle/10665.2/31966" target="_blank" rel="noopener">https://iris.paho.org/handle/10665.2/31966</a></li><li>18. Poltekkes Kemenkes Malang. (2026). Panduan IPE PKKB 2026:
+Simulasi Klaster Kesehatan Bencana Banjir dan Tanah Longsor Waduk
+Selorejo (termasuk Revisi Peran Mahasiswa RMIK dan Tabel Pelaksanaan
+IPE). Dokumen internal, Google Classroom PKKB.</li><li>19. Rahmat, H. K. (2024). Manajemen Keorganisasian dalam Penanganan
+Tanggap Darurat Bencana. Jakarta: Penerbit Adab.</li><li>20. Republik Indonesia. (2007). Undang-Undang Nomor 24 Tahun 2007
+tentang Penanggulangan Bencana. Jakarta: Sekretariat Negara. Tersedia di
+JDIH BPK: <a href="https://peraturan.bpk.go.id/" target="_blank" rel="noopener">https://peraturan.bpk.go.id/</a></li><li>21. Republik Indonesia. (2008). Peraturan Pemerintah Nomor 21 Tahun
+2008 tentang Penyelenggaraan Penanggulangan Bencana. Jakarta:
+Sekretariat Negara.</li><li>22. Sphere Association. (2018). The Sphere Handbook (4th ed.).
+Geneva: Sphere Association.
+<a href="https://spherestandards.org/handbook-2018/" target="_blank" rel="noopener">https://spherestandards.org/handbook-2018/</a></li><li>23. Sunindya, B. R., &amp; Kholidah, D. (2026). Sistem Komando dan
+Pengorganisasian Dasar Bencana; Perencanaan PKKB; RHA dan SITREP [Slide
+kuliah dan suplemen]. Google Classroom PKKB, Poltekkes Kemenkes
+Malang.</li><li>24. United Nations Office for Disaster Risk Reduction. (2015). Sendai
+Framework for Disaster Risk Reduction 2015–2030. Geneva: UNDRR.
+<a href="https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030" target="_blank" rel="noopener">https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030</a></li><li>25. Utomo, E. (2026). Basic Life Support, Triage, Stabilisasi,
+Transportasi dan Evakuasi [Slide kuliah]. Google Classroom PKKB,
+Poltekkes Kemenkes Malang.</li><li>26. Utomo, E. (2026). Sistem Informasi dan Komunikasi dalam
+Penanggulangan Krisis Kesehatan; Kodefikasi Penyakit dan Tindakan Kasus
+Bencana [Slide kuliah]. Google Classroom PKKB, Poltekkes Kemenkes
+Malang.</li><li>27. Wager, K. A., Lee, F. W., &amp; Glaser, J. P. (2017). Health Care
+Information Systems: A Practical Approach for Health Care Management
+(4th ed.), Chapter 12. San Francisco: Jossey-Bass.</li><li>28. World Health Organization. (2010). Framework for Action on
+Interprofessional Education and Collaborative Practice. Geneva: WHO.
+<a href="https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice" target="_blank" rel="noopener">https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice</a></li><li>29. World Health Organization. (2010). International Statistical
+Classification of Diseases and Related Health Problems, 10th Revision
+(ICD-10), Version 2010. Geneva: WHO.
+<a href="https://icd.who.int/browse10/2010/en" target="_blank" rel="noopener">https://icd.who.int/browse10/2010/en</a></li><li>30. World Health Organization. (2013). Rapid health assessment
+protocols for emergencies. Geneva: WHO.
+<a href="https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1</a></li><li>31. World Health Organization. (2017). Emergency Response Framework
+(2nd ed.). Geneva: WHO.
+<a href="https://www.who.int/publications/i/item/9789241512299" target="_blank" rel="noopener">https://www.who.int/publications/i/item/9789241512299</a></li><li>32. World Health Organization. (2017). Hospital emergency response
+checklist. Geneva: WHO.
+<a href="https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3</a></li><li>33. Yuantari, M. G. C., dkk. (2019). Buku Ajar Manajemen Bencana.
+Jakarta: FKM AIPTKMI-Press.</li><li><em>Seluruh nama, lembaga, dan data pada contoh kasus dalam modul ini
+bersifat fiktif.</em></li></ul></details></div></section></main><footer><div class="wrap">Penanggulangan Krisis Kesehatan pada Bencana (RM541124) · Program Studi D3 Rekam Medis dan Informasi Kesehatan · Jurusan RMIK · Poltekkes Kemenkes Malang</div></footer><script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
+for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script></body></html>

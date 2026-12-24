@@ -1,0 +1,2479 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>E-Modul Praktikum 3 PKKB · Sub-CPMK 5.1.4</title><meta content="E-modul ajar berbasis web untuk mata kuliah Metodologi Penelitian Kesehatan program studi D3 Rekam Medis dan Informasi Kesehatan. Mahasiswa membaca materi per kegiatan belajar, menonton video, mengerjakan latihan pilihan ganda interaktif dengan umpan balik, serta melihat tes formatif dan tugas. Tampilan bergradasi tosca dengan kartu modul, tabel, dan diagram alur berpikir ilmiah. Mirip modul pembelajaran daring atau e-learning kampus." name="claude:search"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><style>
+:root{color-scheme:light dark;--bg:light-dark(#f3fbfa,#081716);--card:light-dark(#ffffff,#0f2422);--ink:light-dark(#0b2422,#e2f5f2);--mute:light-dark(#46625f,#a3c4bf);--line:light-dark(#c9ebe6,#1f3d3a);--o1:#115e59;--o2:#0d9488;--o3:#2dd4bf;--tint:light-dark(#e3f6f3,#132e2b);--acc:light-dark(#0f766e,#5eead4);--grad:linear-gradient(120deg,#115e59 0%,#0d9488 50%,#2dd4bf 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 14px}
+h3{font-size:19px;margin:26px 0 8px;color:var(--acc)}
+h4{font-size:16.5px;margin:18px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 8px;background:var(--card)}
+th{background:var(--grad);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:600}
+.mute{color:var(--mute)}
+details.acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--card)}
+details.acc>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal);list-style:none}
+details.acc>summary::before{content:"▸ ";}
+details.acc[open]>summary::before{content:"▾ ";}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>*:not(summary){margin-left:16px;margin-right:16px}
+td.grp{font-weight:700;background:light-dark(#e6f7f4,#12302d)}
+p.cap{font-weight:700;font-size:14px;margin:16px 0 6px}
+.hero.prak{background:linear-gradient(120deg,#134e4a 0%,#0f766e 45%,#14b8a6 100%)}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--acc)}.stack td:empty{display:none}}
+.hero{background:var(--grad);color:#fff;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.2),rgba(255,255,255,0) 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.back{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{background:rgba(255,255,255,.28)}
+.lbox{background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-left:auto}.logo{height:38px;width:auto;display:block}@media(max-width:480px){.logo{height:28px}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 40px;position:relative;z-index:1}
+.idn{margin:0 0 18px;font-size:15.5px;line-height:1.5}.idn p{margin:0;opacity:.95}.idn .mk{font-weight:800;font-size:17px;opacity:1}.idn .ps{white-space:nowrap;font-size:clamp(12.5px,1.9vw,15.5px)}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.by{margin:0 0 18px;font-size:16.5px}.by strong{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.start{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:#fff;color:#115e59;font-weight:800;text-decoration:none}
+.start:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:980px;margin:0 auto;scrollbar-width:thin}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--tint)}
+.nav a.on{background:var(--grad);color:#fff;border-color:transparent}
+@media(max-width:900px){.nav{position:static}}
+main section{padding:44px 0 8px}
+.box{border-radius:16px;padding:18px 20px;margin:14px 0 20px;background:var(--tint);border-left:5px solid var(--o2)}
+.box b.t{display:block;margin-bottom:6px;color:var(--acc)}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.ex{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--o3)}
+.case{background:var(--grad);color:#fff;border:0;border-radius:18px;padding:22px 24px}
+.case b.t{color:#fff;font-size:19px}
+.case ol{margin:8px 0 0;padding-left:22px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:6px}
+figure{margin:18px 0 24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:#46625f;margin-top:8px}
+.vid{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0 14px}
+.vid:hover{border-color:var(--o2)}
+.play{flex:none;width:112px;aspect-ratio:16/10;border-radius:12px;background:var(--grad);display:grid;place-items:center}
+.vid small{color:var(--mute);display:block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:10px 0 20px}
+.grid2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.grid2 b{display:block;color:var(--acc);margin-bottom:2px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0 8px}
+.flow div{flex:1 1 130px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.flow small{display:block;font-weight:500;font-size:13px;margin-top:4px;color:var(--mute)}
+.flow .hi{background:var(--grad)!important;color:#fff;border:0}.flow .hi small{color:#fff}
+.flow span{align-self:center;color:var(--acc);font-weight:800;font-size:20px;flex:none}
+.kbh{background:var(--grad);color:#fff;border-radius:20px;padding:20px 22px;margin:8px 0 18px}
+.kbh small{display:block;font-weight:700;opacity:.92;font-size:14px}
+.kbh h2{margin:4px 0 0;color:#fff}
+.kbh p{margin:8px 0 0;opacity:.95;font-size:15px}
+.task{background:var(--card);border:2px solid var(--o2);border-radius:18px;padding:20px 22px;margin:18px 0}
+.task .tag{display:inline-block;background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.task h3{margin:4px 0 6px}
+.task .meta{font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.lat{margin-top:26px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.q p{font-weight:600;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--tint)}
+.q input{margin-top:5px;accent-color:#0d9488;width:18px;height:18px;flex:none}
+.q label.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#0f2a1a)}
+.q label.no{border-color:#dc2626;background:light-dark(#fef2f2,#2c1111)}
+.fb{font-size:14.5px;border-radius:10px;padding:10px 12px;background:var(--tint);display:none}
+.fb.show{display:block}
+.score{font-weight:800;font-size:18px;color:var(--acc)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 6px 0 0}
+.btn:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.reveal{display:none;margin-top:10px;font-size:15px;background:var(--tint);border-radius:10px;padding:10px 12px}
+.reveal.show{display:block}
+.kbsep{border:0;border-top:2px dashed var(--line);margin:40px 0 0}
+.soon{background:var(--card);border:1px dashed var(--o2);border-radius:16px;padding:16px 18px;color:var(--mute)}
+.ref li{margin-bottom:10px;padding-left:2em;text-indent:-2em;list-style:none}
+.ref{padding:0}.ref a{overflow-wrap:anywhere}
+.rh{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:16px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ch{background:var(--grad);color:#fff;padding:14px 18px}
+.card .ch small{display:block;font-weight:700;font-size:13px;opacity:.92}
+.card .ch h3{color:#fff;margin:4px 0 0;font-size:18px;line-height:1.3}
+.card ul{list-style:none;padding:14px 18px 0;margin:0;font-size:14.5px}
+.card li{border-bottom:1px solid var(--line);padding:0 0 8px}
+.card .go{margin:auto 18px 18px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none}
+.card .go.off{background:var(--tint);color:var(--mute)}
+.dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
+.dl a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:0}
+.dl a.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.go.alt{background:var(--tint);color:var(--teal);border:1px solid var(--line)}
+.wbar{display:flex;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:6px 0 18px}
+.wbar span{padding:12px 10px;text-align:center}
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-left:3px solid var(--o2)}
+.tl li{position:relative;padding:0 0 14px 22px;margin:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{color:var(--acc);display:inline-block;min-width:96px}
+footer{background:var(--grad);color:#fff;margin-top:48px;padding:22px 0;font-size:14px}
+</style><style>
+figure{margin:18px 0}figure img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.lq{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;background:var(--card)}
+.lq p{margin:0}
+.dl{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none;margin:6px 8px 6px 0}
+.sh{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--acc);margin:28px 0 4px}
+td p{margin:0 0 6px}td p:last-child{margin:0}
+.lk table td{height:2.2em}
+</style></head><body>
+<header class="hero prak"><div class="wrap"><div class="top"><a class="back" href="../../index.html#praktikum">← Daftar Modul</a><span class="lbox"><img class="logo" src="../../logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
+<div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Praktikum MK Penanggulangan Krisis Kesehatan pada Bencana (Kode MK RM541124)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
+<h1>Pelayanan RMIK dan Data Bencana</h1><p class="by">Oleh: <strong>Diniyah Kholidah, SST, SGz, MPH.</strong></p>
+<div class="chips"><span class="chip">E-Modul Praktikum 3</span><span class="chip">Sub-CPMK 5.1.4</span><span class="chip">Pertemuan 12–13</span><span class="chip">2 Kegiatan</span></div>
+<a class="start" href="#tentang">Mulai praktikum</a> </div><div><svg class="art" viewBox="0 0 420 340" role="img" aria-label="Ilustrasi praktikum: tim lintas profesi, papan klip lembar kerja, dan tanda triage">
+<circle cx="210" cy="170" r="150" fill="rgba(255,255,255,.12)"/>
+<rect x="130" y="60" width="160" height="220" rx="16" fill="#fff"/><rect x="180" y="48" width="60" height="26" rx="8" fill="#99f6e4"/>
+<rect x="152" y="98" width="20" height="20" rx="4" fill="#ef4444"/><rect x="182" y="102" width="86" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="132" width="20" height="20" rx="4" fill="#eab308"/><rect x="182" y="136" width="70" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="166" width="20" height="20" rx="4" fill="#22c55e"/><rect x="182" y="170" width="80" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="200" width="20" height="20" rx="4" fill="#111827"/><rect x="182" y="204" width="60" height="10" rx="5" fill="#dcf5f1"/>
+<rect x="152" y="238" width="116" height="10" rx="5" fill="#5eead4"/>
+<circle cx="70" cy="120" r="22" fill="#fff"/><rect x="48" y="146" width="44" height="60" rx="18" fill="#fff"/>
+<circle cx="352" cy="130" r="22" fill="#fff"/><rect x="330" y="156" width="44" height="60" rx="18" fill="#fff"/>
+<path d="M96 170 Q120 160 128 170" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/><path d="M292 170 Q312 160 326 176" stroke="#fff" stroke-width="4" fill="none" stroke-dasharray="4 4"/>
+</svg></div></div></div></header>
+<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#teori" data-h="teori">Landasan Teori</a><a href="#metode" data-h="metode">Metode</a><a href="#kegiatan" data-h="kegiatan">Kegiatan</a><a href="#penilaian" data-h="penilaian">Penilaian</a><a href="#lk" data-h="lk">Lembar Kerja</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
+<main><section id="tentang"><div class="wrap"><h2>Tentang E-Modul Praktikum Ini</h2><p>E-modul praktikum ini memandu kegiatan praktikum Sub-CPMK 5.1.4 (TM 12–13). Isinya sama dengan Modul Praktikum PKKB D3 RMIK 2027 untuk Sub-CPMK ini, tanpa lampiran kunci dosen.</p><p class="cap"><strong>Tabel 1.4 Capaian Praktikum Sub-CPMK 5.1.4</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Rumusan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sub-CPMK</strong></td>
+<td>Sub-CPMK 5.1.4: Mahasiswa mampu menganalisis kebutuhan sistem
+pelayanan RMIK dalam situasi krisis dan bencana yang mencakup registrasi
+pasien massal, dokumentasi emergency, kodefikasi cepat, dan
+backup-recovery data dengan pendekatan manual dan digital secara tepat,
+akurat, dan sesuai standar profesi perekam medis (C4, A4, P3).</td>
+</tr>
+<tr>
+<td><strong>Bahan kajian</strong></td>
+<td>Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi;
+Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas</td>
+</tr>
+<tr>
+<td><strong>Indikator penilaian</strong></td>
+<td><p>1. Registrasi, dokumentasi, dan kodefikasi tepat waktu dan
+akurat; SOP ringkas aplikatif.</p>
+<p>2. Rekap data tiga pos akurat, duplikasi tertangani, dan laporan siap
+dipakai SITREP.</p></td>
+</tr>
+<tr>
+<td><strong>Kode taksonomi</strong></td>
+<td>C4 = menganalisis (kognitif); A4 = mengorganisasi nilai (afektif);
+P3 = melakukan keterampilan dengan tepat (psikomotor)</td>
+</tr>
+</tbody>
+</table></div><h3>Peta kegiatan praktikum</h3><div class="scroll"><table class="stack"><thead><tr><th>Kegiatan</th><th>Pertemuan</th><th>Judul</th><th>Waktu</th></tr></thead><tbody><tr><td>Kegiatan 1</td><td>TM12</td><td>Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi</td><td>170 menit</td></tr><tr><td>Kegiatan 2</td><td>TM13</td><td>Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas</td><td>170 menit</td></tr></tbody></table></div><p class="sh">Tujuan</p><ol type="1">
+<li><p>Melakukan registrasi korban massal dengan cepat dan akurat,
+termasuk korban tidak dikenal.</p></li>
+<li><p>Mendokumentasikan rekam medis darurat dan mengode diagnosis,
+penyebab luar, dan tindakan secara cepat.</p></li>
+<li><p>Menyusun SOP ringkas pelayanan RMIK bencana secara manual dan
+elektronik.</p></li>
+<li><p>Mengumpulkan, merekonsiliasi, dan mengagregasi data korban dari
+beberapa pos untuk pelaporan.</p></li>
+</ol><div class="box"><b class="t">Cara memakai e-modul praktikum</b><ol><li>Pelajari Landasan Teori dan Bab yang sesuai pada E-Modul Ajar sebelum praktikum.</li><li>Baca prosedur, sintaks, dan kasus pada bagian Kegiatan.</li><li>Isi lembar kerja dan logbook selama praktikum dengan waktu nyata.</li><li>Periksa hasil dengan daftar tilik, lalu unggah luaran ke Google Classroom.</li></ol></div><details class="acc"><summary>Tata tertib praktikum</summary><p><strong>1. Kehadiran dan Ketepatan Waktu</strong></p><ul>
+<li><p>Mahasiswa hadir tepat waktu sesuai jadwal dan mengisi daftar
+hadir setiap sesi.</p></li>
+<li><p>Mahasiswa yang terlambat lebih dari 10 menit tidak diperbolehkan
+mengikuti praktikum, kecuali dengan izin dosen atau pengawas
+praktikum.</p></li>
+</ul><p><strong>2. Pakaian dan Perlengkapan</strong></p><ul>
+<li><p>Mahasiswa mengenakan pakaian sopan dan rapi sesuai ketentuan
+institusi; pada praktik keterampilan (BLS, triage, evakuasi) memakai
+pakaian yang memudahkan gerak dan sepatu tertutup.</p></li>
+<li><p>Mahasiswa membawa perlengkapan yang dibutuhkan: laptop, buku
+catatan, alat tulis, dan modul praktikum ini.</p></li>
+</ul><p><strong>3. Penggunaan Perangkat dan Alat</strong></p><ul>
+<li><p>Perangkat komputer, manekin, AED latih, tandu, dan alat lain
+dipakai hanya untuk kegiatan praktikum.</p></li>
+<li><p>Mahasiswa menjaga kebersihan alat dan tidak memodifikasi atau
+menginstal program tanpa izin.</p></li>
+<li><p>Kerusakan akibat kelalaian menjadi tanggung jawab yang
+bersangkutan.</p></li>
+</ul><p><strong>4. Pelaksanaan Praktikum</strong></p><ul>
+<li><p>Mahasiswa mengikuti instruksi dosen atau PLP dengan tertib dan
+cermat, serta menyelesaikan tugas pada sesi praktikum.</p></li>
+<li><p>Dilarang menyalin pekerjaan orang lain tanpa izin
+(plagiarisme).</p></li>
+<li><p>Seluruh data kasus adalah fiktif; dilarang memotret atau menyalin
+data pasien nyata.</p></li>
+</ul><p><strong>5. Keselamatan, Keamanan, dan Kerapian</strong></p><ul>
+<li><p>Mahasiswa mengutamakan keselamatan diri, teman, dan manekin;
+hentikan latihan bila ada yang cedera atau tidak nyaman.</p></li>
+<li><p>Mahasiswa menjaga keamanan data hasil pekerjaan, lalu merapikan
+tempat kerja setelah praktikum.</p></li>
+</ul><p><strong>6. Kedisiplinan dan Etika</strong></p><ul>
+<li><p>Mahasiswa bersikap sopan, tidak mengganggu jalannya praktikum,
+dan menghormati dosen, PLP, serta teman.</p></li>
+</ul><p><strong>7. Sanksi</strong></p><ul>
+<li><p>Pelanggaran dapat dikenai peringatan, pengurangan nilai, hingga
+dilarang mengikuti praktikum berikutnya.</p></li>
+<li><p>Pelanggaran berat seperti perusakan alat atau plagiarisme
+diproses sesuai kebijakan institusi.</p></li>
+</ul></details><details class="acc"><summary>Format laporan praktikum</summary><p><strong>LAPORAN PELAKSANAAN PRAKTIKUM</strong></p><p><strong>MATA KULIAH PENANGGULANGAN KRISIS KESEHATAN PADA
+BENCANA</strong></p><p>Disusun oleh: Nama / Kelompok</p><p><strong>PROGRAM STUDI D3 RMIK, JURUSAN REKAM MEDIS DAN INFORMASI
+KESEHATAN, POLTEKKES KEMENKES MALANG</strong></p><p>&lt;&lt;Tahun&gt;&gt;</p><ol type="1">
+<li><p><strong>Sub Capaian Pembelajaran Mata Kuliah (Bahan
+Kajian):</strong> tuliskan sub-CPMK dari kegiatan yang dikerjakan (lihat
+Tabel 1.2).</p></li>
+<li><p><strong>Capaian Pembelajaran Praktikum (indikator pada
+RPS):</strong> tuliskan indikator kegiatan (lihat Bab I bagian
+C).</p></li>
+<li><p><strong>Tujuan Praktikum:</strong> tulis tujuan praktikum yang
+dikerjakan.</p></li>
+<li><p><strong>Alat dan Bahan:</strong> daftar alat dan bahan yang
+dipakai.</p></li>
+<li><p><strong>Dasar Teori:</strong> ringkasan teori dengan
+sitasi.</p></li>
+<li><p><strong>Prosedur:</strong> tahapan pada lembar kerja, dapat
+digambar sebagai bagan alir (flow chart); sertakan waktu nyata dari
+logbook.</p></li>
+<li><p><strong>Hasil (indikator capaian):</strong> capaian yang
+diharapkan.</p></li>
+<li><p><strong>Kegiatan Praktikum:</strong> tabel Nomor, Materi, Sifat
+Kegiatan, dan Tanggal.</p></li>
+<li><p><strong>Hasil Praktikum:</strong> hasil nyata, mengacu pada butir
+7.</p></li>
+<li><p><strong>Kesimpulan:</strong> tujuan praktikum tercapai atau tidak
+tercapai (capaian pembelajaran praktikum).</p></li>
+</ol><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Sub-CPMK</th>
+<th>Materi</th>
+<th>Sifat kegiatan</th>
+<th>Tanggal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5.1.2</td>
+<td>Pemetaan Sistem Komando Insiden (ICS)</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>5.1.2</td>
+<td>Menyusun Rencana Kontinjensi dan HERP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>5.1.2</td>
+<td>Sistem RHA dan SITREP</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>5.1.2</td>
+<td>Integrasi Sistem Respons Bencana: Presentasi Portofolio</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>5.1.3</td>
+<td>Simulasi dan Evaluasi Prosedur Basic Life Support</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>5.1.3</td>
+<td>Simulasi Triage, Stabilisasi, Transportasi, dan Evakuasi Korban
+Bencana</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>5.1.4</td>
+<td>Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>5.1.4</td>
+<td>Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>5.1.5</td>
+<td>Tugas 2: Analisis Peran Profesi Kesehatan dan PMIK dalam Kolaborasi
+Interprofesional</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>10</td>
+<td>5.1.5</td>
+<td>Latihan Kolaborasi Interprofesional dengan HCC (Health Crisis
+Collab) dan Final Practice</td>
+<td>Kelompok</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="teori"><div class="wrap"><div class="kbh"><small>Landasan Teori · Sub-CPMK 5.1.4</small><h2>Pelayanan RMIK dan Data Bencana</h2></div><p>Bagian ini merangkum teori Sub-CPMK 5.1.4 menurut bahan kajian RPS:
+sistem informasi kesehatan dan komunikasi pada bencana, pelayanan RMIK,
+registrasi, dokumentasi, dan kodefikasi cepat, serta pengelolaan data
+dan informasi kesehatan. Penjelasan lengkap tersedia pada Modul Ajar
+PKKB (Sub-CPMK 5.1.4).</p><h3 id="d.1-sistem-informasi-kesehatan-normal-dan-darurat">D.1 Sistem
+Informasi Kesehatan Normal dan Darurat</h3><p>Sistem informasi kesehatan (SIK) pada kondisi normal mengutamakan
+kelengkapan dan kesinambungan data. Pada bencana, SIK menuntut tiga
+prinsip: <strong>Speed</strong> (data cepat tersedia),
+<strong>Accuracy</strong> (diverifikasi bertahap), dan
+<strong>Security</strong> (diakses hanya oleh yang berwenang) (Wager et
+al., 2017).</p><p>Tantangan utama saat bencana adalah listrik dan jaringan terputus,
+korban tidak teridentifikasi, duplikasi data, dan isu privasi. Tantangan
+ini langsung menjadi tugas PMIK di lapangan.</p><h3 id="d.2-teknologi-komunikasi-untuk-koordinasi-tim">D.2 Teknologi
+Komunikasi untuk Koordinasi Tim</h3><p class="cap"><strong>Tabel 3.1 Tingkat Komunikasi Darurat</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tingkat</th>
+<th>Jenis</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tier 1 (utama)</td>
+<td>Digital terintegrasi</td>
+<td>SIMRS, aplikasi pelaporan, grup pesan terstruktur</td>
+</tr>
+<tr>
+<td>Tier 2 (alternatif)</td>
+<td>Komunikasi seluler</td>
+<td>Telepon, SMS, pesan instan</td>
+</tr>
+<tr>
+<td>Tier 3 (cadangan)</td>
+<td>Radio dan satelit</td>
+<td>HT, radio VHF/UHF, VSAT, jaringan radio komunitas</td>
+</tr>
+<tr>
+<td>Tier 4 (manual)</td>
+<td>Sistem manual</td>
+<td>Kurir, papan informasi, formulir kertas</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: diolah dari Modul Ajar PKKB (Sub-CPMK 5.1.4) dan Wager et
+al. (2017).</em></p><p>Pesan harus tepat, jelas, dan konsisten agar tidak menimbulkan
+kepanikan atau rumor. Pahami alur pelaporan (siapa melapor kepada siapa)
+agar data tidak tercecer.</p><h3 id="d.3-pelayanan-rmik-dalam-situasi-bencana">D.3 Pelayanan RMIK
+dalam Situasi Bencana</h3><p><strong>Registrasi dan identifikasi korban massal:</strong> gelang
+identitas atau label triage pada setiap korban; formulir registrasi
+darurat pracetak dan buku register bernomor urut; nomor RM sementara
+yang kemudian dikaitkan dengan identitas definitif. Untuk korban tidak
+dikenal, catat perkiraan usia, jenis kelamin, ciri fisik, dan tempat
+ditemukan. Bila sistem digital gagal, catat di kertas lalu input
+ulang.</p><p><strong>Dokumentasi darurat:</strong> rekam medis ringkas memuat
+waktu kejadian dan kedatangan, keluhan, tanda vital, tindakan, dan
+kondisi saat dirujuk; setiap tindakan diberi tanggal, jam, dan
+penanggung jawab; salinan diberikan kepada tim klinis, pos tracing, dan
+rekap.</p><p><strong>Distribusi dan penelusuran (tracing):</strong> register
+korban dari setiap pos dirangkum berkala ke pos tracing agar keluarga
+dapat mencari anggota keluarganya. Informasi mengikuti prosedur
+kerahasiaan: konfirmasi keberadaan dan kondisi umum sesuai kewenangan,
+tanpa membuka diagnosis rinci kepada pihak yang tidak berhak (Kemenkes,
+2022).</p><h3 id="d.4-kodefikasi-cepat-kasus-bencana">D.4 Kodefikasi Cepat Kasus
+Bencana</h3><p>Kodefikasi cepat memakai daftar kode prioritas yang disiapkan
+sebelumnya (pre-defined code list) agar kodefikasi tidak menghambat
+pelayanan, lalu disempurnakan setelah situasi tenang. Kodefikasi memuat
+diagnosis (ICD-10), penyebab luar kejadian (ICD-10 Bab XX), dan tindakan
+(ICD-9-CM) (WHO, 2010).</p><p class="cap"><strong>Tabel 3.2 Contoh Kodefikasi Kasus Bencana
+(fiktif)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Situasi</th>
+<th>Diagnosis utama</th>
+<th>Penyebab luar</th>
+<th>Tindakan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Korban gempa, patah tulang tibia</td>
+<td>S82.2</td>
+<td>X34 (korban gempa bumi)</td>
+<td>Debridement luka 86.22; fiksasi eksternal 78.17</td>
+</tr>
+<tr>
+<td>Korban banjir, nyaris tenggelam</td>
+<td>T75.1</td>
+<td>X38 (korban banjir)</td>
+<td>RJP 99.60</td>
+</tr>
+<tr>
+<td>Korban longsor, luka robek paha</td>
+<td>S71.0</td>
+<td>X36 (longsor dan pergerakan tanah)</td>
+<td>Penjahitan sesuai tindakan</td>
+</tr>
+<tr>
+<td>Penyintas dengan stres pascatrauma</td>
+<td>F43.1</td>
+<td>Sesuai kejadian</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div><p class="src"><em>Sumber: contoh pembelajaran dari Modul Ajar PKKB (Sub-CPMK
+5.1.4). Verifikasi selalu dengan ICD-10 dan ICD-9-CM yang
+berlaku.</em></p><p><strong>Catatan penting:</strong> kode penyebab luar dipilih sesuai
+jenis bencana: gempa bumi X34, letusan gunung api X35, banjir X38, dan
+longsor X36. Slide Classroom menuliskan X36 untuk banjir dan X38 untuk
+letusan gunung api; gunakan kode yang benar dan konfirmasikan pada buku
+ICD-10 yang berlaku di institusi.</p><h3 id="d.5-pengelolaan-data-dan-informasi-kesehatan">D.5 Pengelolaan
+Data dan Informasi Kesehatan</h3><ul>
+<li><p><strong>Pengumpulan data korban:</strong> jumlah, kategori
+triage, lokasi, tujuan rujukan, dan status (rawat, rujuk, pulang,
+meninggal).</p></li>
+<li><p><strong>Sistem pelacakan pasien:</strong> satu sumber kebenaran
+data dan riwayat perpindahan korban antarpos dan
+antarfasilitas.</p></li>
+<li><p><strong>Agregasi dan analisis cepat:</strong> tabel rekap per
+periode, lokasi, dan jenis cedera atau penyakit untuk SITREP.</p></li>
+<li><p><strong>Pelaporan:</strong> kepada dinas kesehatan, pos komando,
+dan mitra dengan format dan jadwal yang disepakati.</p></li>
+<li><p><strong>Rekonsiliasi pascabencana:</strong> menyatukan data dari
+banyak pos, menghapus duplikasi, dan memperbarui identitas.</p></li>
+</ul><h3 id="d.6-backup-keamanan-dan-kerahasiaan-data">D.6 Backup, Keamanan,
+dan Kerahasiaan Data</h3><ul>
+<li><p><strong>Strategi 3-2-1:</strong> tiga salinan data, dua jenis
+media, satu salinan di lokasi lain.</p></li>
+<li><p><strong>Sebelum bencana:</strong> backup otomatis (cloud dan
+lokal) dan prosedur manual yang dilatih.</p></li>
+<li><p><strong>Saat sistem lumpuh:</strong> pencatatan manual,
+pengamanan fisik berkas, dan rekonstruksi dari sumber sekunder.</p></li>
+<li><p><strong>Kerahasiaan:</strong> informasi tetap dilindungi menurut
+peraturan yang berlaku; pelepasan informasi tanpa persetujuan pasien
+hanya pada keadaan yang diatur dan harus didokumentasikan (Kemenkes,
+2022).</p></li>
+</ul></div></section><hr class="kbsep"><section id="metode"><div class="wrap"><h2>Metode dan Luaran Pembelajaran</h2><p>Kegiatan 1 memakai Project Based Learning (PjBL); Kegiatan 2 memakai
+Project Based Learning (PjBL). Pengorganisasian kegiatan:</p><ul>
+<li><p>Kelompok 4–5 mahasiswa; peran bergilir: petugas registrasi,
+petugas dokumentasi dan kode, petugas distribusi data, dan penanggung
+jawab backup.</p></li>
+<li><p>Dua mode kerja: manual (kertas) dan digital (spreadsheet atau
+SIMRS latih).</p></li>
+<li><p>Gunakan data fiktif seluruhnya.</p></li>
+</ul><p class="cap"><strong>Tabel 3.3 Sintaks Pembelajaran Sub-CPMK 5.1.4</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Tahap</th>
+<th>Kegiatan 1</th>
+<th>Kegiatan 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penentuan pertanyaan dan luaran proyek</td>
+<td>Penentuan pertanyaan dan luaran proyek</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Perencanaan proyek</td>
+<td>Perencanaan proyek</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pelaksanaan dan pemantauan proyek</td>
+<td>Pelaksanaan dan pemantauan proyek</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi produk dan evaluasi</td>
+<td>Presentasi produk dan evaluasi</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+</tr>
+</tbody>
+</table></div><h3>Luaran praktikum</h3><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Kegiatan</th>
+<th>Luaran</th>
+<th>Nama berkas PDF</th>
+</tr>
+</thead>
+<tbody>
+
+
+
+
+
+
+<tr>
+<td>7</td>
+<td>5.1.4-1: Registrasi Korban Massal dan Pengendalian Mutu Data
+Registrasi</td>
+<td>formulir registrasi terisi; daftar kode; SOP ringkas; laporan
+praktikum</td>
+<td>Kelompok_P514_Kegiatan1.pdf</td>
+</tr>
+<tr>
+<td>8</td>
+<td>5.1.4-2: Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi
+Berkas</td>
+<td>tabel rekap dan rekonsiliasi; draf laporan data; laporan
+praktikum</td>
+<td>Kelompok_P514_Kegiatan2.pdf</td>
+</tr>
+
+
+</tbody>
+</table></div></div></section><hr class="kbsep"><section id="kegiatan"><div class="wrap"><div class="kbh"><small>Kegiatan Praktikum · Sub-CPMK 5.1.4</small><h2>Pelayanan RMIK dan Data Bencana</h2><p>2 kegiatan · TM 12–13</p></div><h3 id="judul-praktikum-2">1. Judul Praktikum</h3><p>Pelayanan RMIK dan Pengelolaan Data Informasi Kesehatan pada
+Bencana.</p><p class="cap"><strong>Tabel 4.16 Identitas Kegiatan Sub-CPMK 5.1.4</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kegiatan</th>
+<th>Metode</th>
+<th>Waktu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kegiatan 1: Registrasi Korban Massal dan Pengendalian Mutu Data
+Registrasi</td>
+<td>Project Based Learning (PjBL)</td>
+<td>170 menit (praktik) + tugas R4</td>
+</tr>
+<tr>
+<td>Kegiatan 2: Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi
+Berkas</td>
+<td>Project Based Learning (PjBL)</td>
+<td>170 menit (praktik) + tugas R4</td>
+</tr>
+</tbody>
+</table></div><h3 id="materi-2">2. Materi</h3><p><strong>Kegiatan 1: Registrasi Korban Massal dan Pengendalian Mutu
+Data Registrasi.</strong> Menelaah skenario pasien bencana, mengisi
+formulir registrasi darurat korban massal, mengendalikan mutu data
+registrasi (kelengkapan, keakuratan, duplikasi, korban tanpa identitas),
+dan memutakhirkan data setelah identitas diketahui.</p><p><strong>Kegiatan 2: Rekam Medis Darurat, Kodefikasi ICD-10, dan
+Rekapitulasi Berkas.</strong> Mengisi rekam medis darurat ringkas (RM
+Emergency Mini), menentukan kode diagnosis ICD-10 dan kode penyebab
+luar, menyusun daftar periksa kelengkapan berkas rekam medis, serta
+menyusun rekapitulasi dan rekonsiliasi data korban.</p><h3 id="alat-dan-bahan-2">3. Alat dan Bahan</h3><p><strong>Kegiatan 1: Registrasi Korban Massal dan Pengendalian Mutu
+Data Registrasi</strong></p><ul>
+<li><p>Formulir registrasi korban darurat (pracetak)</p></li>
+<li><p>Buku register bernomor dan stiker label nomor RM</p></li>
+<li><p>Gelang identitas dan alat tulis</p></li>
+<li><p>Buku ICD-10 dan ICD-9-CM atau akses browser ICD</p></li>
+<li><p>Spreadsheet untuk mode digital</p></li>
+<li><p>Lembar Kerja Praktikum 1 (Lampiran 3)</p></li>
+</ul><p><strong>Kegiatan 2: Rekam Medis Darurat, Kodefikasi ICD-10, dan
+Rekapitulasi Berkas</strong></p><ul>
+<li><p>Data tiga pos (di bawah)</p></li>
+<li><p>Spreadsheet</p></li>
+<li><p>Format rekap dan format permintaan tracing</p></li>
+<li><p>Lembar Kerja Praktikum 2 (Lampiran 3)</p></li>
+</ul><h3 id="prosedur-2">4. Prosedur</h3><p>Setiap kegiatan dikerjakan mengikuti tahap sintaks. Kolom *Menit ke-*
+menunjukkan rentang waktu setiap tahap, sedangkan kolom *Durasi*
+menunjukkan lama unjuk kerja pada tahap itu. Waktu ini bukan total
+durasi praktikum. Mahasiswa memakainya untuk mengisi logbook (Lampiran
+2) dan menulis kronologi pada laporan. Tahap yang belum selesai
+diselesaikan di luar jam praktikum sebelum batas pengumpulan.</p><p><strong>Kegiatan 1: Registrasi Korban Massal dan Pengendalian Mutu
+Data Registrasi (170 menit)</strong></p><p class="cap"><strong>Tabel 4.17 Sintaks dan Prosedur Unjuk Kerja 5.1.4 Kegiatan
+1</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Penentuan pertanyaan dan luaran proyek</td>
+<td>1–35</td>
+<td>35</td>
+<td>Membaca kasus, menetapkan pertanyaan dan luaran</td>
+<td>Menjelaskan proyek dan kriteria</td>
+<td>Rencana luaran</td>
+</tr>
+<tr>
+<td>2. Perencanaan proyek</td>
+<td>36–75</td>
+<td>40</td>
+<td>Merancang formulir atau alur dan membagi tugas</td>
+<td>Memfasilitasi perancangan</td>
+<td>Rancangan awal</td>
+</tr>
+<tr>
+<td>3. Pelaksanaan dan pemantauan proyek</td>
+<td>76–115</td>
+<td>40</td>
+<td>Membuat dan menguji produk dengan data kasus: formulir registrasi
+terisi</td>
+<td>Memantau kemajuan</td>
+<td>Produk dan formulir registrasi terisi</td>
+</tr>
+<tr>
+<td>4. Presentasi produk dan evaluasi</td>
+<td>116–170</td>
+<td>55</td>
+<td>Mempresentasikan produk, menerima masukan</td>
+<td>Umpan balik dan penilaian rubrik</td>
+<td>Catatan masukan</td>
+</tr>
+<tr>
+<td>5. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, mengunggah ke Google
+Classroom: daftar kode; SOP ringkas; laporan praktikum</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Kegiatan 2: Rekam Medis Darurat, Kodefikasi ICD-10, dan
+Rekapitulasi Berkas (170 menit)</strong></p><p class="cap"><strong>Tabel 4.18 Sintaks dan Prosedur Unjuk Kerja 5.1.4 Kegiatan
+2</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>Tahap sintaks</th>
+<th>Menit ke-</th>
+<th>Durasi (menit)</th>
+<th>Unjuk kerja mahasiswa</th>
+<th>Peran dosen/PLP</th>
+<th>Bukti untuk logbook dan laporan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Penentuan pertanyaan dan luaran proyek</td>
+<td>1–50</td>
+<td>50</td>
+<td>Membaca kasus, menetapkan pertanyaan dan luaran</td>
+<td>Menjelaskan proyek dan kriteria</td>
+<td>Rencana luaran</td>
+</tr>
+<tr>
+<td>2. Perencanaan proyek</td>
+<td>51–90</td>
+<td>40</td>
+<td>Merancang formulir atau alur dan membagi tugas</td>
+<td>Memfasilitasi perancangan</td>
+<td>Rancangan awal</td>
+</tr>
+<tr>
+<td>3. Pelaksanaan dan pemantauan proyek</td>
+<td>91–120</td>
+<td>30</td>
+<td>Membuat dan menguji produk dengan data kasus: tabel rekap dan
+rekonsiliasi</td>
+<td>Memantau kemajuan</td>
+<td>Produk dan tabel rekap dan rekonsiliasi</td>
+</tr>
+<tr>
+<td>4. Presentasi produk dan evaluasi</td>
+<td>121–170</td>
+<td>50</td>
+<td>Mempresentasikan produk, menerima masukan</td>
+<td>Umpan balik dan penilaian rubrik</td>
+<td>Catatan masukan</td>
+</tr>
+<tr>
+<td>5. Tindak lanjut: laporan dan logbook (R4)</td>
+<td>–</td>
+<td>di luar jam tatap muka</td>
+<td>Menyusun laporan, melengkapi logbook, mengunggah ke Google
+Classroom: draf laporan data; laporan praktikum</td>
+<td>Menilai dengan rubrik</td>
+<td>Laporan dan logbook di Google Classroom</td>
+</tr>
+<tr>
+<td><strong>Jumlah waktu tatap muka</strong></td>
+<td></td>
+<td><strong>170</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="langkah-langkah-2">5. Langkah-langkah</h3><p><strong>Kegiatan 1: Registrasi Korban Massal dan Pengendalian Mutu
+Data Registrasi</strong></p><ol type="1">
+<li><p>Briefing: dosen menjelaskan tujuan, alur, dan pembagian skenario
+(15 menit).</p></li>
+<li><p>Membaca dan menganalisis skenario pasien: identitas, kondisi,
+kategori triage, dan data yang dibutuhkan registrasi (20
+menit).</p></li>
+<li><p>Mengisi formulir registrasi darurat dengan data skenario (40
+menit).</p></li>
+<li><p>Pengendalian mutu data registrasi: memeriksa kelengkapan dan
+konsistensi, menetapkan penanganan data yang belum lengkap atau
+terduplikasi (40 menit).</p></li>
+<li><p>Diskusi kelompok dan presentasi singkat, termasuk membandingkan
+temuan dengan skenario kelompok lain (30 menit).</p></li>
+<li><p>Finalisasi lembar kerja dan pengumpulan (25 menit).</p></li>
+</ol><p><strong>Kegiatan 2: Rekam Medis Darurat, Kodefikasi ICD-10, dan
+Rekapitulasi Berkas</strong></p><ol type="1">
+<li><p>Briefing dan pembagian skenario (15 menit).</p></li>
+<li><p>Mengisi RM Emergency Mini berdasarkan skenario (35
+menit).</p></li>
+<li><p>Koding diagnosis dan penyebab luar dengan ICD-10 (40
+menit).</p></li>
+<li><p>Menyusun daftar periksa kelengkapan berkas rekam medis dan
+rekapitulasi data (30 menit).</p></li>
+<li><p>Diskusi dan refleksi, termasuk membandingkan temuan dengan
+skenario kelompok lain (25 menit).</p></li>
+<li><p>Finalisasi lembar kerja dan pengumpulan (25 menit).</p></li>
+</ol><h3 id="kasus-2">6. Kasus</h3><p>Kasus berikut ditugaskan kepada mahasiswa. Baca seluruh kasus dengan
+teliti, kerjakan semua tugas secara berurutan, dan kumpulkan luaran
+sesuai ketentuan. Nama, lembaga, dan data pada kasus bersifat
+<strong>fiktif</strong>.</p><p><strong>Kasus Kegiatan 1: Kasus Contoh (kunci dosen): Pos Pelayanan
+Pascagempa (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Pukul 09.00 pos pelayanan pascagempa menerima delapan korban dalam 20
+menit. Satu korban (Korban A) adalah perempuan dewasa yang tidak sadar
+dan tidak membawa identitas. Listrik pos padam sehingga registrasi harus
+dimulai secara manual; laptop dengan baterai dua jam tersedia sebagai
+cadangan. Empat dari delapan korban sudah ditangani dan perlu
+didokumentasikan serta dikode:</p><p class="cap"><strong>Tabel 4.19 Data Kasus 5.1.4 Kegiatan 1</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Korban</th>
+<th>Kejadian dan tindakan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Patah tulang batang tibia akibat gempa saat di rumah; dilakukan
+debridement luka dan pemasangan fiksasi eksternal</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Nyaris tenggelam di banjir; dilakukan RJP dan korban selamat</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Luka robek paha akibat tertimpa material longsor</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Luka bakar derajat 2 pada tangan akibat letusan gunung api</td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Buat register delapan korban: nomor rekam medis sementara, waktu
+datang, identitas atau ciri (tulis "tidak diketahui" bila belum ada),
+dan kategori triage bila diketahui.</p></li>
+<li><p>Tentukan cara mengidentifikasi Korban A tanpa melanggar privasi
+dan cara memperbarui datanya bila identitas diketahui kemudian.</p></li>
+<li><p>Buat dokumentasi darurat ringkas untuk empat korban yang sudah
+ditangani.</p></li>
+<li><p>Tentukan kode diagnosis (ICD-10), kode penyebab luar, dan kode
+tindakan (ICD-9-CM) untuk keempat korban.</p></li>
+<li><p>Kerjakan registrasi pada mode manual dahulu, lalu salin ke format
+digital (spreadsheet) dan bandingkan waktu yang dibutuhkan.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 1 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Register korban (manual dan digital).</p></li>
+<li><p>Lembar Kerja Praktikum 1 yang terisi.</p></li>
+<li><p>Laporan proyek dan logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Skenario Kelompok (Kasus Utama)</strong></p><p>Kasus berikut berlatar erupsi Gunung Semeru, Kabupaten Lumajang (4
+Desember 2024), dengan RS dr. Haryoto sebagai fasilitas rujukan. Setiap
+kelompok mengerjakan satu skenario yang ditetapkan dosen, sehingga
+antarkelompok menelaah pasien yang berbeda. Hasil tiap kelompok
+dipresentasikan agar kelompok lain memperoleh wawasan dari skenario
+lain. Kasus pada bagian Kasus di atas adalah kasus contoh dengan kunci
+untuk dosen.</p><div class="box"><b class="t">Skenario 1: Bapak Hartono Wibowo</b>
+<p><strong>Nama Lengkap:</strong> Hartono Wibowo</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Laki-laki / 52 tahun</p>
+<p><strong>Alamat:</strong> Dusun Curah Kobokan, Desa Supiturang,
+Kecamatan Pronojiwo, Lumajang</p>
+<p><strong>Pekerjaan:</strong> Petani / Warga terdampak erupsi
+langsung</p>
+<p><strong>Waktu Masuk Posko:</strong> 4 Desember 2024, pukul 07.32 WIB
+– dibawa oleh Tim SAR</p>
+<p>Bapak Hartono Wibowo ditemukan oleh Tim SAR dalam kondisi tidak sadar
+di tepi Sungai Besuk Kobokan, sekitar 500 meter dari area yang dilalui
+awan panas guguran. Saat ditemukan, pasien terlentang di tanah dengan
+tanda-tanda terkena paparan awan panas: bulu mata dan alis terbakar,
+rambut hangus di bagian depan, tangan dan lengan bawah melepuh. Wajah
+tampak kemerahan dengan beberapa area lepuhan. Pakaian bagian depan
+hangus.</p>
+<p>Saat tiba di posko RS dr. Haryoto, pasien dalam kondisi tidak sadar
+(GCS: E1V1M2). Dari pemeriksaan awal: tekanan darah tidak terukur
+(hipotensi berat), denyut nadi 130x/menit lemah dan tidak teratur, napas
+32x/menit dengan suara stridor (indikasi cedera inhalasi), saturasi
+oksigen 78% (sangat rendah). Terdengar suara napas kasar dan pasien
+mengeluarkan sputum bercampur jelaga hitam.</p>
+<p>Temuan luka bakar: wajah dan leher (9% TBSA, derajat 2–3), dada
+bagian depan (9% TBSA, derajat 2–3), kedua lengan bawah dan tangan (9%
+TBSA, derajat 2). Total estimasi luka bakar: 27% TBSA. Selain luka
+bakar, ditemukan fraktur tertutup radius kiri (kemungkinan akibat
+terjatuh saat berusaha melarikan diri). Dari anamnesis kepada keluarga
+yang berhasil dihubungi, diketahui pasien memiliki riwayat Diabetes
+Mellitus tipe 2 sejak 8 tahun lalu, rutin konsumsi Metformin 500 mg
+2x/hari. Tidak ada riwayat alergi obat.</p>
+<p>Tindakan yang diberikan: resusitasi cairan agresif (cairan kristaloid
+sesuai formula Parkland untuk luka bakar), intubasi endotrakeal untuk
+mengamankan jalan napas, pemasangan kateter urin, perawatan luka bakar
+lapis pertama (debridement dan balut steril), pemasangan bidai pada
+radius kiri. Pasien diputuskan masuk ICU untuk observasi ketat.
+Prognosis: dubia ad malam.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter IGD: (1) Luka bakar thermal 27% TBSA derajat 2–3
+akibat awan panas erupsi gunung berapi, (2) Inhalation injury / cedera
+saluran napas akibat inhalasi gas panas, (3) Fraktur radius kiri
+tertutup, (4) Syok hipovolemik, (5) Diabetes Mellitus tipe 2 sebagai
+penyakit penyerta</p>
+<p>Tindakan: Intubasi, resusitasi cairan, perawatan luka bakar, bidai
+radius</p>
+<p>Kondisi keluar dari IGD: Masuk ICU</p></div><div class="box"><b class="t">Skenario 2: Ibu Sari Dewi Rahayu</b>
+<p><strong>Nama Lengkap:</strong> Sari Dewi Rahayu</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Perempuan / 34 tahun</p>
+<p><strong>Alamat:</strong> Desa Sumberwuluh, Kecamatan Candipuro,
+Lumajang</p>
+<p><strong>Pekerjaan:</strong> Karyawan swasta / ibu rumah tangga</p>
+<p><strong>Waktu Masuk Posko:</strong> 4 Desember 2024, pukul 09.15 WIB
+– datang sendiri diantar suami</p>
+<p>Ibu Sari datang ke IGD RS dr. Haryoto dalam keadaan sadar namun
+tampak kesakitan dan sangat cemas. Ia adalah warga Desa Sumberwuluh yang
+berhasil melarikan diri saat sirine peringatan dini berbunyi, namun
+sempat jatuh dan terguling di lereng jalan saat berlari menghindari abu
+vulkanik yang turun lebat. Tangan kanan memegangi lengan kiri dengan
+wajah menyeringai kesakitan. Kaki kiri tampak bengkak di bagian bawah
+lutut.</p>
+<p>Pemeriksaan fisik: Kesadaran composmentis (GCS 15), tekanan darah
+100/70 mmHg, nadi 98x/menit, napas 20x/menit, suhu 37.2°C. Pemeriksaan
+ekstremitas: nyeri tekan (+) pada pertengahan os radius-ulna sinistra,
+deformitas ringan, ROM terbatas karena nyeri, tidak ada luka terbuka
+(fraktur tertutup). Pada tungkai kiri: nyeri tekan (+) pada tibia bagian
+proksimal, pembengkakan local, memar kebiruan, krepitasi (+) pada
+palpasi. Luka abrasi di lutut kiri dan siku kiri.</p>
+<p>Pemeriksaan penunjang: Rontgen antebrachii sinistra AP-Lateral:
+tampak fraktur os radius sinistra 1/3 tengah, undisplaced. Rontgen
+cruris sinistra AP-Lateral: tampak fraktur tibia proksimal sinistra
+dengan sedikit displacement. Hasil laboratorium: Hb 12.1 g/dL, trombosit
+198.000/µL, leukosit 11.200/µL (sedikit meningkat karena stres akut),
+fungsi ginjal dan hati normal.</p>
+<p>Tindakan: Pemasangan bidai gips pada lengan kiri, pemasangan long
+posterior slab pada kaki kiri, analgetik intravena (ketorolac 30 mg IV),
+perawatan luka abrasi, konsultasi ortopedi. Dokter ortopedi menyarankan
+tindakan operasi fiksasi internal (ORIF) untuk fraktur tibia proksimal
+dijadwalkan dalam 24–48 jam (operasi semi-elektif). Pasien dirawat inap
+di bangsal bedah untuk persiapan operasi. Tidak ada riwayat penyakit
+sebelumnya. Tidak sedang hamil.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Fraktur os radius sinistra 1/3 tengah tertutup
+(akibat terjatuh saat evakuasi bencana), (2) Fraktur tibia proksimal
+sinistra tertutup dengan displacement (akibat terjatuh saat evakuasi
+bencana), (3) Vulnus abrasi genu sinistra dan cubiti sinistra</p>
+<p>Tindakan IGD: Pemasangan bidai, analgetik, perawatan luka. Rencana:
+ORIF tibia proksimal</p>
+<p>Kondisi keluar dari IGD: Rawat inap bangsal bedah</p></div><div class="box"><b class="t">Skenario 3: Anak Reza Firmansyah</b>
+<p><strong>Nama Lengkap:</strong> Reza Firmansyah</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Laki-laki / 9 tahun</p>
+<p><strong>Alamat:</strong> Dusun Kamarkajang, Desa Oro-oro Ombo,
+Kecamatan Pronojiwo, Lumajang</p>
+<p><strong>Pendamping:</strong> Dibawa oleh Ibu kandung: Ny. Fitri
+Rahayu (sehat, tidak memerlukan penanganan medis)</p>
+<p><strong>Waktu Masuk Posko:</strong> 4 Desember 2024, pukul 10.45 WIB
+– datang bersama rombongan pengungsi dari Posko Pronojiwo</p>
+<p>Reza adalah seorang anak laki-laki berusia 9 tahun yang datang ke
+posko RS dr. Haryoto bersama ibunya, Ny. Fitri. Mereka adalah bagian
+dari rombongan pengungsi sebanyak 87 jiwa yang dievakuasi dari Posko
+Darurat Pronojiwo setelah kondisi posko dinilai terlalu dekat dengan
+kawasan bahaya. Reza tampak batuk-batuk sejak dua jam terakhir dan
+mengeluh matanya perih dan berair.</p>
+<p>Menurut keterangan ibu, Reza sempat terpapar abu vulkanik yang cukup
+tebal selama kurang lebih 1,5 jam saat proses evakuasi berlangsung di
+jalan terbuka. Saat itu, masker yang digunakan Reza hanya berupa kain
+biasa yang kurang efektif memfilter partikel abu vulkanik. Reza tidak
+pingsan, tidak ada riwayat sesak napas sebelumnya, dan tidak ada riwayat
+asma. Nafsu makan menurun sejak kejadian.</p>
+<p>Pemeriksaan fisik: Kesadaran composmentis dan kooperatif, berat badan
+28 kg, tekanan darah 90/60 mmHg, nadi 92x/menit reguler, napas 24x/menit
+(sedikit cepat namun tidak ada penggunaan otot bantu napas), suhu 37.8°C
+(subfebris). Pemeriksaan kepala-leher: konjungtiva hiperemis bilateral
+(mata merah dan berair), tidak ada sekret purulen, tidak ada pembesaran
+kelenjar getah bening. Pemeriksaan thoraks: suara napas vesikuler,
+ronkhi (-), wheezing (-), tidak ada retraksi dinding dada. Tenggorokan:
+sedikit hiperemis. Kulit: tidak ada ruam, tidak ada luka bakar. Tidak
+ditemukan kelainan signifikan pada ekstremitas.</p>
+<p>Diagnosa klinis: Iritasi konjungtiva bilateral (iritasi mata) akibat
+paparan abu vulkanik, dan Infeksi Saluran Pernapasan Atas (ISPA) ringan
+akibat inhalasi debu/abu vulkanik. Tindakan: pemberian obat tetes mata
+steril (artificial tears), obat batuk dan pilek anak, vitamin C, dan
+parasetamol jika demam. Orang tua dianjurkan untuk membawa Reza ke
+Puskesmas atau dokter jika keluhan tidak membaik dalam 3 hari. Pasien
+dipulangkan hari ini dengan status rawat jalan.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Konjungtivitis irritativa bilateral et causa
+paparan abu vulkanik, (2) Infeksi Saluran Pernapasan Atas (ISPA) ringan
+et causa inhalasi debu vulkanik</p>
+<p>Tindakan: Rawat jalan. Obat tetes mata, obat batuk-pilek, vitamin</p>
+<p>Kondisi keluar: Pulang dengan kontrol 3 hari kemudian</p></div><div class="box"><b class="t">Skenario 4: Ibu Sunarti</b>
+<p><strong>Nama Lengkap:</strong> Sunarti (alias: Mbah Narti)</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Perempuan / 71 tahun
+(perkiraan dari KTP)</p>
+<p><strong>Alamat:</strong> Dusun Kamarkajang, Desa Oro-oro Ombo,
+Kecamatan Pronojiwo (alamat dari KTP yang ditemukan di saku baju)</p>
+<p><strong>Waktu Tiba di Posko:</strong> 4 Desember 2024, pukul 11.30
+WIB – dibawa oleh warga dan relawan dengan tandu darurat</p>
+<p><strong>Pelapor:</strong> Tn. Jumari (tetangga), menyatakan korban
+tidak berhasil melarikan diri tepat waktu</p>
+<p>Ibu Sunarti tiba di posko RS dr. Haryoto dalam kondisi yang sudah
+tidak bernyawa. Menurut keterangan relawan yang membawa, pasien
+ditemukan dalam posisi terlungkup di dekat pintu rumahnya di Dusun
+Kamarkajang, sekitar 2 km dari titik terdepan jalur awan panas guguran.
+Diduga pasien tidak berhasil menyelamatkan diri karena keterbatasan
+mobilitas akibat usia lanjut.</p>
+<p>Dari pemeriksaan dokter yang dilakukan saat tiba di posko: tidak ada
+denyut nadi, tidak ada napas spontan, tidak ada respons cahaya pada
+pupil (midriasis maksimal bilateral), tidak ada refleks kornea. Seluruh
+tubuh tampak mengalami luka bakar luas dengan area yang sudah menghitam
+(char), terutama di punggung, tangan, dan kaki. Rambut habis terbakar.
+Suhu tubuh rendah (hipotermi relatif karena paparan udara). Kaku mayat
+(rigor mortis) sudah mulai tampak pada rahang.</p>
+<p>Dokter IGD menyatakan pasien meninggal dunia sebelum tiba di
+fasilitas kesehatan (DOA – Dead on Arrival). Sebab kematian: luka bakar
+luas dan berat akibat paparan awan panas guguran erupsi Gunung Semeru
+(combustio gravis). Dokter menandatangani Surat Keterangan Kematian
+dengan sebab kematian: Combustio et causa awan panas erupsi gunung
+berapi. Jenazah diserahkan kepada Tim DVI (Disaster Victim
+Identification) Polda Jatim untuk proses identifikasi resmi dan
+selanjutnya kepada keluarga.</p>
+<p>Tidak ditemukan dokumen kepesertaan asuransi swasta pada korban.
+Berdasarkan pengecekan data, korban terdaftar sebagai peserta JKN-PBI
+(Penerima Bantuan Iuran) yang iurannya dibayar oleh pemerintah.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Combustio gravis et causa awan panas erupsi
+gunung berapi (luka bakar luas dan berat), (2) Mors – meninggal dunia
+sebelum tiba di fasilitas kesehatan (DOA)</p>
+<p>Tindakan medis: Tidak ada (pasien DOA). Hanya pemeriksaan konfirmasi
+kematian.</p>
+<p>Kondisi keluar: Meninggal dunia (DOA)</p>
+<p>Dokumen yang diterbitkan: Surat Keterangan Kematian, serah terima ke
+Tim DVI</p></div><div class="box"><b class="t">Skenario 5: Bapak Agus Santoso</b>
+<p><strong>Nama Lengkap:</strong> Agus Santoso</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Laki-laki / 58 tahun</p>
+<p><strong>Alamat:</strong> Jalan Raya Lumajang No. 47, Kelurahan
+Citrodiwangsan, Kecamatan Lumajang Kota</p>
+<p><strong>Pekerjaan:</strong> Pedagang / pelaku UMKM – pemilik toko
+bahan bangunan</p>
+<p><strong>Waktu Masuk IGD:</strong> 4 Desember 2024, pukul 13.20 WIB –
+datang sendiri dengan kendaraan pribadi</p>
+<p>Bapak Agus Santoso datang ke IGD RS dr. Haryoto secara mandiri dengan
+kendaraan pribadi. Ia bukan warga terdampak langsung erupsi – rumahnya
+berada di Kota Lumajang yang berjarak sekitar 15 km dari kawasan
+bencana. Namun, ia mengalami kecelakaan lalu lintas ringan saat
+terburu-buru mengemudi menuju lokasi bencana untuk melihat kondisi
+warung miliknya di dekat Pronojiwo, di mana mobilnya bersenggolan dengan
+motor di persimpangan jalan.</p>
+<p>Pasien mengeluh nyeri dada kiri sejak kecelakaan, sesak napas ringan,
+dan lemas. Saat ditanya lebih lanjut, pasien juga mengaku memiliki
+keluhan jantung berdebar-debar dan napas pendek yang sudah dirasakan
+sejak 3 minggu terakhir namun belum sempat ke dokter karena sibuk.
+Pasien memiliki riwayat penyakit yang cukup kompleks: Diabetes Mellitus
+tipe 2 sejak 12 tahun (terakhir HbA1c 9.2% – tidak terkontrol),
+Hipertensi grade 2 sejak 7 tahun (terakhir tekanan darah tidak pernah di
+bawah 160/100 mmHg meski sudah minum obat), dan Dislipidemia.</p>
+<p>Pemeriksaan fisik: Kesadaran composmentis, tampak lemah dan cemas.
+Tekanan darah 178/105 mmHg, nadi 112x/menit ireguler, napas 22x/menit,
+suhu 36.9°C, saturasi O2 94%. Pemeriksaan thoraks: pada auskultasi
+terdengar bunyi jantung S1-S2 ireguler, tidak ada murmur signifikan.
+Pada palpasi dada: nyeri tekan ringan pada costa 5-6 kiri. Tidak ada
+krepitasi. Pemeriksaan abdomen dalam batas normal. Edema tungkai
+bilateral ringan (pitting edema +1).</p>
+<p>Pemeriksaan penunjang: EKG: atrial fibrilasi (AF) dengan rapid
+ventricular response (RVR), HR 112x/menit, tidak ada perubahan segmen ST
+signifikan. Rontgen thoraks: kardiomegali (CTR 0.58), tanda-tanda edema
+paru ringan (hipervaskuler perihiler), costa 5-6 kiri: tidak tampak
+fraktur. Laboratorium: GDS 287 mg/dL (hiperglikemia), HbA1c 9.4% (DM
+tidak terkontrol), troponin I 0.02 ng/mL (borderline), BNP 480 pg/mL
+(elevasi – tanda gagal jantung), kreatinin 1.8 mg/dL (penurunan fungsi
+ginjal ringan), kolesterol total 280 mg/dL.</p>
+<p>Dokter menyimpulkan pasien mengalami Atrial Fibrilasi dengan Rapid
+Ventricular Response yang kemungkinan dipicu oleh stres akut dan kondisi
+DM tidak terkontrol, disertai tanda-tanda gagal jantung kongestif awal.
+Kontusio dinding dada kiri akibat benturan saat kecelakaan. Pasien
+dirawat inap di bangsal jantung untuk stabilisasi irama jantung, kontrol
+gula darah, dan observasi fungsi ginjal. Rencana konsultasi kardiologi
+dan nefrologi.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Atrial Fibrilasi dengan Rapid Ventricular
+Response / AF-RVR, (2) Congestive Heart Failure (CHF) / Gagal Jantung
+Kongestif awal, (3) Diabetes Mellitus tipe 2 tidak terkontrol (HbA1c
+9.4%), (4) Hipertensi grade 2, (5) Dislipidemia, (6) Chronic Kidney
+Disease (CKD) stadium G2 (penurunan fungsi ginjal ringan), (7) Kontusio
+dinding dada kiri et causa kecelakaan lalu lintas</p>
+<p>Tindakan: Rate control AF (obat intravena), drip insulin untuk
+hiperglikemia, diuretik untuk edema paru, monitoring EKG kontinu, rawat
+inap bangsal jantung</p>
+<p>Kondisi keluar dari IGD: Rawat inap</p>
+<p>Catatan krusial (KASUS PALING KOMPLEKS):</p>
+<p>Pasien BUKAN korban bencana langsung. Kondisi jantung, DM,
+hipertensi, CKD adalah penyakit yang sudah ada SEBELUM bencana.</p>
+<p>Kontusio dada akibat kecelakaan lalu lintas – BUKAN akibat bencana
+erupsi.</p></div><p><strong>Kasus Kegiatan 2: Kasus Contoh (kunci dosen): Rekap Korban
+Selorejo (fiktif)</strong></p><p><strong>Latar belakang kasus</strong></p><p>Pada hari kedua bencana, tiga pos pelayanan kesehatan (RSL 1, RSL 2,
+RSL 3) mengirim rekap triage kepada koordinator data. Rekap harus
+disatukan menjadi satu laporan untuk komando pukul 16.00. Pada saat
+bersamaan datang dua permintaan informasi dari luar pos.</p><p class="cap"><strong>Tabel 4.20 Data Kasus 5.1.4 Kegiatan 2</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Pos</th>
+<th>Merah</th>
+<th>Kuning</th>
+<th>Hijau</th>
+<th>Hitam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RSL 1</td>
+<td>4</td>
+<td>10</td>
+<td>22</td>
+<td>1</td>
+</tr>
+<tr>
+<td>RSL 2</td>
+<td>3</td>
+<td>8</td>
+<td>15</td>
+<td>0</td>
+</tr>
+<tr>
+<td>RSL 3</td>
+<td>2</td>
+<td>6</td>
+<td>12</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div><ul>
+<li><p>Dua korban kategori kuning tercatat ganda, yaitu di RSL 1 dan RSL
+3.</p></li>
+<li><p>Permintaan 1: seorang bapak mencari anaknya yang bernama
+Dewi.</p></li>
+<li><p>Permintaan 2: seseorang mengaku wartawan meminta daftar diagnosis
+seluruh korban.</p></li>
+</ul><p><strong>Tugas mahasiswa</strong></p><ol type="1">
+<li><p>Buat rekap gabungan tiga pos dan koreksi data ganda; tuliskan
+cara penelusurannya.</p></li>
+<li><p>Hitung total korban per kategori setelah koreksi dan tandai data
+yang masih estimasi.</p></li>
+<li><p>Putuskan jawaban untuk dua permintaan informasi beserta dasar
+kerahasiaannya; sebutkan pihak yang berwenang menyetujui.</p></li>
+<li><p>Susun rencana backup data: apa yang dicadangkan, kapan, di mana,
+dan siapa penanggung jawabnya.</p></li>
+<li><p>Isi Lembar Kerja Praktikum 2 (Lampiran 3).</p></li>
+</ol><p><strong>Luaran yang dikumpulkan</strong></p><ul>
+<li><p>Rekap data gabungan.</p></li>
+<li><p>Lembar Kerja Praktikum 2 yang terisi.</p></li>
+<li><p>Laporan proyek dan logbook.</p></li>
+</ul><p>Waktu pengerjaan mengikuti sintaks pada bagian 4. Luaran diunggah ke
+Google Classroom sesuai batas waktu yang ditetapkan dosen.</p><p><strong>Skenario Kelompok (Kasus Utama)</strong></p><p>Kasus berikut berlatar erupsi Gunung Semeru, Kabupaten Lumajang (4
+Desember 2024), dengan RS dr. Haryoto sebagai fasilitas rujukan. Setiap
+kelompok mengerjakan satu skenario yang ditetapkan dosen, sehingga
+antarkelompok menelaah pasien yang berbeda. Hasil tiap kelompok
+dipresentasikan agar kelompok lain memperoleh wawasan dari skenario
+lain. Kasus pada bagian Kasus di atas adalah kasus contoh dengan kunci
+untuk dosen.</p><div class="box"><b class="t">Skenario 1: Bapak Hartono Wibowo</b>
+<p><strong>Nama Lengkap:</strong> Hartono Wibowo</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Laki-laki / 52 tahun</p>
+<p><strong>Alamat:</strong> Dusun Curah Kobokan, Desa Supiturang,
+Kecamatan Pronojiwo, Lumajang</p>
+<p><strong>Pekerjaan:</strong> Petani / Warga terdampak erupsi
+langsung</p>
+<p><strong>Waktu Masuk Posko:</strong> 4 Desember 2024, pukul 07.32 WIB
+– dibawa oleh Tim SAR</p>
+<p>Bapak Hartono Wibowo ditemukan oleh Tim SAR dalam kondisi tidak sadar
+di tepi Sungai Besuk Kobokan, sekitar 500 meter dari area yang dilalui
+awan panas guguran. Saat ditemukan, pasien terlentang di tanah dengan
+tanda-tanda terkena paparan awan panas: bulu mata dan alis terbakar,
+rambut hangus di bagian depan, tangan dan lengan bawah melepuh. Wajah
+tampak kemerahan dengan beberapa area lepuhan. Pakaian bagian depan
+hangus.</p>
+<p>Saat tiba di posko RS dr. Haryoto, pasien dalam kondisi tidak sadar
+(GCS: E1V1M2). Dari pemeriksaan awal: tekanan darah tidak terukur
+(hipotensi berat), denyut nadi 130x/menit lemah dan tidak teratur, napas
+32x/menit dengan suara stridor (indikasi cedera inhalasi), saturasi
+oksigen 78% (sangat rendah). Terdengar suara napas kasar dan pasien
+mengeluarkan sputum bercampur jelaga hitam.</p>
+<p>Temuan luka bakar: wajah dan leher (9% TBSA, derajat 2–3), dada
+bagian depan (9% TBSA, derajat 2–3), kedua lengan bawah dan tangan (9%
+TBSA, derajat 2). Total estimasi luka bakar: 27% TBSA. Selain luka
+bakar, ditemukan fraktur tertutup radius kiri (kemungkinan akibat
+terjatuh saat berusaha melarikan diri). Dari anamnesis kepada keluarga
+yang berhasil dihubungi, diketahui pasien memiliki riwayat Diabetes
+Mellitus tipe 2 sejak 8 tahun lalu, rutin konsumsi Metformin 500 mg
+2x/hari. Tidak ada riwayat alergi obat.</p>
+<p>Tindakan yang diberikan: resusitasi cairan agresif (cairan kristaloid
+sesuai formula Parkland untuk luka bakar), intubasi endotrakeal untuk
+mengamankan jalan napas, pemasangan kateter urin, perawatan luka bakar
+lapis pertama (debridement dan balut steril), pemasangan bidai pada
+radius kiri. Pasien diputuskan masuk ICU untuk observasi ketat.
+Prognosis: dubia ad malam.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter IGD: (1) Luka bakar thermal 27% TBSA derajat 2–3
+akibat awan panas erupsi gunung berapi, (2) Inhalation injury / cedera
+saluran napas akibat inhalasi gas panas, (3) Fraktur radius kiri
+tertutup, (4) Syok hipovolemik, (5) Diabetes Mellitus tipe 2 sebagai
+penyakit penyerta</p>
+<p>Tindakan: Intubasi, resusitasi cairan, perawatan luka bakar, bidai
+radius</p>
+<p>Kondisi keluar dari IGD: Masuk ICU</p></div><div class="box"><b class="t">Skenario 2: Ibu Sari Dewi Rahayu</b>
+<p><strong>Nama Lengkap:</strong> Sari Dewi Rahayu</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Perempuan / 34 tahun</p>
+<p><strong>Alamat:</strong> Desa Sumberwuluh, Kecamatan Candipuro,
+Lumajang</p>
+<p><strong>Pekerjaan:</strong> Karyawan swasta / ibu rumah tangga</p>
+<p><strong>Waktu Masuk Posko:</strong> 4 Desember 2024, pukul 09.15 WIB
+– datang sendiri diantar suami</p>
+<p>Ibu Sari datang ke IGD RS dr. Haryoto dalam keadaan sadar namun
+tampak kesakitan dan sangat cemas. Ia adalah warga Desa Sumberwuluh yang
+berhasil melarikan diri saat sirine peringatan dini berbunyi, namun
+sempat jatuh dan terguling di lereng jalan saat berlari menghindari abu
+vulkanik yang turun lebat. Tangan kanan memegangi lengan kiri dengan
+wajah menyeringai kesakitan. Kaki kiri tampak bengkak di bagian bawah
+lutut.</p>
+<p>Pemeriksaan fisik: Kesadaran composmentis (GCS 15), tekanan darah
+100/70 mmHg, nadi 98x/menit, napas 20x/menit, suhu 37.2°C. Pemeriksaan
+ekstremitas: nyeri tekan (+) pada pertengahan os radius-ulna sinistra,
+deformitas ringan, ROM terbatas karena nyeri, tidak ada luka terbuka
+(fraktur tertutup). Pada tungkai kiri: nyeri tekan (+) pada tibia bagian
+proksimal, pembengkakan local, memar kebiruan, krepitasi (+) pada
+palpasi. Luka abrasi di lutut kiri dan siku kiri.</p>
+<p>Pemeriksaan penunjang: Rontgen antebrachii sinistra AP-Lateral:
+tampak fraktur os radius sinistra 1/3 tengah, undisplaced. Rontgen
+cruris sinistra AP-Lateral: tampak fraktur tibia proksimal sinistra
+dengan sedikit displacement. Hasil laboratorium: Hb 12.1 g/dL, trombosit
+198.000/µL, leukosit 11.200/µL (sedikit meningkat karena stres akut),
+fungsi ginjal dan hati normal.</p>
+<p>Tindakan: Pemasangan bidai gips pada lengan kiri, pemasangan long
+posterior slab pada kaki kiri, analgetik intravena (ketorolac 30 mg IV),
+perawatan luka abrasi, konsultasi ortopedi. Dokter ortopedi menyarankan
+tindakan operasi fiksasi internal (ORIF) untuk fraktur tibia proksimal
+dijadwalkan dalam 24–48 jam (operasi semi-elektif). Pasien dirawat inap
+di bangsal bedah untuk persiapan operasi. Tidak ada riwayat penyakit
+sebelumnya. Tidak sedang hamil.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Fraktur os radius sinistra 1/3 tengah tertutup
+(akibat terjatuh saat evakuasi bencana), (2) Fraktur tibia proksimal
+sinistra tertutup dengan displacement (akibat terjatuh saat evakuasi
+bencana), (3) Vulnus abrasi genu sinistra dan cubiti sinistra</p>
+<p>Tindakan IGD: Pemasangan bidai, analgetik, perawatan luka. Rencana:
+ORIF tibia proksimal</p>
+<p>Kondisi keluar dari IGD: Rawat inap bangsal bedah</p></div><div class="box"><b class="t">Skenario 3: Anak Reza Firmansyah</b>
+<p><strong>Nama Lengkap:</strong> Reza Firmansyah</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Laki-laki / 9 tahun</p>
+<p><strong>Alamat:</strong> Dusun Kamarkajang, Desa Oro-oro Ombo,
+Kecamatan Pronojiwo, Lumajang</p>
+<p><strong>Pendamping:</strong> Dibawa oleh Ibu kandung: Ny. Fitri
+Rahayu (sehat, tidak memerlukan penanganan medis)</p>
+<p><strong>Waktu Masuk Posko:</strong> 4 Desember 2024, pukul 10.45 WIB
+– datang bersama rombongan pengungsi dari Posko Pronojiwo</p>
+<p>Reza adalah seorang anak laki-laki berusia 9 tahun yang datang ke
+posko RS dr. Haryoto bersama ibunya, Ny. Fitri. Mereka adalah bagian
+dari rombongan pengungsi sebanyak 87 jiwa yang dievakuasi dari Posko
+Darurat Pronojiwo setelah kondisi posko dinilai terlalu dekat dengan
+kawasan bahaya. Reza tampak batuk-batuk sejak dua jam terakhir dan
+mengeluh matanya perih dan berair.</p>
+<p>Menurut keterangan ibu, Reza sempat terpapar abu vulkanik yang cukup
+tebal selama kurang lebih 1,5 jam saat proses evakuasi berlangsung di
+jalan terbuka. Saat itu, masker yang digunakan Reza hanya berupa kain
+biasa yang kurang efektif memfilter partikel abu vulkanik. Reza tidak
+pingsan, tidak ada riwayat sesak napas sebelumnya, dan tidak ada riwayat
+asma. Nafsu makan menurun sejak kejadian.</p>
+<p>Pemeriksaan fisik: Kesadaran composmentis dan kooperatif, berat badan
+28 kg, tekanan darah 90/60 mmHg, nadi 92x/menit reguler, napas 24x/menit
+(sedikit cepat namun tidak ada penggunaan otot bantu napas), suhu 37.8°C
+(subfebris). Pemeriksaan kepala-leher: konjungtiva hiperemis bilateral
+(mata merah dan berair), tidak ada sekret purulen, tidak ada pembesaran
+kelenjar getah bening. Pemeriksaan thoraks: suara napas vesikuler,
+ronkhi (-), wheezing (-), tidak ada retraksi dinding dada. Tenggorokan:
+sedikit hiperemis. Kulit: tidak ada ruam, tidak ada luka bakar. Tidak
+ditemukan kelainan signifikan pada ekstremitas.</p>
+<p>Diagnosa klinis: Iritasi konjungtiva bilateral (iritasi mata) akibat
+paparan abu vulkanik, dan Infeksi Saluran Pernapasan Atas (ISPA) ringan
+akibat inhalasi debu/abu vulkanik. Tindakan: pemberian obat tetes mata
+steril (artificial tears), obat batuk dan pilek anak, vitamin C, dan
+parasetamol jika demam. Orang tua dianjurkan untuk membawa Reza ke
+Puskesmas atau dokter jika keluhan tidak membaik dalam 3 hari. Pasien
+dipulangkan hari ini dengan status rawat jalan.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Konjungtivitis irritativa bilateral et causa
+paparan abu vulkanik, (2) Infeksi Saluran Pernapasan Atas (ISPA) ringan
+et causa inhalasi debu vulkanik</p>
+<p>Tindakan: Rawat jalan. Obat tetes mata, obat batuk-pilek, vitamin</p>
+<p>Kondisi keluar: Pulang dengan kontrol 3 hari kemudian</p></div><div class="box"><b class="t">Skenario 4: Ibu Sunarti</b>
+<p><strong>Nama Lengkap:</strong> Sunarti (alias: Mbah Narti)</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Perempuan / 71 tahun
+(perkiraan dari KTP)</p>
+<p><strong>Alamat:</strong> Dusun Kamarkajang, Desa Oro-oro Ombo,
+Kecamatan Pronojiwo (alamat dari KTP yang ditemukan di saku baju)</p>
+<p><strong>Waktu Tiba di Posko:</strong> 4 Desember 2024, pukul 11.30
+WIB – dibawa oleh warga dan relawan dengan tandu darurat</p>
+<p><strong>Pelapor:</strong> Tn. Jumari (tetangga), menyatakan korban
+tidak berhasil melarikan diri tepat waktu</p>
+<p>Ibu Sunarti tiba di posko RS dr. Haryoto dalam kondisi yang sudah
+tidak bernyawa. Menurut keterangan relawan yang membawa, pasien
+ditemukan dalam posisi terlungkup di dekat pintu rumahnya di Dusun
+Kamarkajang, sekitar 2 km dari titik terdepan jalur awan panas guguran.
+Diduga pasien tidak berhasil menyelamatkan diri karena keterbatasan
+mobilitas akibat usia lanjut.</p>
+<p>Dari pemeriksaan dokter yang dilakukan saat tiba di posko: tidak ada
+denyut nadi, tidak ada napas spontan, tidak ada respons cahaya pada
+pupil (midriasis maksimal bilateral), tidak ada refleks kornea. Seluruh
+tubuh tampak mengalami luka bakar luas dengan area yang sudah menghitam
+(char), terutama di punggung, tangan, dan kaki. Rambut habis terbakar.
+Suhu tubuh rendah (hipotermi relatif karena paparan udara). Kaku mayat
+(rigor mortis) sudah mulai tampak pada rahang.</p>
+<p>Dokter IGD menyatakan pasien meninggal dunia sebelum tiba di
+fasilitas kesehatan (DOA – Dead on Arrival). Sebab kematian: luka bakar
+luas dan berat akibat paparan awan panas guguran erupsi Gunung Semeru
+(combustio gravis). Dokter menandatangani Surat Keterangan Kematian
+dengan sebab kematian: Combustio et causa awan panas erupsi gunung
+berapi. Jenazah diserahkan kepada Tim DVI (Disaster Victim
+Identification) Polda Jatim untuk proses identifikasi resmi dan
+selanjutnya kepada keluarga.</p>
+<p>Tidak ditemukan dokumen kepesertaan asuransi swasta pada korban.
+Berdasarkan pengecekan data, korban terdaftar sebagai peserta JKN-PBI
+(Penerima Bantuan Iuran) yang iurannya dibayar oleh pemerintah.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Combustio gravis et causa awan panas erupsi
+gunung berapi (luka bakar luas dan berat), (2) Mors – meninggal dunia
+sebelum tiba di fasilitas kesehatan (DOA)</p>
+<p>Tindakan medis: Tidak ada (pasien DOA). Hanya pemeriksaan konfirmasi
+kematian.</p>
+<p>Kondisi keluar: Meninggal dunia (DOA)</p>
+<p>Dokumen yang diterbitkan: Surat Keterangan Kematian, serah terima ke
+Tim DVI</p></div><div class="box"><b class="t">Skenario 5: Bapak Agus Santoso</b>
+<p><strong>Nama Lengkap:</strong> Agus Santoso</p>
+<p><strong>Jenis Kelamin / Usia:</strong> Laki-laki / 58 tahun</p>
+<p><strong>Alamat:</strong> Jalan Raya Lumajang No. 47, Kelurahan
+Citrodiwangsan, Kecamatan Lumajang Kota</p>
+<p><strong>Pekerjaan:</strong> Pedagang / pelaku UMKM – pemilik toko
+bahan bangunan</p>
+<p><strong>Waktu Masuk IGD:</strong> 4 Desember 2024, pukul 13.20 WIB –
+datang sendiri dengan kendaraan pribadi</p>
+<p>Bapak Agus Santoso datang ke IGD RS dr. Haryoto secara mandiri dengan
+kendaraan pribadi. Ia bukan warga terdampak langsung erupsi – rumahnya
+berada di Kota Lumajang yang berjarak sekitar 15 km dari kawasan
+bencana. Namun, ia mengalami kecelakaan lalu lintas ringan saat
+terburu-buru mengemudi menuju lokasi bencana untuk melihat kondisi
+warung miliknya di dekat Pronojiwo, di mana mobilnya bersenggolan dengan
+motor di persimpangan jalan.</p>
+<p>Pasien mengeluh nyeri dada kiri sejak kecelakaan, sesak napas ringan,
+dan lemas. Saat ditanya lebih lanjut, pasien juga mengaku memiliki
+keluhan jantung berdebar-debar dan napas pendek yang sudah dirasakan
+sejak 3 minggu terakhir namun belum sempat ke dokter karena sibuk.
+Pasien memiliki riwayat penyakit yang cukup kompleks: Diabetes Mellitus
+tipe 2 sejak 12 tahun (terakhir HbA1c 9.2% – tidak terkontrol),
+Hipertensi grade 2 sejak 7 tahun (terakhir tekanan darah tidak pernah di
+bawah 160/100 mmHg meski sudah minum obat), dan Dislipidemia.</p>
+<p>Pemeriksaan fisik: Kesadaran composmentis, tampak lemah dan cemas.
+Tekanan darah 178/105 mmHg, nadi 112x/menit ireguler, napas 22x/menit,
+suhu 36.9°C, saturasi O2 94%. Pemeriksaan thoraks: pada auskultasi
+terdengar bunyi jantung S1-S2 ireguler, tidak ada murmur signifikan.
+Pada palpasi dada: nyeri tekan ringan pada costa 5-6 kiri. Tidak ada
+krepitasi. Pemeriksaan abdomen dalam batas normal. Edema tungkai
+bilateral ringan (pitting edema +1).</p>
+<p>Pemeriksaan penunjang: EKG: atrial fibrilasi (AF) dengan rapid
+ventricular response (RVR), HR 112x/menit, tidak ada perubahan segmen ST
+signifikan. Rontgen thoraks: kardiomegali (CTR 0.58), tanda-tanda edema
+paru ringan (hipervaskuler perihiler), costa 5-6 kiri: tidak tampak
+fraktur. Laboratorium: GDS 287 mg/dL (hiperglikemia), HbA1c 9.4% (DM
+tidak terkontrol), troponin I 0.02 ng/mL (borderline), BNP 480 pg/mL
+(elevasi – tanda gagal jantung), kreatinin 1.8 mg/dL (penurunan fungsi
+ginjal ringan), kolesterol total 280 mg/dL.</p>
+<p>Dokter menyimpulkan pasien mengalami Atrial Fibrilasi dengan Rapid
+Ventricular Response yang kemungkinan dipicu oleh stres akut dan kondisi
+DM tidak terkontrol, disertai tanda-tanda gagal jantung kongestif awal.
+Kontusio dinding dada kiri akibat benturan saat kecelakaan. Pasien
+dirawat inap di bangsal jantung untuk stabilisasi irama jantung, kontrol
+gula darah, dan observasi fungsi ginjal. Rencana konsultasi kardiologi
+dan nefrologi.</p>
+<p><strong>Informasi dokter dan hasil pemeriksaan:</strong></p>
+<p>Diagnosa dokter: (1) Atrial Fibrilasi dengan Rapid Ventricular
+Response / AF-RVR, (2) Congestive Heart Failure (CHF) / Gagal Jantung
+Kongestif awal, (3) Diabetes Mellitus tipe 2 tidak terkontrol (HbA1c
+9.4%), (4) Hipertensi grade 2, (5) Dislipidemia, (6) Chronic Kidney
+Disease (CKD) stadium G2 (penurunan fungsi ginjal ringan), (7) Kontusio
+dinding dada kiri et causa kecelakaan lalu lintas</p>
+<p>Tindakan: Rate control AF (obat intravena), drip insulin untuk
+hiperglikemia, diuretik untuk edema paru, monitoring EKG kontinu, rawat
+inap bangsal jantung</p>
+<p>Kondisi keluar dari IGD: Rawat inap</p>
+<p>Catatan krusial (KASUS PALING KOMPLEKS):</p>
+<p>Pasien BUKAN korban bencana langsung. Kondisi jantung, DM,
+hipertensi, CKD adalah penyakit yang sudah ada SEBELUM bencana.</p>
+<p>Kontusio dada akibat kecelakaan lalu lintas – BUKAN akibat bencana
+erupsi.</p></div><h3 id="pelaksanaan-2">7. Pelaksanaan</h3><p>Pelaksanaan dilakukan secara luring di ruang kelas atau laboratorium
+sesuai kegiatan (ruang keterampilan untuk BLS dan triage; laboratorium
+komputer dengan koneksi internet untuk kegiatan RMIK dan HCC), diisi
+dosen pengampu sesuai jadwal program studi; tahap laporan dan logbook
+(R4) dikerjakan melalui Google Classroom. Kasus yang dikerjakan setiap
+kelompok ditetapkan dosen pengampu. Gunakan data kasus sebagai bahan
+berpikir dan jangan menyalin pekerjaan kelompok lain.</p><h3 id="rangkuman-2">8. Rangkuman</h3><ol type="1">
+<li><p><strong>Registrasi Korban Massal dan Pengendalian Mutu Data
+Registrasi:</strong> Registrasi dan dokumentasi darurat harus cepat,
+sedangkan kodefikasi disempurnakan setelah situasi tenang.</p></li>
+<li><p><strong>Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi
+Berkas:</strong> Rekonsiliasi data mencegah penghitungan ganda, dan
+kerahasiaan tetap dijaga saat tracing.</p></li>
+</ol></div></section><hr class="kbsep"><section id="penilaian"><div class="wrap"><h2>Evaluasi dan Penilaian</h2><p>Setiap kegiatan dinilai dengan rubrik analitik berskala 1–4 (1 =
+kurang, 2 = cukup, 3 = baik, 4 = sangat baik). <strong>Nilai kegiatan =
+Σ [(skor ÷ 4) × bobot]</strong> pada skala 100. Bobot praktikum terhadap
+nilai akhir mengikuti RPS MK PKKB. Mahasiswa dinyatakan
+<strong>kompeten</strong> bila nilai ≥ 70 dan <strong>tidak
+kompeten</strong> bila nilai &lt; 70.</p><p class="cap"><strong>Tabel 5.7 Rubrik 5.1.4 Kegiatan 1: Registrasi Korban Massal
+dan Pengendalian Mutu Data Registrasi</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kecepatan dan ketepatan registrasi</td>
+<td>3</td>
+<td>8 korban terdaftar dalam waktu dengan data lengkap tanpa
+duplikasi</td>
+</tr>
+<tr>
+<td>Penanganan korban tidak dikenal</td>
+<td>2</td>
+<td>Identitas sementara dan ciri tercatat lengkap</td>
+</tr>
+<tr>
+<td>Dokumentasi dan kodefikasi</td>
+<td>3</td>
+<td>Kode tepat dan dokumentasi lengkap</td>
+</tr>
+<tr>
+<td>SOP ringkas</td>
+<td>2</td>
+<td>Praktis, runtut, mencakup manual dan digital</td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel 5.8 Rubrik 5.1.4 Kegiatan 2: Rekam Medis Darurat,
+Kodefikasi ICD-10, dan Rekapitulasi Berkas</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>Deskripsi capaian sangat baik (skor 4)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Akurasi rekap</td>
+<td>3</td>
+<td>Seluruh angka benar dan tersusun rapi</td>
+</tr>
+<tr>
+<td>Penanganan data ganda</td>
+<td>2</td>
+<td>Duplikasi ditemukan dan dijelaskan</td>
+</tr>
+<tr>
+<td>Penerapan kerahasiaan pada tracing</td>
+<td>3</td>
+<td>Keputusan tepat dan beralasan</td>
+</tr>
+<tr>
+<td>Kualitas laporan</td>
+<td>2</td>
+<td>Ringkas, jelas, siap SITREP</td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Umpan balik</summary><p>Umpan balik diberikan kepada mahasiswa terkait:</p><ol type="1">
+<li><p>Keterlibatan dan kolaborasi dalam kelompok</p></li>
+<li><p>Ketepatan prosedur unjuk kerja dan pengelolaan waktu</p></li>
+<li><p>Kualitas analisis dan solusi pada lembar kerja</p></li>
+<li><p>Presentasi, laporan, dan refleksi</p></li>
+</ol><p>Dosen memberi umpan balik tertulis pada Google Classroom dalam waktu
+yang disepakati dan debriefing singkat pada akhir setiap kegiatan.
+Mahasiswa yang belum kompeten memperbaiki aspek dengan skor 1 dan
+berkonsultasi kembali; perbaikan laporan dapat dilakukan satu kali
+setelah umpan balik (sesuai kebijakan dosen).</p></details><details class="acc"><summary>Daftar tilik (Lampiran 4)</summary><p>Gunakan daftar ini saat telaah antarkelompok dan sebelum mengunggah
+setiap kegiatan.</p><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 1 (5.1.4)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kecepatan dan ketepatan registrasi: 8 korban terdaftar dalam waktu
+dengan data lengkap tanpa duplikasi</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Penanganan korban tidak dikenal: Identitas sementara dan ciri
+tercatat lengkap</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Dokumentasi dan kodefikasi: Kode tepat dan dokumentasi lengkap</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>SOP ringkas: Praktis, runtut, mencakup manual dan digital</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p class="cap"><strong>Tabel L4 Daftar Tilik Kegiatan 2 (5.1.4)</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No</th>
+<th>Butir yang diperiksa</th>
+<th>Ya</th>
+<th>Tidak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Akurasi rekap: Seluruh angka benar dan tersusun rapi</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Penanganan data ganda: Duplikasi ditemukan dan dijelaskan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Penerapan kerahasiaan pada tracing: Keputusan tepat dan
+beralasan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kualitas laporan: Ringkas, jelas, siap SITREP</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details><details class="acc"><summary>Lembar skor penilaian (Lampiran 5)</summary><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 1 (5.1.4)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Kecepatan dan ketepatan registrasi</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Penanganan korban tidak dikenal</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Dokumentasi dan kodefikasi</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>SOP ringkas</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p><p class="cap"><strong>Tabel L5 Lembar Skor Kegiatan 2 (5.1.4)</strong></p><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No</th>
+<th>Kriteria</th>
+<th>Bobot</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>Skor × bobot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Akurasi rekap</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Penanganan data ganda</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Penerapan kerahasiaan pada tracing</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Kualitas laporan</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>Total skor tertimbang: ........ Nilai (0–100): ........ Penilai:
+........</p></details><details class="acc"><summary>Petunjuk penilaian dan refleksi (Lampiran 6)</summary><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Skor</th>
+<th>Makna</th>
+<th>Contoh pada praktikum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>Sangat baik</td>
+<td>Lengkap, tepat, sistematis, dan dapat dijelaskan alasannya</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Baik</td>
+<td>Tepat dengan sedikit kekurangan minor</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Cukup</td>
+<td>Sebagian tepat, ada kekeliruan atau bagian terlewat</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Kurang</td>
+<td>Banyak kekeliruan atau tidak dikerjakan</td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Rentang nilai</th>
+<th>Predikat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>85–100</td>
+<td>A (sangat baik)</td>
+</tr>
+<tr>
+<td>75–84</td>
+<td>B (baik)</td>
+</tr>
+<tr>
+<td>65–74</td>
+<td>C (cukup)</td>
+</tr>
+<tr>
+<td>&lt; 65</td>
+<td>Perlu perbaikan</td>
+</tr>
+</tbody>
+</table></div><p>Catatan: konversi di atas contoh; gunakan skala penilaian resmi
+institusi bila berbeda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek yang diamati</th>
+<th>Catatan observer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kerja sama dan pembagian peran</td>
+<td></td>
+</tr>
+<tr>
+<td>Komunikasi dalam kelompok</td>
+<td></td>
+</tr>
+<tr>
+<td>Ketepatan prosedur</td>
+<td></td>
+</tr>
+<tr>
+<td>Pengelolaan waktu</td>
+<td></td>
+</tr>
+<tr>
+<td>Sikap profesional dan etika</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi mahasiswa (individu)</th>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apa yang paling saya pelajari?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa kesulitan utama saya dan bagaimana mengatasinya?</td>
+<td></td>
+</tr>
+<tr>
+<td>Apa yang akan saya lakukan berbeda?</td>
+<td></td>
+</tr>
+<tr>
+<td>Bagaimana peran PMIK pada kegiatan ini?</td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="lk"><div class="wrap lk"><h2>Lembar Kerja dan Logbook</h2><h3 id="tes-tugas-lembar-kerja-2">9. Tes (Tugas) / Lembar Kerja</h3><p><strong>Tugas 1: Registrasi Korban Massal dan Pengendalian Mutu Data
+Registrasi</strong></p><p><strong>Petunjuk:</strong> Kerjakan pada skenario kelompok. Tulis
+"belum diketahui" untuk data yang memang belum tersedia, dan jangan
+mengarang data. Isian dikerjakan pada Lembar Kerja Praktikum 5.1.4
+(Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Tugas 1 Analisis Skenario;
+Tugas 2 Formulir Registrasi Darurat Korban Massal; Tugas 3 Pengendalian
+Mutu Data Registrasi; Perspektif PMIK; Refleksi Kelompok.</p><p><strong>Tugas 2: Rekam Medis Darurat, Kodefikasi ICD-10, dan
+Rekapitulasi Berkas</strong></p><p><strong>Petunjuk:</strong> Kerjakan pada skenario kelompok. Gunakan
+buku ICD-10 yang dipakai di kelas. Bila ragu menentukan kode, tulis
+alasan dan alternatifnya. Isian dikerjakan pada Lembar Kerja Praktikum
+5.1.4 (Lampiran 3).</p><p><strong>Komponen yang diisi:</strong> Tugas 1 RM Emergency Mini;
+Tugas 2 Kodefikasi ICD-10; Tugas 2b Kode Penyebab Luar dan Tindakan;
+Tugas 3 Daftar Periksa Kelengkapan Berkas Rekam Medis; Tugas 4
+Rekapitulasi dan Rekonsiliasi Data; Perspektif PMIK; Refleksi
+Kelompok.</p><h3>Lembar Kerja Praktikum (Lampiran 3)</h3><h3 id="lembar-kerja-praktikum-5.1.4---1">LEMBAR KERJA PRAKTIKUM 5.1.4 -
+1</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Registrasi, dokumentasi, dan kodefikasi tepat waktu dan akurat; SOP
+ringkas aplikatif.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Kerjakan pada skenario kelompok. Tulis
+"belum diketahui" untuk data yang memang belum tersedia, dan jangan
+mengarang data.</p><p><strong>Tugas 1 Analisis Skenario</strong></p><p>Ringkas informasi penting dari skenario.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Uraian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identitas pasien (nama, usia, alamat)</td>
+<td></td>
+</tr>
+<tr>
+<td>Cara tiba dan waktu masuk posko</td>
+<td></td>
+</tr>
+<tr>
+<td>Mekanisme cedera atau keluhan utama</td>
+<td></td>
+</tr>
+<tr>
+<td>Kondisi saat tiba (tanda vital dan kesadaran)</td>
+<td></td>
+</tr>
+<tr>
+<td>Kategori triage dan alasannya</td>
+<td></td>
+</tr>
+<tr>
+<td>Data yang belum diketahui atau meragukan</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2 Formulir Registrasi Darurat Korban
+Massal</strong></p><p>Isi formulir berdasarkan skenario. Nomor registrasi mengikuti format
+RMD-[tanggal]-[nomor urut].</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Kolom</th>
+<th>Isian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nomor registrasi darurat</td>
+<td></td>
+</tr>
+<tr>
+<td>Tanggal dan jam tiba</td>
+<td></td>
+</tr>
+<tr>
+<td>Nama lengkap (atau "tanpa identitas")</td>
+<td></td>
+</tr>
+<tr>
+<td>Jenis kelamin dan usia (atau perkiraan)</td>
+<td></td>
+</tr>
+<tr>
+<td>Alamat asal/domisili</td>
+<td></td>
+</tr>
+<tr>
+<td>Nomor telepon keluarga atau kontak</td>
+<td></td>
+</tr>
+<tr>
+<td>Asal pengantar (tim SAR, keluarga, ambulans)</td>
+<td></td>
+</tr>
+<tr>
+<td>Kategori triage</td>
+<td></td>
+</tr>
+<tr>
+<td>Keluhan utama atau mekanisme cedera</td>
+<td></td>
+</tr>
+<tr>
+<td>Kondisi saat tiba</td>
+<td></td>
+</tr>
+<tr>
+<td>Tujuan akhir (rawat inap, rawat jalan, rujuk, meninggal)</td>
+<td></td>
+</tr>
+<tr>
+<td>Nama petugas yang meregistrasi</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 3 Pengendalian Mutu Data Registrasi</strong></p><p>Periksa formulir yang sudah diisi.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek yang diperiksa</th>
+<th>Temuan</th>
+<th>Tindakan perbaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kelengkapan data wajib</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Keakuratan dan konsistensi data</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Potensi duplikasi registrasi</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Penanganan bila identitas belum diketahui</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Pemutakhiran data setelah identitas ditemukan</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Perlindungan kerahasiaan data pasien</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Mengapa data registrasi yang akurat pada jam pertama sangat
+menentukan kelancaran pelayanan berikutnya, termasuk pelaporan dan
+pelacakan korban? Berikan satu contoh dari skenario Anda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Refleksi Kelompok</strong></p><p>(1) Kendala apa yang paling menghambat registrasi pada skenario ini?
+(2) Bagaimana kelompok menyeimbangkan kecepatan dengan ketelitian? (3)
+Apa yang dipelajari dari skenario kelompok lain?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="lembar-kerja-praktikum-5.1.4---2">LEMBAR KERJA PRAKTIKUM 5.1.4 -
+2</h3><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Mata Kuliah / SKS Praktikum</strong></td>
+<td>Penanggulangan Krisis Kesehatan pada Bencana</td>
+</tr>
+<tr>
+<td><strong>Judul Praktikum</strong></td>
+<td>Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas</td>
+</tr>
+<tr>
+<td><strong>Tujuan Pembelajaran Praktikum</strong></td>
+<td>Rekap data tiga pos akurat, duplikasi tertangani, dan laporan siap
+dipakai SITREP.</td>
+</tr>
+<tr>
+<td><strong>Nama Mahasiswa</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Tingkat / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / anggota</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Hari / tanggal</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Dosen / fasilitator</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Petunjuk:</strong> Kerjakan pada skenario kelompok. Gunakan
+buku ICD-10 yang dipakai di kelas. Bila ragu menentukan kode, tulis
+alasan dan alternatifnya.</p><p><strong>Tugas 1 RM Emergency Mini</strong></p><p>Isi ringkasan rekam medis darurat dari skenario.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Isian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nomor rekam medis darurat</td>
+<td></td>
+</tr>
+<tr>
+<td>Identitas pasien</td>
+<td></td>
+</tr>
+<tr>
+<td>Tanggal dan jam masuk</td>
+<td></td>
+</tr>
+<tr>
+<td>Mekanisme cedera atau keluhan utama</td>
+<td></td>
+</tr>
+<tr>
+<td>Tanda vital dan kesadaran saat tiba</td>
+<td></td>
+</tr>
+<tr>
+<td>Diagnosis kerja dokter</td>
+<td></td>
+</tr>
+<tr>
+<td>Tindakan yang diberikan</td>
+<td></td>
+</tr>
+<tr>
+<td>Kategori triage</td>
+<td></td>
+</tr>
+<tr>
+<td>Kondisi keluar dan tujuan</td>
+<td></td>
+</tr>
+<tr>
+<td>Nama dokter dan petugas pencatat</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2 Kodefikasi ICD-10</strong></p><p>Tentukan kode untuk setiap diagnosis. Kode penyebab luar memakai bab
+XX (X34 gempa bumi, X35 erupsi gunung api, X36 tanah longsor, X38
+banjir). Kecelakaan lalu lintas memakai blok V.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Diagnosis</th>
+<th>Kode ICD-10</th>
+<th>Alasan pemilihan kode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 2b Kode Penyebab Luar dan Tindakan</strong></p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Kode</th>
+<th>Keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Penyebab luar cedera</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Tindakan/prosedur (ICD-9-CM, bila ada)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 3 Daftar Periksa Kelengkapan Berkas Rekam
+Medis</strong></p><p>Centang kelengkapan berkas pasien pada skenario Anda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Berkas</th>
+<th>Ada (ya/tidak)</th>
+<th>Catatan kekurangan</th>
+<th>Tindak lanjut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Formulir registrasi darurat</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Triage tag</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>RM Emergency Mini</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Catatan tindakan dan pemberian obat</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Persetujuan tindakan (informed consent)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ringkasan keluar atau surat rujukan</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Surat keterangan kematian (bila meninggal)</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Tugas 4 Rekapitulasi dan Rekonsiliasi Data</strong></p><p>Susun rekap dari kelima skenario yang dipresentasikan kelas, lalu
+tandai data yang perlu direkonsiliasi.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Skenario</th>
+<th>Kategori triage</th>
+<th>Diagnosis utama</th>
+<th>Kode ICD-10</th>
+<th>Catatan rekonsiliasi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Perspektif PMIK</strong></p><p>Mengapa ketepatan kode diagnosis dan kode penyebab luar penting untuk
+pelaporan bencana dan perencanaan kebutuhan kesehatan? Berikan contoh
+dari skenario Anda.</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Jawaban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Refleksi Kelompok</strong></p><p>(1) Bagian mana dari pengodean yang paling sulit pada skenario Anda?
+(2) Bagaimana berkas yang tidak lengkap dapat memengaruhi mutu data? (3)
+Apa yang dipelajari dari skenario kelompok lain?</p><div class="scroll"><table class="stack">
+
+<thead>
+<tr>
+<th>Refleksi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table></div><details class="acc"><summary>Logbook (Lampiran 2)</summary><p>BUKU CATATAN PRAKTIKUM (LOGBOOK). Logbook diisi individu pada setiap
+tahap sintaks. Waktu mulai dan selesai ditulis sesuai kenyataan, dan
+paraf dosen atau PLP diminta pada akhir sesi. Isinya menjadi dasar
+bagian prosedur dan kronologi pada laporan.</p><h3 id="logbook-kegiatan-1-5.1.4">Logbook Kegiatan 1 (5.1.4)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Registrasi Korban Massal dan Pengendalian Mutu Data Registrasi.
+<strong>Sifat kegiatan:</strong> mandiri / kelompok. <strong>Lembar
+No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penentuan pertanyaan dan luaran proyek</td>
+<td>35 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Perencanaan proyek</td>
+<td>40 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pelaksanaan dan pemantauan proyek</td>
+<td>40 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi produk dan evaluasi</td>
+<td>55 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h3 id="logbook-kegiatan-2-5.1.4">Logbook Kegiatan 2 (5.1.4)</h3><p><strong>Program:</strong> PKKB D3 RMIK. <strong>Materi:</strong>
+Rekam Medis Darurat, Kodefikasi ICD-10, dan Rekapitulasi Berkas.
+<strong>Sifat kegiatan:</strong> mandiri / kelompok. <strong>Lembar
+No:</strong> ........</p><div class="scroll"><table class="stack">
+
+<tbody>
+<tr>
+<td><strong>Anggota</strong></td>
+<td>1. .......... 2. .......... 3. ..........</td>
+</tr>
+<tr>
+<td><strong>Nama / NIM</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Kelompok / tanggal</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><div class="scroll"><table>
+
+<thead>
+<tr>
+<th>No.</th>
+<th>Tahap sintaks</th>
+<th>Waktu rencana</th>
+<th>Tanggal, jam, dan durasi nyata</th>
+<th>Kegiatan</th>
+<th>Catatan kemajuan (pemahaman yang diperoleh)</th>
+<th>Paraf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Penentuan pertanyaan dan luaran proyek</td>
+<td>50 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Perencanaan proyek</td>
+<td>40 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Pelaksanaan dan pemantauan proyek</td>
+<td>30 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Presentasi produk dan evaluasi</td>
+<td>50 menit</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tindak lanjut: laporan dan logbook (R4)</td>
+<td>di luar jam tatap muka</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div></details></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><details class="acc"><summary>Daftar referensi praktikum PKKB</summary><ul class="ref"><li><strong>UTAMA:</strong></li><li>1. American Heart Association. (2020). BLS Provider Manual. Dallas:
+AHA. <a href="https://cpr.heart.org/" target="_blank" rel="noopener">https://cpr.heart.org/</a></li><li>2. Anggraini, M., dkk. (2017). Bahan Ajar Rekam Medis dan Informasi
+Kesehatan: Klasifikasi, Kodefikasi Penyakit dan Masalah Terkait.
+Jakarta: Kemenkes RI.</li><li>3. Badan Nasional Penanggulangan Bencana. (2008). Peraturan Kepala
+BNPB Nomor 10 Tahun 2008 tentang Pedoman Komando Tanggap Darurat
+Bencana.
+<a href="https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf" target="_blank" rel="noopener">https://www.gitews.de/tsunami-kit/en/E6/further_resources/national_level/peraturan_kepala_BNPB/Perka%20BNPB%2010-2008_Pedoman%20Komando%20Tanggap%20Darurat%20Bencana.pdf</a></li><li>4. Federal Emergency Management Agency. (2017). National Incident
+Management System (3rd ed.).
+<a href="https://www.fema.gov/emergency-managers/nims" target="_blank" rel="noopener">https://www.fema.gov/emergency-managers/nims</a></li><li>5. Indonesian Resuscitation Council (PERKI). (2021). Buku Panduan
+BLS. <a href="http://www.perki.or.id/" target="_blank" rel="noopener">http://www.perki.or.id/</a></li><li>6. Interprofessional Education Collaborative. (2016). Core
+Competencies for Interprofessional Collaborative Practice: 2016 Update.
+<a href="https://www.ipecollaborative.org/ipec-core-competencies" target="_blank" rel="noopener">https://www.ipecollaborative.org/ipec-core-competencies</a></li><li>7. Kementerian Kesehatan Republik Indonesia. (2022). Peraturan
+Menteri Kesehatan Nomor 24 Tahun 2022 tentang Rekam Medis.
+<a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>8. Kementerian Kesehatan RI. (2019). Pedoman Teknis Penanggulangan
+Krisis Kesehatan Akibat Bencana. <a href="https://www.kemkes.go.id/" target="_blank" rel="noopener">https://www.kemkes.go.id/</a></li><li>9. Kementerian Kesehatan RI. (2019). Permenkes No. 75 Tahun 2019
+tentang Penanggulangan Krisis Kesehatan. <a href="https://jdih.kemkes.go.id/" target="_blank" rel="noopener">https://jdih.kemkes.go.id/</a></li><li>10. Kementerian Kesehatan RI. (2023). Pedoman Nasional Penanggulangan
+Krisis Kesehatan.
+<a href="https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan" target="_blank" rel="noopener">https://pusatkrisis.kemkes.go.id/pedoman-nasional-penanggulangan-krisis-kesehatan</a></li><li>11. Kholidah, D., Sunindya, B. R. (2026). Suplemen Materi RHA dan
+SITREP: Panduan Praktis dan Template; Lembar Kegiatan Praktikum
+Mahasiswa Sistem Komando. Google Classroom PKKB.</li><li>12. Kholidah, D., Sunindya, B. R., &amp; Susatia, B. (2026). Health
+Crisis Collab (HCC): aplikasi simulasi kolaboratif IPE bencana dan
+Panduan Penggunaan HCC. Poltekkes Kemenkes Malang. Dokumen internal.</li><li>13. Palang Merah Indonesia. (2019). Buku Panduan Pertolongan Pertama.
+<a href="https://pmi.or.id/" target="_blank" rel="noopener">https://pmi.or.id/</a></li><li>14. Pan American Health Organization. (2015). Hospital safety index
+(2nd ed.). <a href="https://iris.paho.org/handle/10665.2/31966" target="_blank" rel="noopener">https://iris.paho.org/handle/10665.2/31966</a></li><li>15. Poltekkes Kemenkes Malang. (2026). Panduan IPE PKKB 2026 (Revisi
+Peran Mahasiswa RMIK). Dokumen internal.</li><li>16. Sphere Association. (2018). The Sphere Handbook (4th ed.).
+<a href="https://spherestandards.org/handbook-2018/" target="_blank" rel="noopener">https://spherestandards.org/handbook-2018/</a></li><li>17. Utomo, E. (2026). Lembar Kerja Praktikum (LKP) Triage,
+Stabilisasi, Transportasi, dan Evakuasi Korban Bencana. Google Classroom
+PKKB.</li><li>18. Wager, K. A., Lee, F. W., &amp; Glaser, J. P. (2017). Health Care
+Information Systems (4th ed.), Chapter 12. San Francisco:
+Jossey-Bass.</li><li>19. World Health Organization. (2010). Framework for Action on
+Interprofessional Education and Collaborative Practice.
+<a href="https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice" target="_blank" rel="noopener">https://www.who.int/publications/i/item/framework-for-action-on-interprofessional-education-collaborative-practice</a></li><li>20. World Health Organization. (2010). ICD-10 Version 2010.
+<a href="https://icd.who.int/browse10/2010/en" target="_blank" rel="noopener">https://icd.who.int/browse10/2010/en</a></li><li>21. World Health Organization. (2013). Rapid health assessment
+protocols for emergencies.
+<a href="https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HSE-GAR-DCE-2012-1</a></li><li>22. World Health Organization. (2021). Hospital emergency response
+checklist.
+<a href="https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3" target="_blank" rel="noopener">https://www.who.int/publications/i/item/WHO-HIS-HLP-SDS-2021.3</a></li><li><strong>PENDUKUNG:</strong></li><li>1. Benson, M., Koenig, K. L., &amp; Schultz, C. H. (1996). Disaster
+triage: START, then SAVE. Prehospital and Disaster Medicine, 11(2),
+117–124.</li><li>2. Haig, K. M., Sutton, S., &amp; Whittington, J. (2006). SBAR: A
+shared mental model for improving communication between clinicians.
+Joint Commission Journal on Quality and Patient Safety, 32(3),
+167–175.</li></ul></details></div></section></main><footer><div class="wrap">Penanggulangan Krisis Kesehatan pada Bencana (RM541124) · Program Studi D3 Rekam Medis dan Informasi Kesehatan · Jurusan RMIK · Poltekkes Kemenkes Malang</div></footer><script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
+for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script></body></html>
